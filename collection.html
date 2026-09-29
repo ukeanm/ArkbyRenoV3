@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>All Products</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Prevent HTML page caching -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+
+  <!-- Favicons -->
+  <link href="/assets/img/favicon.png" rel="icon">
+  <link href="/assets/img/favicon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="/assets/vendor/bootstrap/css/bootstrap.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/vendor/glightbox/css/glightbox.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/vendor/swiper/swiper-bundle.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="/assets/css/main.css?v=<?php echo time(); ?>" rel="stylesheet">
+
+  <!-- Preload Files -->
+  <link rel="preload" as="image" href="/assets/img/smt_led_grid_homepage.png"
+    imagesrcset="/assets/img/smt_led_grid_homepage.png" />
+
+  <script type="text/javascript">
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "umgk98y55x");
+  </script>
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between"
+      style="padding: 0 20px;">
+
+      <!-- Desktop nav group: logo + nav + utilities, visible only on desktop -->
+      <div class="d-flex align-items-center desktop-nav" style="gap: 2rem;">
+        <a href="index" class="logo d-flex align-items-center">
+          <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" />
+          <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark" />
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul class="d-flex mb-0 align-items-center" style="gap: 1.5rem;">
+            <li><a href="collection" data-key="navProducts"></a></li>
+            <li><a href="/about-us" data-key="navCompany"></a></li>
+            <li><a href="/contact" data-key="navContact"></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="nav-utilities d-flex align-items-center gap-2 find-rep-fr desktop-nav">
+        <a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+          <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+          <span class="reno-btn-text">View Reno Site</span>
+        </a>
+        <button id="find-your-rep" class="btn btn-sm btn-outline-primary" type="button" aria-label="Find Your Rep"
+          data-key="navFindAgent">Find Your Rep</button>
+
+        <div class="language-toggle d-flex align-items-center gap-2">
+          <button id="lang-en" class="btn btn-sm btn-outline-primary active" aria-pressed="true"
+            type="button">EN</button>
+          <button id="lang-fr" class="btn btn-sm btn-outline-primary" aria-pressed="false" type="button">FR</button>
+        </div>
+      </div>
+
+      <!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+      <!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+      <div class="mobile-nav d-flex align-items-center justify-content-between d-xl-none" style="width: 100%;">
+        <a href="index" class="logo d-flex align-items-center order-1">
+          <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" style="height: 32px;" />
+          <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark"
+            style="height: 32px; display:none;" />
+        </a>
+
+        <a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+          <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+          <span class="reno-btn-text">View Reno Site</span>
+        </a>
+
+        <button id="mobile-find-your-rep" class="btn btn-sm btn-outline-primary order-2" type="button"
+          aria-label="Find Your Rep" data-key="navFindAgent">Find Your Rep</button>
+
+        <!-- Single toggle button for language -->
+        <button id="mobile-lang-toggle" class="btn btn-sm btn-outline-primary order-3" type="button" aria-pressed="true"
+          aria-label="Switch language to French">EN</button>
+
+        <!-- Burger menu toggle button -->
+        <div class="navigation order-4">
+          <button id="sized" class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="myModal">
+            <span></span>
+          </button>
+
+          <div id="myModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
+            <!-- Modal content -->
+            <div class="modal-content animated zoomIn">
+              <div class="modal-header">
+                <button type="button" class="close" aria-label="Close menu">&times;</button>
+              </div>
+
+              <div class="modal-body nav">
+                <ul>
+                  <li><a href="index" data-key="navHome">Home</a></li>
+                  <li><a href="reps" data-key="navFindAgent">Find Your Rep</a></li>
+                  <li><a href="about-us" data-key="navCompany">Company</a></li>
+                  <li><a href="contact" data-key="navContact">Contact</a></li>
+                </ul>
+              </div>
+              <div class="nav-social-links">
+                <a href="https://www.instagram.com/renolighting" aria-label="Instagram"><i
+                    class="bi bi-instagram"></i></a>
+                <a href="https://ca.linkedin.com/company/reno-lighting" aria-label="LinkedIn" target="_blank"
+                  rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+  </header>
+
+
+
+  <!-- CHANGED: use site main wrapper and add same container as header around collection content -->
+  <main class="main main-content-wrapper" role="main" aria-label="Product collection page">
+    <div class="container-fluid container-xl" style="padding: 40px 20px;">
+
+      <h1 class="collection-page-title title-font" data-key="productsTitle">Products</h1>
+
+      <!-- Search bar -->
+      <!-- Add this search bar markup inside the container, after the <h1> and before <nav class="filters"> -->
+      <div class="search-bar mb-4 text-center">
+        <label for="product-search-input" class="visually-hidden" data-key="searchLabel">Search products</label>
+        <input type="search" id="product-search-input" class="form-control" autocomplete="off"
+          data-key="searchPlaceholder" placeholder="Search" style="max-width: 650px;">
+      </div>
+
+
+
+      <nav class="filters" aria-label="Product filters">
+        <button type="button" class="filter-btn active" data-filter="all" data-key="all"
+          aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="Indoor" data-key="indoor"
+          aria-pressed="false">Indoor</button>
+        <button type="button" class="filter-btn" data-filter="Outdoor" data-key="outdoor"
+          aria-pressed="false">Outdoor</button>
+        <button type="button" class="filter-btn" data-filter="Pendant" data-key="pendant"
+          aria-pressed="false">Pendant</button>
+        <button type="button" class="filter-btn" data-filter="Recessed" data-key="recessed"
+          aria-pressed="false">Recessed</button>
+        <button type="button" class="filter-btn" data-filter="Shape" data-key="shape"
+          aria-pressed="false">Shape</button>
+        <button type="button" class="filter-btn" data-filter="Surface" data-key="surface"
+          aria-pressed="false">Surface</button>
+      </nav>
+
+      <section class="products-grid" aria-live="polite" aria-label="Product grid">
+
+        <article class="product-card" data-series="Aim Series" aria-label="Indirect Cureved Panel, Aim Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-aerolux" aria-label="View Indirect Curved Panel - Aim Series">
+              <img src="/assets/img/Thumbnails/reno-aero.png" alt="Field Adjustable Distribution Area Light"
+                class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Aerolux</p>
+            <p class="product-name" data-key="productAero"></p>
+            <p class="product-filter">Outdoor</p>
+
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Aim Series" aria-label="Indirect Cureved Panel, Aim Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-aim" aria-label="View Indirect Curved Panel - Aim Series">
+              <img src="/assets/img/Thumbnails/reno_aim.png" alt="Indirect Cureved Panel" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Aim</p>
+            <p class="product-name" data-key="productAim">Indirect Curved Panel</p>
+            <p class="product-filter">Recessed</p>
+            <p class="product-filter">Indoor</p>
+
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Eclipse Series"
+          aria-label="Modular Linear Strip System, Array Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-array-hex"
+              aria-label='"Hexagon" Modular Linear Strip System - Array Series'>
+              <img src="/assets/img/Thumbnails/reno_hexagon.png" alt='"Hexagon" Modular Linear Strip System'
+                class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Array</p>
+            <p class="product-name" data-key="productArrayHex">Hexagon</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Shapes</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Eclipse Series"
+          aria-label="Modular Linear Strip System, Array Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-array" aria-label="View Modular Linear Strip System - Array Series">
+              <img src="/assets/img/Thumbnails/reno_array.png" alt="Modular Linear Strip System" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Array</p>
+            <p class="product-name" data-key="productArrayLinear">Linear Strip System</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Array Series" aria-label="Modular Linear Strip System, Array Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-array-x"
+              aria-label='View "X" Modular Linear Strip System - Array Series'>
+              <img src="/assets/img/Thumbnails/reno_x.png" alt='"X" Modular Linear Strip System' class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Array</p>
+            <p class="product-name">X</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Shapes</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Arte Series"
+          aria-label="Adjustable Cylinder Downlights, Arte Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-arte-adjustable"
+              aria-label='View Adjustable Cylinder Downlights, Arte Series'>
+              <img src="/assets/img/arte/arte_bk_2.png" alt='"X" Modular Linear Strip System' class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Arte</p>
+            <p class="product-name" data-key="productArteAdjCyl">Adjustable Cylinder Downlights</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+
+        <article class="product-card" data-series="Arte Series" aria-label="Cylinder Downlights, Arte Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-arte-cylinder" aria-label='View Cylinder Downlights - Arte Series'>
+              <img src="/assets/img/arte/arte_bk.png" alt='"X" Modular Linear Strip System' class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Arte</p>
+            <p class="product-name" data-key="productArteCyl">Cylinder Downlights</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+
+        <article class="product-card" data-series="Aura Series" aria-label="Mini Potlights, Aura Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-aura-mini.html" aria-label="View Mini Potlights - Aura Series">
+              <img src="/assets/img/aura-mini/square-black.png" alt="Mini Potlights" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Aura</p>
+            <p class="product-name" data-key="productAuraMini">Mini Potlights</p>
+            <p class="product-filter">Recessed</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Aura Series" aria-label="Regressed Gimbals, Aura Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-aura" aria-label="View Regressed Gimbals - Aura Series">
+              <img src="/assets/img/Thumbnails/reno_aura.png" alt="Regressed Gimbals" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Aura</p>
+            <p class="product-name" data-key="productAura">Regressed Gimbal</p>
+            <p class="product-filter">Recessed</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Aurora Series" aria-label="Regressed Gimbals, Aura Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-aurora" aria-label="View Regressed Gimbals - Aura Series">
+              <img src="/assets/img/aurora/[R34404] RENO-CIRSUS-36-DV-MW-MCCT-BK .png" alt="Regressed Gimbals"
+                class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Aurora</p>
+            <p class="product-name" data-key="productAurora">Ring Fixtures</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Bellevue Series" aria-label="Regressed Gimbals, Aura Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-bellevue" aria-label="View Regressed Gimbals - Aura Series">
+              <img src="/assets/img/bellevue/bellevue_post_top_2.png" alt="Regressed Gimbals" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Bellevue</p>
+            <p class="product-name" data-key="productBellevue">Lantern Post Top</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Ceto Series" aria-label="UFO Highbays, Ceto Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-ceto" aria-label="View UFO Highbays - Ceto Series">
+              <img src="/assets/img/Thumbnails/reno_ceto.png" alt="UFO Highbays" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Ceto</p>
+            <p class="product-name" data-key="productCeto">UFO Highbay</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Cinema Series" aria-label="Semi-Circle Wall Packs, Cinema Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-cinema" aria-label="View Semi-Circle Wall Packs - Cinema Series">
+              <img src="/assets/img/Thumbnails/reno_cinema.png" alt="Semi-Circle Wall Packs" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Cinema</p>
+            <p class="product-name" data-key="productCinema">Semi-Circle Wall Pack</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Clair Series"
+          aria-label="Changeable Silhouette Wall Light, Clair Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-clair" aria-label="Changeable Silhouette Wall Light - Clair Series">
+              <img src="/assets/img/clair_obscure/clair_obscure_square_cover_2.png" alt="Semi-Circle Wall Packs"
+                class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Clair Obscure</p>
+            <p class="product-name" data-key="productClair">Changeable Silhouette Wall Light</p>
+            <p class="product-filter">Wall</p>
+          </div>
+          </a>
+        </article>
+
+
+        <article class="product-card" data-series="Clessidra Series"
+          aria-label="HourGlass Cylinder Sconce, Clessidra Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-clessidra"
+              aria-label="View HourGlass Cylinder Sconce - Clessidra Series">
+              <img src="/assets/img/Thumbnails/reno_clessidra.png" alt="HourGlass Cylinder Sconce" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Clessidra</p>
+            <p class="product-name" data-key="productClessidra">HourGlass Cylinder Sconce</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Eclipse Series" aria-label="Half-Moon Wall Pack, Eclipse Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-eclipse" aria-label="View Half-Moon Wall Pack - Eclipse Series">
+              <img src="/assets/img/Thumbnails/reno_eclipse.png" alt="Half-Moon Wall Pack" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Eclipse</p>
+            <p class="product-name" data-key="productEclipse">Half-Moon Wall Pack</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Eclipse Series" aria-label="Half-Moon Wall Pack, Eclipse Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-evoke" aria-label="View Half-Moon Wall Pack - Eclipse Series">
+              <img src="/assets/img/Thumbnails/reno_evoke.png" alt="Half-Moon Wall Pack" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Evoke</p>
+            <p class="product-name" data-key="productEvoke">Round Architectural Highbay</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Pendant</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Fusion Series" aria-label="Cylinder Wall Sconce, Fusion Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-fusion" aria-label="View Cylinder Wall Sconce - Fusion Series">
+              <img src="/assets/img/Thumbnails/reno_fusion.png" alt="Cylinder Wall Sconce" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Fusion</p>
+            <p class="product-name" data-key="productFusion">Cylinder Wall Sconce</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Halo Series" aria-label="Urban Post Tops, Halo Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-halo-DA" aria-label="View Urban Post Tops - Halo Series">
+              <img src="/assets/img/Thumbnails/reno_halo.png" alt="Urban Post Tops" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Halo</p>
+            <p class="product-name" data-key="producthaloDA">Double Arm Post Top</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Halo Series" aria-label="Urban Post Tops, Halo Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-halo-Urban" aria-label="View Urban Post Tops - Halo Series">
+              <img src="/assets/img/Thumbnails/reno_halo_post_top.png" alt="Urban Post Tops" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Halo</p>
+            <p class="product-name" data-key="productHaloUrban">Urban Post Top</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Lucid Series" aria-label="Bi-Directional pendant, Lucid Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-lucid" aria-label="View Bi-Directional pendant - Lucid Series">
+              <img src="/assets/img/Thumbnails/reno_lucid.png" alt="Bi-Directional pendant" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Lucid</p>
+            <p class="product-name" data-key="productLucid">Bi-Directional pendant</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Lumaflex Series" aria-label="LED Neon, Lumaflex Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-lumaflex" aria-label="View LED Neon - Lumaflex Series">
+              <img src="/assets/img/Thumbnails/reno_lumaflex.png" alt="LED Neon" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Lumaflex</p>
+            <p class="product-name" data-key="productLumaflex">Neon Strip</p>
+            <p class="product-filter">Shapes</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Noir Series" aria-label="LED Neon, Lumaflex Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-meridian" aria-label="View LED Neon - Lumaflex Series">
+              <img src="/assets/img/Thumbnails/reno_meridian.png" alt="LED Neon" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Meridian</p>
+            <p class="product-name" data-key="productMeridian"></p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Nexus Series" aria-label="Modular Lightbar, Nexus Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-nexus" aria-label="View Modular Lightbar - Nexus Series">
+              <img src="/assets/img/nexus/Images/product slider/1.png" alt="Modular Lightbar" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Nexus</p>
+            <p class="product-name" data-key="productNexus">Line-Voltage Modular Lightbar</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Recessed</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Noir Series" aria-label="LED Neon, Lumaflex Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-noir" aria-label="View LED Neon - Lumaflex Series">
+              <img src="/assets/img/Thumbnails/reno_noir.png" alt="LED Neon" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Noir</p>
+            <p class="product-name" data-key="productNoir">Decorative Dot Ceiling Fixture</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+
+        <article class="product-card" data-series="Ops Series" aria-label="Trapezoid Wall Packs, Ops Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-ops" aria-label="View Trapezoid Wall Packs - Ops Series">
+              <img src="/assets/img/ops/Op-fcwp-R1-BLK.png" alt="Trapezoid Wall Packs" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Ops</p>
+            <p class="product-name" data-key="productOps">Trapezoid Wall Pack</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Oscar Series" aria-label="Slim Wall Sconce, Oscar Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-oscar" aria-label="View Slim Wall Sconce - Oscar Series">
+              <img src="/assets/img/oscar/oscar_black.png" alt="Slim Wall Sconce" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Oscar</p>
+            <p class="product-name" data-key="productOscar">Slim Wall Sconce</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Prism Series" aria-label="Troffers, Prism Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-prism" aria-label="View Troffers - Prism Series">
+              <img src="/assets/img/Thumbnails/reno_prism.png" alt="Troffers" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Prism</p>
+            <p class="product-name" data-key="productPrism">Troffer</p>
+            <p class="product-filter">Recessed</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Rail Series" aria-label="Round Linear Strip, Rail Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-rail" aria-label="View Round Linear Strip - Rail Series">
+              <img src="/assets/img/Thumbnails/reno_rail.png" alt="Round Linear Strip" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Rail</p>
+            <p class="product-name" data-key="productRail">Round Linear Strip</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Stratos Series"
+          aria-label="Tri-illumination Vertical pendant, Stratos Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-stratos"
+              aria-label="View Tri-illumination Vertical pendant - Stratos Series">
+              <img src="/assets/img/Thumbnails/reno_stratos.png" alt="Tri-illumination Vertical pendant"
+                class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Stratos</p>
+            <p class="product-name" data-key="productStratos">Tri-illumination Vertical pendant</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Stilleto Series" aria-label="Vanity Bar Light, Stilleto Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-stiletto" aria-label="View Vanity Bar Light - Stiletto Series">
+              <img src="/assets/img/Thumbnails/reno_stilleto.png" alt="Vanity Bar Light" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Stiletto</p>
+            <p class="product-name" data-key="productStiletto">Vanity Bar Light</p>
+            <p class="product-filter">Wall</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Story Series"
+          aria-label="J-Type Modular Track Lighting System, Story Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-story-j-type"
+              aria-label="View J-Type Modular Track Lighting System - Story Series">
+              <img src="/assets/img/story-juno/Juno arkbyreno-6.png" alt="Modular Track Lighting System"
+                class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Story</p>
+            <p class="product-name" data-key="productStoryJunoType">J-Type Track Head</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Story Series"
+          aria-label="J-Type Modular Track Lighting System, Story Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-story-j-type-zoom"
+              aria-label="View J-Type Modular Track Lighting System - Story Series">
+              <img src="/assets/img/story-juno-zoom/Juno arkbyreno-9.png" alt="Modular Track Lighting System"
+                class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Story</p>
+            <p class="product-name" data-key="productStoryJunoZoom">J-Type Zoomable Track Head</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Story Series"
+          aria-label="Modular Track Lighting System, Story Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-story" aria-label="View Modular Track Lighting System - Story Series">
+              <img src="/assets/img/Thumbnails/reno_story.png" alt="Modular Track Lighting System" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Story</p>
+            <p class="product-name" data-key="productStory">Track Head</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Story Series"
+          aria-label="Modular Track Lighting System, Story Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-story-cylinder"
+              aria-label="View Modular Track Lighting System - Story Series">
+              <img src="/assets/img/story/pendent_cylinder/pendent_cylinder_bk_1.png"
+                alt="Modular Track Lighting System" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Story</p>
+            <p class="product-name" data-key="productStoryCyl">Track pendant Cylinder</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Story Series"
+          aria-label="Modular Track Lighting System, Story Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-story-strip"
+              aria-label="View Modular Track Lighting System - Story Series">
+              <img src="/assets/img/story/linear/black.png" alt="Modular Track Lighting System" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Story</p>
+            <p class="product-name" data-key="productStoryStrip">Track Linear</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Sylo Series" aria-label="Bollard, Lucid Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-sylo" aria-label="View Bollard - Lucid Series">
+              <img src="/assets/img/Thumbnails/reno_sylo.png" alt="Bollard" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Sylo</p>
+            <p class="product-name" data-key="productSylo">Bollard</p>
+            <p class="product-filter">Outdoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Telaio Series" aria-label="Grid Frame Light, Telaio Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-telaio" aria-label="View Grid Frame Light - Telaio Series">
+              <img src="/assets/img/Thumbnails/reno_teleiao.png" alt="Grid Frame Light" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Telaio</p>
+            <p class="product-name" data-key="productTelaio">Grid Frame Light</p>
+            <p class="product-filter">Surface</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Triton Series" aria-label="Linear Highbays, Triton Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-triton" aria-label="View Linear Highbays - Triton Series">
+              <img src="/assets/img/Thumbnails/reno_triton.png" alt="Linear Highbays" class="product-image"
+                loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Triton</p>
+            <p class="product-name" data-key="productTriton">Linear Highbay</p>
+            <p class="product-filter">pendant</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+        <article class="product-card" data-series="Zeta Series" aria-label="Downlights, Zeta Series">
+          <div class="product-image-bg">
+            <a class="product-link" href="product-zeta" aria-label="View Downlights - Zeta Series">
+              <img src="/assets/img/Thumbnails/reno_zeta.png" alt="Downlights" class="product-image" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <p class="product-series">Zeta</p>
+            <p class="product-name" data-key="productZeta">Downlight</p>
+            <p class="product-filter">Recessed</p>
+            <p class="product-filter">Indoor</p>
+          </div>
+          </a>
+        </article>
+
+      </section>
+
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Preloader Removed for Collection Page UX -->
+
+  <!-- Vendor JS Files -->
+  <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/php-email-form/validate.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/glightbox/js/glightbox.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/swiper/swiper-bundle.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/purecounter/purecounter_vanilla.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/isotope-layout/isotope.pkgd.min.js?v=<?php echo time(); ?>"></script>
+
+  <script src="/assets/js/collection.js?v=<?php echo time(); ?>"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.cells.min.js"></script>
+
+
+  <script src="/assets/js/main.js?v=<?php echo time(); ?>"></script>
+</body>
+
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Find a Rep</title>
+  <meta name="description" content="" />
+  <meta name="keywords" content="" />
+
+<!-- Favicons -->
+<link href="/assets/img/favicon.png" rel="icon">
+<link href="/assets/img/favicon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Vendor CSS Files -->
+  <link href="/assets/vendor/bootstrap/css/bootstrap.min.css?v=<?php echo time(); ?>" rel="stylesheet" />
+  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css?v=<?php echo time(); ?>" rel="stylesheet" />
+  <link href="/assets/vendor/glightbox/css/glightbox.min.css?v=<?php echo time(); ?>" rel="stylesheet" />
+  <link href="/assets/vendor/swiper/swiper-bundle.min.css?v=<?php echo time(); ?>" rel="stylesheet" />
+
+  <!-- Main CSS File -->
+  <link href="/assets/css/main.css?v=<?php echo time(); ?>" rel="stylesheet" />
+
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "umgk98y55x");
+</script>
+  
+</head>
+
+<body class="index-page">
+<header id="header" class="header d-flex align-items-center fixed-top">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between" style="padding: 0 20px;">
+
+    <!-- Desktop nav group: logo + nav + utilities, visible only on desktop -->
+    <div class="d-flex align-items-center desktop-nav" style="gap: 2rem;">
+      <a href="index" class="logo d-flex align-items-center">
+        <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" />
+        <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark" />
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul class="d-flex mb-0 align-items-center" style="gap: 1.5rem;">
+          <li><a href="collection" data-key="navProducts"></a></li>
+          <li><a href="/about-us" data-key="navCompany"></a></li>
+          <li><a href="/contact" data-key="navContact"></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="nav-utilities d-flex align-items-center gap-2 find-rep-fr desktop-nav">
+      <a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+        <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+        <span class="reno-btn-text">View Reno Site</span>
+      </a>
+      <button id="find-your-rep" class="btn btn-sm btn-outline-primary" type="button" aria-label="Find Your Rep" data-key="navFindAgent">Find Your Rep</button>
+
+      <div class="language-toggle d-flex align-items-center gap-2">
+        <button id="lang-en" class="btn btn-sm btn-outline-primary active" aria-pressed="true" type="button">EN</button>
+        <button id="lang-fr" class="btn btn-sm btn-outline-primary" aria-pressed="false" type="button">FR</button>
+      </div>
+    </div>
+
+<!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+<!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+<div class="mobile-nav d-flex align-items-center justify-content-between d-xl-none" style="width: 100%;">
+<a href="index" class="logo d-flex align-items-center order-1">
+  <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" style="height: 32px;" />
+  <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark" style="height: 32px; display:none;" />
+</a>
+
+<a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+  <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+  <span class="reno-btn-text">View Reno Site</span>
+</a>
+
+<button id="mobile-find-your-rep" class="btn btn-sm btn-outline-primary order-2" type="button" aria-label="Find Your Rep" data-key="navFindAgent">Find Your Rep</button>
+
+<!-- Single toggle button for language -->
+<button id="mobile-lang-toggle" class="btn btn-sm btn-outline-primary order-3" type="button" aria-pressed="true" aria-label="Switch language to French">EN</button>
+
+<!-- Burger menu toggle button -->
+<div class="navigation order-4">
+  <button id="sized" class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="myModal">
+    <span></span>        
+  </button>
+
+  <div id="myModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
+    <!-- Modal content -->
+    <div class="modal-content animated zoomIn">
+      <div class="modal-header">
+        <button type="button" class="close" aria-label="Close menu">&times;</button>
+      </div>
+
+      <div class="modal-body nav">
+        <ul>
+          <li><a href="index" data-key="navHome">Home</a></li>
+          <li><a href="collection" data-key="navProducts">Products</a></li>
+          <li><a href="reps" data-key="navFindAgent">Find Your Rep</a></li>
+          <li><a href="about-us" data-key="navCompany">Company</a></li>
+        </ul>         
+    </div>
+    <div class="nav-social-links">
+      <a href="https://www.instagram.com/renolighting" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://ca.linkedin.com/company/reno-lighting" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+  </div>
+</div>
+</div>
+
+
+</header>
+
+
+  <main class="main main-content-wrapper" role="main" aria-label="Find a rep page" style="padding-top: 120px;">
+<!-- Replace the existing country toggle, page title, and map container with the following -->
+<div class="row align-items-center mb-4">
+
+  <!-- Add this block inside the <main> tag, before the existing rep finder content -->
+
+<section id="contact-form-section" class="container my-5" aria-label="Contact Form">
+  <h2 class="mb-4 title-font" data-key="contactUsTitle">Contact Us</h2>
+  <form id="contact-form" novalidate>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label for="firstName" class="form-label" data-key="firstName">First Name</label>
+        <input type="text" class="form-control" id="firstName" name="firstName" required aria-required="true" />
+        <div class="invalid-feedback" data-key="firstNameFeed">Please enter your first name.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="lastName" class="form-label" data-key="lastName" >Last Name</label>
+        <input type="text" class="form-control" id="lastName" name="lastName" required aria-required="true" />
+        <div class="invalid-feedback" data-key="lastNameFeed">Please enter your last name.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="email" class="form-label" data-key="email">Email</label>
+        <input type="email" class="form-control" id="email" name="email" required aria-required="true" />
+        <div class="invalid-feedback" data-key="emailFeed">Please enter a valid email address.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="postalCode" class="form-label" data-key="postal">Postal/Zip Code</label>
+        <input type="text" class="form-control" id="postalCode" name="postalCode" required aria-required="true" />
+        <div class="invalid-feedback" data-key="postalFeed">Please enter your postal or zip code.</div>
+      </div>
+      <div class="col-12">
+        <label for="message" class="form-label" data-key="message">Message</label>
+        <textarea class="form-control" id="message" name="message" rows="5" required aria-required="true"></textarea>
+        <div class="invalid-feedback" data-key="messageFeed">Please enter a message.</div>
+      </div>
+      <div class="col-12">
+        <button type="submit" class="btn btn-primary" data-key="submit">Send Message</button>
+      </div>
+    </div>
+  </form>
+</section>
+
+<script>
+  // Bootstrap form validation
+  (function () {
+    'use strict'
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', function (event) {
+      if (!form.checkValidity()) {
+        event.preventDefault()
+        event.stopPropagation()
+      } else {
+        event.preventDefault();
+        // Here you can add your form submission logic (e.g., AJAX call)
+        alert('Thank you for your message! We will get back to you soon.');
+        form.reset();
+        form.classList.remove('was-validated');
+      }
+      form.classList.add('was-validated');
+    }, false);
+  })();
+</script>
+</div>
+
+
+
+      <div id="find-rep-container" aria-live="polite" aria-atomic="true" aria-relevant="additions" role="list">
+
+        <!-- Rep 1 -->
+        <div class="rep-box" data-country="us" data-key="rep1" role="listitem" >
+          <p><strong><span data-key="rep1Company"></span></strong></p>
+          <br>
+            <p data-key="title1" >VP of Sales</p>
+            <p>(514)-449-5551</p>
+            <p><a href="mailto:david@ax7ltg.com" class="rep-email">jean-claude@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- end Rep 1 -->
+
+          <!-- Rep 2 -->
+        <div class="rep-box" data-country="us" data-key="rep2" role="listitem" >
+          <p><strong><span data-key="rep2Company"></span></strong></p>
+          <br>
+            <p data-key="title2" >National Projects/Product Manager</p>
+            <p>(416)-910-7412</p>
+            <p><a href="mailto:robert@renolighting.com" class="rep-email">robert@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 2 -->
+
+            <!-- Rep 3 -->
+        <div class="rep-box" data-country="us" data-key="rep3" role="listitem" >
+          <p><strong><span data-key="rep3Company"></span></strong></p>
+          <br>
+            <p data-key="title3" >National Sales Manager</p>
+            <p>(647)-892-8991</p>
+            <p><a href="mailto:miranda@renolighting.com" class="rep-email">miranda@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 3 -->
+
+            <!-- Rep 11 -->
+        <div class="rep-box" data-country="us" data-key="rep11" role="listitem" >
+          <p><strong><span data-key="rep11Company"></span></strong></p>
+          <br>
+            <p data-key="title11" >Director of Sales, USA</p>
+            <p>(954)-655-1263</p>
+            <p><a href="mailto:shelley@renolighting.com" class="rep-email">shelley@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 11 -->
+
+            <!-- Rep 4 -->
+        <div class="rep-box" data-country="us" data-key="rep4" role="listitem" >
+          <p><strong><span data-key="rep4Company"></span></strong></p>
+          <br>
+            <p data-key="title4" >Director of Regional Sales East</p>
+            <p>(416)-984-1271</p>
+            <p><a href="mailto:christine@renolighting.com" class="rep-email">christine@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 4 -->
+
+            <!-- Rep 12 -->
+        <div class="rep-box" data-country="us" data-key="rep12" role="listitem" >
+          <p><strong><span data-key="rep12Company"></span></strong></p>
+          <br>
+            <p data-key="title12" ></p>
+            <p>(514)-714-8071</p>
+            <p><a href="mailto:lorenzo@renolighting.com" class="rep-email">lorenzo@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 12 -->
+
+            <!-- Rep 5 -->
+        <div class="rep-box" data-country="us" data-key="rep5" role="listitem" >
+          <p><strong><span data-key="rep5Company"></span></strong></p>
+          <br>
+            <p data-key="title5" >Account Manager</p>
+            <p>(705)-716-5697</p>
+            <p><a href="mailto:karyn@renolighting.com" class="rep-email">karyn@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 5 -->
+
+            <!-- Rep 7 -->
+        <div class="rep-box" data-country="us" data-key="rep7" role="listitem" >
+          <p><strong><span data-key="rep7Company"></span></strong></p>
+          <br>
+            <p data-key="title7" >Account Manager - South Western Ontario</p>
+            <p>(519)-282-5688</p>
+            <p><a href="mailto:mprivitera@renolighting.com" class="rep-email">acropley@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 7 -->
+
+            <!-- Rep 8 -->
+        <div class="rep-box" data-country="us" data-key="rep8" role="listitem" >
+          <p><strong><span data-key="rep8Company"></span></strong></p>
+          <br>
+            <p data-key="title8" >Account Manager - GTA East</p>
+            <p>(905)-604-4666</p>
+            <p><a href="mailto:alexa@renolighting.com" class="rep-email">alexa@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 8 -->
+
+            <!-- Rep 9 -->
+        <div class="rep-box" data-country="us" data-key="rep9" role="listitem" >
+          <p><strong><span data-key="rep9Company"></span></strong></p>
+          <br>
+            <p data-key="title9" >Customer Service Manager</p>
+            <p>(905)-604-4666 ext: 101</p>
+            <p><a href="mailto:micheal@renolighting.com" class="rep-email">micheal@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 9 -->
+
+            <!-- Rep 10 -->
+        <div class="rep-box" data-country="us" data-key="rep10" role="listitem" >
+          <p><strong><span data-key="rep10Company"></span></strong></p>
+          <br>
+            <p data-key="title10" >RMA / Warranty</p>
+            <p>(905)-604-4666 ext: 109</p>
+            <p><a href="mailto:eric@renolighting.com" class="rep-email">eric@renolighting.com</a></p>
+            <br>
+          </div>
+            <!-- Rep 10 -->
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/php-email-form/validate.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/glightbox/js/glightbox.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/swiper/swiper-bundle.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/purecounter/purecounter_vanilla.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/isotope-layout/isotope.pkgd.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/js/contact.js?v=<?php echo time(); ?>"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.cells.min.js"></script>
+
+
+
+ 
+
+<!-- Google Maps API script with your API key -->
+<script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY"></script>
+
+  <!-- Main JS File -->
+  <script src="/assets/js/main.js?v=<?php echo time(); ?>"></script>
+
+</body>
+
+</html>

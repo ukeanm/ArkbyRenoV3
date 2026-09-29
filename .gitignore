@@ -1,0 +1,16 @@
+# Operating system files
+.DS_Store
+._*
+__MACOSX/
+
+# Local secrets and server data
+.env
+.env.*
+!.env.example
+*.log
+error_log
+.well-known/
+
+# Local dependencies
+node_modules/
+__pycache__/

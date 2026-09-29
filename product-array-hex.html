@@ -1,0 +1,479 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Array Series - Hexagon</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+  
+  <!-- Favicons -->
+  <link href="/assets/img/favicon.png" rel="icon">
+  <link href="/assets/img/favicon.png" rel="apple-touch-icon">
+  
+    <!-- Fonts -->
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  
+  <!-- Vendor CSS Files -->
+  <link href="/assets/vendor/bootstrap/css/bootstrap.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/vendor/glightbox/css/glightbox.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/vendor/swiper/swiper-bundle.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="/assets/css/main.css?v=<?php echo time(); ?>" rel="stylesheet">
+  
+    <!-- Preload Files -->
+    <link rel="preload" as="image" href="/assets/img/smt_led_grid_homepage.png" imagesrcset="/assets/img/smt_led_grid_homepage.png" />
+
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "umgk98y55x");
+  </script>
+  
+    </head>
+  
+  <body class="index-page">
+  
+    <header id="header" class="header d-flex align-items-center fixed-top">
+      <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between" style="padding: 0 20px;">
+    
+        <!-- Desktop nav group: logo + nav + utilities, visible only on desktop -->
+        <div class="d-flex align-items-center desktop-nav" style="gap: 2rem;">
+          <a href="index" class="logo d-flex align-items-center">
+            <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" />
+            <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark" />
+          </a>
+    
+          <nav id="navmenu" class="navmenu">
+            <ul class="d-flex mb-0 align-items-center" style="gap: 1.5rem;">
+              <li><a href="collection" data-key="navProducts"></a></li>
+              <li><a href="/about-us" data-key="navCompany"></a></li>
+              <li><a href="/contact" data-key="navContact"></a></li>
+            </ul>
+          </nav>
+        </div>
+    
+        <div class="nav-utilities d-flex align-items-center gap-2 find-rep-fr desktop-nav">
+          <a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+            <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+            <span class="reno-btn-text">View Reno Site</span>
+          </a>
+          <button id="find-your-rep" class="btn btn-sm btn-outline-primary" type="button" aria-label="Find Your Rep" data-key="navFindAgent">Find Your Rep</button>
+    
+          <div class="language-toggle d-flex align-items-center gap-2">
+            <button id="lang-en" class="btn btn-sm btn-outline-primary active" aria-pressed="true" type="button">EN</button>
+            <button id="lang-fr" class="btn btn-sm btn-outline-primary" aria-pressed="false" type="button">FR</button>
+          </div>
+        </div>
+    
+  <!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+  <!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+  <div class="mobile-nav d-flex align-items-center justify-content-between d-xl-none" style="width: 100%;">
+    <a href="index" class="logo d-flex align-items-center order-1">
+      <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" style="height: 32px;" />
+      <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark" style="height: 32px; display:none;" />
+    </a>
+
+    <a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+      <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+      <span class="reno-btn-text">View Reno Site</span>
+    </a>
+  
+    <button id="mobile-find-your-rep" class="btn btn-sm btn-outline-primary order-2" type="button" aria-label="Find Your Rep" data-key="navFindAgent">Find Your Rep</button>
+  
+    <!-- Single toggle button for language -->
+    <button id="mobile-lang-toggle" class="btn btn-sm btn-outline-primary order-3" type="button" aria-pressed="true" aria-label="Switch language to French">EN</button>
+  
+    <!-- Burger menu toggle button -->
+    <div class="navigation order-4">
+      <button id="sized" class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="myModal">
+        <span></span>        
+      </button>
+  
+      <div id="myModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
+        <!-- Modal content -->
+        <div class="modal-content animated zoomIn">
+          <div class="modal-header">
+            <button type="button" class="close" aria-label="Close menu">&times;</button>
+          </div>
+  
+          <div class="modal-body nav">
+            <ul>
+              <li><a href="index" data-key="navHome">Home</a></li>
+              <li><a href="collection" data-key="navProducts">Products</a></li>
+              <li><a href="reps" data-key="navFindAgent">Find Your Rep</a></li>
+              <li><a href="about-us" data-key="navCompany">Company</a></li>
+              <li><a href="contact" data-key="navContact">Contact</a></li>
+            </ul>         
+        </div>
+        <div class="nav-social-links">
+          <a href="https://www.instagram.com/renolighting" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://ca.linkedin.com/company/reno-lighting" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+  
+  
+    </header>
+
+  <!-- Replace the current main opening tag -->
+<main class="main main-content-wrapper" style="padding-top:125px; background-color: var(--blend-page-bg, #ffffff);">
+    <section class="product-detail-section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 product-info-detail">
+            <h1 class="product-template-name mb-2 scroll-animate" data-key="productName"></h1>
+            <h4 class="product-subheading mb-4 scroll-animate" data-key="productSubheading"></h4>
+            <p class="product-description mb-4 scroll-animate" data-key="productDescription"></p>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="swiper product-image-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="/assets/img/Thumbnails/reno_hexagon.png" alt="Product Image 1" class="img-fluid rounded" loading="lazy" />
+                </div>
+              </div>
+              <div class="product-swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-data-section">
+      <div class="container">
+        <div class="row g-5">
+        <!-- Left Column -->
+          <div class="col-lg-3" style="margin-top: 0px;" >
+            <h2 class="product-section-2-titles scroll-animate" data-key="specificationsTitle"></h2>
+             <ul class="construction-list-l list-unstyled">
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="construction"></h6>
+                <div class="spec-value">
+                  <ul class="wattage-details body-details" data-key="bodyAndCompositionList"></ul>
+                  <ul class="wattage-details body-details" data-key="bodyAndCompositionList2"></ul>
+                  <ul class="wattage-details body-details" data-key="bodyAndCompositionList3"></ul>
+                </div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="dimensions"></h6>
+                <div class="spec-value">
+                  <ul class="wattage-details bold" data-key="model1"></ul>                 
+                  <ul class="wattage-details" data-key="model1L"></ul>
+                  <ul class="wattage-details" data-key="model1W"></ul>
+                  <ul class="wattage-details" data-key="model1H"></ul>
+                  <br>
+                  <ul class="wattage-details bold" data-key="model2"></ul>                 
+                  <ul class="wattage-details" data-key="model2L"></ul>
+                  <ul class="wattage-details" data-key="model2W"></ul>
+                  <ul class="wattage-details" data-key="model2H"></ul>
+                  <br>
+                  <ul class="wattage-details bold" data-key="model3"></ul>                 
+                  <ul class="wattage-details" data-key="model3L"></ul>
+                  <ul class="wattage-details" data-key="model3W"></ul>
+                  <ul class="wattage-details" data-key="model3H"></ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+<!-- Center Column -->
+          <div class="col-lg-3"  style="margin-top: 0px;">
+            <br>
+            <br>
+            <ul class="construction-list-l2 list-unstyled">
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="lightRatio"></h6>
+                <div class="spec-value" data-key="ratio1"></div>
+                <div class="spec-value" data-key="ratio2"></div>
+                <div class="spec-value" data-key="ratio3"></div>
+                <div class="spec-value" data-key="ratio4"></div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="voltage"></h6>
+                <div class="spec-value">120-347V</div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="wattageSelectable"></h6>
+                <div class="spec-value">
+                  <ul class="wattage-details" data-key="wattageDetails"></ul>
+                  <ul class="wattage-details" data-key="wattageDetails2"></ul>
+                  <ul class="wattage-details" data-key="wattageDetails3"></ul>
+                </div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="cctSelectable"></h6>
+                <div class="spec-value" data-key="cctValue"></div>
+              </li> 
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="lumens"></h6>
+                <div class="spec-value"> 
+                <ul class="wattage-details" data-key="lumensValue"></ul>
+                <ul class="wattage-details" data-key="lumensValue2"></ul>
+              </div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="operatingTempTitle"></h6>
+                <div class="spec-value"> 
+                <ul class="wattage-details" data-key="operatingTempList"></ul>
+              </div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="lifeHoursTitle"></h6>
+                <div class="spec-value"> 
+                <ul class="wattage-details" data-key="lifeHoursList"></ul>
+              </div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="ugrTitle"></h6>
+                <div class="spec-value"> 
+                <ul class="wattage-details" data-key="ugrValue"></ul>
+              </div>
+              </li>
+            </ul>
+          </div>
+<!-- Right Column -->
+          <div class="col-lg-3" style="margin-top: 0px;">
+            <br>
+            <br>
+            <ul class="construction-list-l3 list-unstyled">
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="efficacy"></h6>
+                <div class="spec-value" data-key="efficacyValue"></div>
+                <div class="spec-value" data-key="efficacyValue2"></div>
+                <div class="spec-value" data-key="efficacyValue3"></div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="cri"></h6>
+                <div class="spec-value" data-key="criValue"></div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="dimming"></h6>
+                <div class="spec-value" data-key="dimmingValue"></div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="mounting"></h6>
+                <div class="spec-value" data-key="mountingValue"></div>
+              </li>
+              <li class="spec-item scroll-animate">
+                <h6 class="spec-title" data-key="warrantyTitle"></h6>
+                <div class="spec-value" data-key="warrantyList"></div>
+              </li>
+              <h6 class="spec-title" data-key="availableFinishesTitle"></h6>
+            <div class="available-finishes scroll-animate" style="display: flex; gap: 2rem; flex-wrap: wrap; align-items: center; padding: 5px 0px;">
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <img src="/assets/img/zeta_downlight/finishes/White.svg" alt="White" width="25" height="25" />
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <img src="/assets/img/zeta_downlight/finishes/Black Finish.svg" alt="black" width="25" height="25" />
+              </div>
+            </div>
+              <h6 class="spec-title" data-key="certificationsAndComplianceTitle"></h6>
+            <div class="available-finishes scroll-animate" style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 5px 0px;">
+              <div class="scroll-animate" style="display: flex; align-items: center; gap: 0.5rem;">
+                <img src="/assets/img/icon/DLC Premium.svg" alt="White" width="40" height="40" />
+              </div>
+              <div class="scroll-animate" style="display: flex; align-items: center; gap: 0.5rem;">
+                <img src="/assets/img/icon/UL.svg" alt="Black" width="40" height="40" />
+              </div>
+            </div>
+            </ul>
+          </div>
+
+          <div class="col-lg-3" style="margin-top: 0px;">
+            <h2 class="product-section-2-titles scroll-animate" data-key="downloadsTitle"></h2>
+          <div class="document-buttons d-grid gap-3">
+          
+            <!-- English Downloads -->
+            <div id="downloads-en" class="downloads-lang">
+              <a href="/assets/documents/array/english/array-spec-sheet.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" preview>
+                <span><i class="me-2"></i><span data-key="specSheet"></span></span>
+                <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+              </a>
+              <a href="/assets/documents/array/english/array-install-guide.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" preview>
+                <span><i class="me-2"></i><span data-key="installationGuide"></span></span>
+                <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+              </a>
+              <a href="/assets/documents/array/english/array-sell-sheet.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" preview>
+                <span><i class="me-2"></i><span data-key="sellSheet"></span></span>
+                <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+              </a>
+              <a href="/assets/documents/array/english/array-ies.zip" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" preview>
+                <span><i class="me-2"></i><span data-key="iesFile"></span></span>
+                <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+              </a>
+            </div>
+          
+            <!-- French Downloads -->
+            <div id="downloads-fr" class="downloads-lang" style="display:none;">
+              <a href="/assets/documents/array/french/array-spec-sheet-fr.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" preview>
+                <span><i class="me-2"></i><span data-key="specSheet"></span></span>
+                <img src="/assets/img/Download Icon.svg" alt="Télécharger" width="24" height="24" />
+              </a>
+              <a href="/assets/documents/array/french/array-sell-sheet-fr.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" preview>
+                <span><i class="me-2"></i><span data-key="sellSheet"></span></span>
+                <img src="/assets/img/Download Icon.svg" alt="Télécharger" width="24" height="24" />
+              </a>
+              <a href="/assets/documents/array/english/array-ies.zip" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" preview>
+                <span><i class="me-2"></i><span data-key="iesFile"></span></span>
+                <img src="/assets/img/Download Icon.svg" alt="Télécharger" width="24" height="24" />
+              </a>
+            </div>
+          </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    
+    <!-- Insert right before <section class="other-models-section"> -->
+    <!-- Other Models Section -->
+    <section class="other-models-section scroll-animate" id="other-models-section">
+      <div class="container">
+        <h2 class="mb-4 zeta-models-title font-white" data-key="zetaModelsTitle"></h2>
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <div class="other-model-card p-3" style="background: #dededd; border-radius: 20px; text-align: center;">
+              <div class="swiper model-image-swiper mb-3">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="/assets/img/array/array_hexagon_2" alt="Model B - Image 1" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+              <h5 class="zeta-models-product-name " data-key="modelBName"></h5>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="other-model-card p-3" style="background: #dededd; border-radius: 20px; text-align: center;">
+              <div class="swiper model-image-swiper mb-3">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="/assets/img/array/array_hexagon_3.png" alt="Model B - Image 1" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+              <h5 class="zeta-models-product-name " data-key="modelCName"></h5>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="gallery-section" id="gallery-section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <div class="gallery-item position-relative" style="overflow: hidden; cursor: pointer;">
+              <img src="/assets/img/array/application/hex/array_hexagon.png" alt="Model A - Image 1" class="img-fluid w-100" loading="lazy" style="border-radius: 20px;" />
+              <div class="gallery-overlay">
+                <h5 class="mb-1 img-text-hover" data-key="modelEName"></h5>
+              </div>
+            </div>
+          </div>
+    
+          <div class="col-12 col-md-6">
+            <div class="gallery-item position-relative" style="overflow: hidden; cursor: pointer;">
+              <img src="/assets/img/array/application/hex/Array_2_hexagon.png" alt="Model B - Image 1" class="img-fluid w-100" loading="lazy" style="border-radius: 20px;" />
+              <div class="gallery-overlay">
+                <h5 class="mb-1 img-text-hover" data-key="modelFName"></h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="other-models-section">
+      <div class="container">
+        <h2 class="mb-4 zeta-models-title scroll-animate" data-key="relatedProductsTitle">Related Products</h2>
+        <div class="row g-4 related-models-products">
+
+          <div class="col-md-3">
+            <a href="product-array-x" class="text-decoration-none text-reset">
+              <div class="other-model-card p-3" style="background: #DEDEDD; border-radius: 20px; text-align: center;">
+                <div class="swiper model-image-swiper mb-3">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <img src="/assets/img/Thumbnails/reno_x.png" alt="Model A - Image 1" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+                <h5 class="zeta-models-product-name" data-key="relatedProduct1Name">Array</h5>
+                <p class="mb-0 zeta-part-numbers" data-key="relatedProduct1Desc"></p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-3">
+            <a href="product-array" class="text-decoration-none text-reset">
+              <div class="other-model-card p-3" style="background: #DEDEDD; border-radius: 20px; text-align: center;">
+                <div class="swiper model-image-swiper mb-3">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <img src="/assets/img/Thumbnails/reno_array.png" alt="Model A - Image 1" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+                <h5 class="zeta-models-product-name" data-key="relatedProduct2Name">Array</h5>
+                <p class="mb-0 zeta-part-numbers" data-key="relatedProduct2Desc"></p>
+              </div>
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <div id="footer-placeholder"></div>
+  
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/php-email-form/validate.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/glightbox/js/glightbox.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/swiper/swiper-bundle.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/purecounter/purecounter_vanilla.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js?v=<?php echo time(); ?>"></script>
+  <script src="/assets/vendor/isotope-layout/isotope.pkgd.min.js?v=<?php echo time(); ?>"></script>
+  <!-- Add GSAP + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <script src="/assets/js/array-hex.js?v=<?php echo time(); ?>"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.cells.min.js"></script>
+
+
+  <!-- Main JS File -->
+  <script src="/assets/js/main.js?v=<?php echo time(); ?>"></script>
+</body>
+
+</html>

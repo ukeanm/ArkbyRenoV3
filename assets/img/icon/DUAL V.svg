@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_5" data-name="Layer 5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 35">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #231f20;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-3 {
+        font-family: GeForce-Bold, GeForce;
+        font-size: 4.53px;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="4" y="4" width="27" height="27" rx="3.4" ry="3.4"/>
+  <path class="cls-2" d="M27.09,5.94c1.09,0,1.97.88,1.97,1.97v19.17c0,1.09-.88,1.97-1.97,1.97H7.91c-1.09,0-1.97-.88-1.97-1.97V7.91c0-1.09.88-1.97,1.97-1.97h19.17M27.09,5.38H7.91c-1.4,0-2.54,1.14-2.54,2.54v19.17c0,1.4,1.14,2.54,2.54,2.54h19.17c1.4,0,2.54-1.14,2.54-2.54V7.91c0-1.4-1.14-2.54-2.54-2.54h0Z"/>
+  <text class="cls-3" transform="translate(7.74 27.62)"><tspan x="0" y="0">120-3</tspan><tspan class="cls-4" x="11.52" y="0">4</tspan><tspan x="14" y="0">7V</tspan></text>
+  <text class="cls-3" transform="translate(9.61 10.57)"><tspan x="0" y="0">DUAL V</tspan></text>
+  <path class="cls-2" d="M17.5,22.83c2.94,0,5.33-2.39,5.33-5.33s-2.39-5.33-5.33-5.33-5.33,2.39-5.33,5.33,2.39,5.33,5.33,5.33ZM18.39,14.54l-.4,2.37h2.47l-3.85,3.55.4-2.37h-2.47l3.85-3.55Z"/>
+</svg>

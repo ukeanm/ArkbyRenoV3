@@ -1,0 +1,131 @@
+<footer id="footer" class="footer position-relative vanta-footer-background">
+  <div class="footer-bg-frost">
+
+    <div class="container">
+      <div class="row align-items-start">
+        <div class="col-lg-8 col-md-12">
+          <div class="footer-company">
+            <div class="footer-company-title">
+            </div>
+
+            <div class="footer-links">
+              <h4 data-key="footerNavigationTitle">Navigation</h4>
+              <ul class="footer-nav">
+                <li><a href="https://www.arkbyreno.com" data-key="navHome">Home</a></li>
+                <li><a href="collection" data-key="navProducts">Products</a></li>
+                <li><a href="about-us" data-key="navCompany">Company</a></li>
+                <li><a href="contact" data-key="navContact">Contact</a></li>
+                <li><a href="reps" data-key="navFindAgent">Find An Agent</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="location-social col-lg-4 col-md-12">
+          <div class="footer-contact">
+            <h4 data-key="navContact">Contact</h4>
+            <ul class="contact-list">
+              <li>
+                <p>9133 Leslie Street, #120<br>Richmond Hill, ON l4B 4N1</p>
+              </li>
+              <li>
+                <p>(905) 604-4666</p>
+              </li>
+              <li>
+                <p>info@renolighting.com</p>
+              </li>
+            </ul>
+          </div>
+          <br>
+          <div class="footer-social">
+            <h4>Socials</h4>
+            <div class="social-links">
+              <a href="https://www.instagram.com/renolighting" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="https://ca.linkedin.com/company/reno-lighting" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-7">
+          <h5 class="h5-footer mb-0 me-4">ArkByReno</h5>
+        </div>
+
+        <div class="col-lg-5" style="margin-top:25px;">
+          <h4 style="text-align: end; font-size: 16px; font-weight: 300;" data-key="newsletterTitle">Join our list for the latest news and updates</h4>
+          <form id="newsletter-form" action="newsletter-subscribe.php" method="post" class="d-flex mb-0">
+            <input type="email" name="email" placeholder="Enter your email" required class="form-control me-2" />
+            <button type="submit" id="subscribe-button" class="btn-newsletter" data-key="subscribeBtn">Subscribe</button>
+          </form>
+          <div id="newsletter-message" style="text-align: end; margin-top: 8px; font-size: 14px; font-weight: 300;"></div>
+
+          <script>
+            document.addEventListener("DOMContentLoaded", function() {
+              const form = document.querySelector("#newsletter-form");
+              if (!form) return;
+              const emailInput = form.querySelector('input[name="email"]');
+              const submitBtn = form.querySelector('button[type="submit"]');
+              let isSubmitting = false;
+
+              async function submitNewsletter(email) {
+                isSubmitting = true;
+                submitBtn.disabled = true;
+                try {
+                  const response = await fetch("newsletter-subscribe.php", {
+                    method: "POST",
+                    headers: {
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    body: new URLSearchParams({ email: email })
+                  });
+
+                  if (response.ok) {
+                    emailInput.value = "";
+                    emailInput.placeholder = "Submitted!";
+                  } else {
+                    emailInput.placeholder = "Invalid email or error.";
+                  }
+                } catch (error) {
+                  emailInput.placeholder = "Submission failed.";
+                } finally {
+                  submitBtn.disabled = false;
+                  isSubmitting = false;
+                }
+              }
+
+              form.addEventListener("submit", function(event) {
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                if (isSubmitting) return;
+                const email = emailInput.value.trim();
+                if (!email) return;
+                submitNewsletter(email);
+              }, { capture: true });
+            });
+          </script>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row align-items-center d-flex justify-content-between">
+        <div class="col-lg-6">
+          <div class="copyright">
+            <p>© <span>2025</span> <span>All Rights Reserved</span></p>
+          </div>
+        </div>
+        <div class="reno-footer-img col-lg-6 d-flex justify-content-center justify-content-lg-end">
+          <a href="index">
+            <img src="/assets/img/footer/reno_white.png" alt="Company Logo" class="img-fluid footer-img">
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</footer>

@@ -1,0 +1,661 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Evoke - Architectural Round Highbay</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+  
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+  
+  
+  <!-- Favicons -->
+  <link href="/assets/img/favicon.png" rel="icon">
+  <link href="/assets/img/favicon.png" rel="apple-touch-icon">
+  
+    <!-- Fonts -->
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  
+    <!-- Vendor CSS Files -->
+    <link href="/assets/vendor/bootstrap/css/bootstrap.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+    <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css?v=<?php echo time(); ?>" rel="stylesheet">
+    <link href="/assets/vendor/glightbox/css/glightbox.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+    <link href="/assets/vendor/swiper/swiper-bundle.min.css?v=<?php echo time(); ?>" rel="stylesheet">
+  
+    <!-- Main CSS File -->
+    <link href="/assets/css/main.css?v=<?php echo time(); ?>" rel="stylesheet">
+    <!-- Preload Files -->
+    <link rel="preload" as="image" href="/assets/img/smt_led_grid_homepage.png" imagesrcset="/assets/img/smt_led_grid_homepage.png" />
+
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "umgk98y55x");
+  </script>
+   
+    </head>
+  
+  <body class="index-page">
+  
+    <header id="header" class="header d-flex align-items-center fixed-top">
+      <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between" style="padding: 0 20px;">
+    
+        <!-- Desktop nav group: logo + nav + utilities, visible only on desktop -->
+        <div class="d-flex align-items-center desktop-nav" style="gap: 2rem;">
+          <a href="index" class="logo d-flex align-items-center">
+            <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" />
+            <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark" />
+          </a>
+    
+          <nav id="navmenu" class="navmenu">
+            <ul class="d-flex mb-0 align-items-center" style="gap: 1.5rem;">
+              <li><a href="collection" data-key="navProducts"></a></li>
+              <li><a href="/about-us" data-key="navCompany"></a></li>
+              <li><a href="/contact" data-key="navContact"></a></li>
+            </ul>
+          </nav>
+        </div>
+    
+        <div class="nav-utilities d-flex align-items-center gap-2 find-rep-fr desktop-nav">
+          <a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+            <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+            <span class="reno-btn-text">View Reno Site</span>
+          </a>
+          <button id="find-your-rep" class="btn btn-sm btn-outline-primary" type="button" aria-label="Find Your Rep" data-key="navFindAgent">Find Your Rep</button>
+    
+          <div class="language-toggle d-flex align-items-center gap-2">
+            <button id="lang-en" class="btn btn-sm btn-outline-primary active" aria-pressed="true" type="button">EN</button>
+            <button id="lang-fr" class="btn btn-sm btn-outline-primary" aria-pressed="false" type="button">FR</button>
+          </div>
+        </div>
+    
+  <!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+  <!-- Mobile nav group: logo left + find your rep button + language toggle + burger menu right -->
+  <div class="mobile-nav d-flex align-items-center justify-content-between d-xl-none" style="width: 100%;">
+    <a href="index" class="logo d-flex align-items-center order-1">
+      <img src="/assets/img/ark_logo_wh.png" alt="Site Logo" class="logo-img logo-white" style="height: 32px;" />
+      <img src="/assets/img/ark_by_reno.png" alt="Site Logo" class="logo-img logo-dark" style="height: 32px; display:none;" />
+    </a>
+
+    <a href="https://renolighting.com" class="btn btn-sm reno-link-btn order-1" target="_blank">
+      <img src="/assets/img/Reno logo WH.png" alt="Reno Logo" class="reno-logo-img">
+      <span class="reno-btn-text">View Reno Site</span>
+    </a>
+  
+    <button id="mobile-find-your-rep" class="btn btn-sm btn-outline-primary order-2" type="button" aria-label="Find Your Rep" data-key="navFindAgent">Find Your Rep</button>
+  
+    <!-- Single toggle button for language -->
+    <button id="mobile-lang-toggle" class="btn btn-sm btn-outline-primary order-3" type="button" aria-pressed="true" aria-label="Switch language to French">EN</button>
+  
+    <!-- Burger menu toggle button -->
+    <div class="navigation order-4">
+      <button id="sized" class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="myModal">
+        <span></span>        
+      </button>
+  
+      <div id="myModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
+        <!-- Modal content -->
+        <div class="modal-content animated zoomIn">
+          <div class="modal-header">
+            <button type="button" class="close" aria-label="Close menu">&times;</button>
+          </div>
+  
+          <div class="modal-body nav">
+            <ul>
+              <li><a href="index" data-key="navHome">Home</a></li>
+              <li><a href="collection" data-key="navProducts">Products</a></li>
+              <li><a href="reps" data-key="navFindAgent">Find Your Rep</a></li>
+              <li><a href="about-us" data-key="navCompany">Company</a></li>
+              <li><a href="contact" data-key="navContact">Contact</a></li>
+            </ul>         
+        </div>
+        <div class="nav-social-links">
+          <a href="https://www.instagram.com/renolighting" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://ca.linkedin.com/company/reno-lighting" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+    </header>
+
+    <main class="main main-content-wrapper" style="padding-top:125px; background-color: var(--blend-page-bg, #ffffff);">
+      <section class="product-detail-section">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6 product-info-detail">
+              <h1 class="product-template-name mb-2 scroll-animate" data-key="productName"></h1>
+              <h4 class="product-subheading mb-4 scroll-animate" data-key="productSubheading"></h4>
+              <p class="product-description mb-4 scroll-animate" data-key="productDescription"></p>
+            </div>
+  
+            <div class="col-lg-6">
+              <div class="swiper product-image-swiper">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="/assets/img/evoke/product/evoke_surface_mount.png" alt="Product Image 1" class="img-fluid rounded" loading="lazy" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/assets/img/evoke/product/evoke_24_wh.png" alt="Product Image 2" class="img-fluid rounded" loading="lazy" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="/assets/img/evoke/product/evoke_pm.png" alt="Product Image 2" class="img-fluid rounded" loading="lazy" />
+                  </div>
+                </div>
+                <div class="product-swiper-pagination"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-data-section">
+        <div class="container">
+          <div class="row g-5">
+          <!-- Left Column -->
+            <div class="col-lg-3" style="margin-top: 0px;" >
+              <h2 class="product-section-2-titles scroll-animate" data-key="specificationsTitle"></h2>
+               <ul class="construction-list-l list-unstyled">
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="construction"></h6>
+                  <div class="spec-value">
+                    <ul class="wattage-details body-details" data-key="bodyAndCompositionList"></ul>
+                    <ul class="wattage-details body-details" data-key="bodyAndCompositionList2"></ul>
+                    <ul class="wattage-details body-details" data-key="bodyAndCompositionList3"></ul>
+                  </div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="dimensions"></h6>
+                  <div class="spec-value">
+                    <ul class="wattage-details bold" data-key="model1"></ul>                 
+                    <ul class="wattage-details" data-key="model1Wei"></ul>
+                    <ul class="wattage-details" data-key="model1H"></ul>
+                    <ul class="wattage-details" data-key="model1D"></ul>
+<br>
+                    <ul class="wattage-details bold" data-key="model2"></ul>                 
+                    <ul class="wattage-details" data-key="model2Wei"></ul>
+                    <ul class="wattage-details" data-key="model2H"></ul>
+                    <ul class="wattage-details" data-key="model2D"></ul>
+<br>
+                     <ul class="wattage-details bold" data-key="model3"></ul>                 
+                    <ul class="wattage-details" data-key="model3Wei"></ul>
+                    <ul class="wattage-details" data-key="model3H"></ul>
+                    <ul class="wattage-details" data-key="model3D"></ul>
+                  </div>
+                </li>
+              </ul>
+            </div>
+  
+  <!-- Center Column -->
+            <div class="col-lg-3"  style="margin-top: 0px;">
+              <br>
+              <br>
+              <ul class="construction-list-l2 list-unstyled">
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="lightRatio"></h6>
+                  <div class="spec-value" data-key="ratio1"></div>
+                  <div class="spec-value" data-key="ratio2"></div>
+                  <div class="spec-value" data-key="ratio3"></div>
+                  <div class="spec-value" data-key="ratio4"></div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="voltage"></h6>
+                  <div class="spec-value">120-347V AC</div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="wattageSelectable"></h6>
+                  <div class="spec-value">
+                    <ul class="wattage-details" data-key="wattageDetails"></ul>
+                    <ul class="wattage-details" data-key="wattageDetails2"></ul>
+                    <ul class="wattage-details" data-key="wattageDetails3"></ul>
+
+                  </div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="cctSelectable"></h6>
+                  <div class="spec-value" data-key="cctValue"></div>
+                </li> 
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="lumens"></h6>
+                  <div class="spec-value"> 
+                  <ul class="wattage-details" data-key="lumensValue"></ul>
+                  <ul class="wattage-details" data-key="lumensValue2"></ul>
+                </div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="operatingTempTitle"></h6>
+                  <div class="spec-value"> 
+                  <ul class="wattage-details" data-key="operatingTempList"></ul>
+                </div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="lifeHoursTitle"></h6>
+                  <div class="spec-value"> 
+                  <ul class="wattage-details" data-key="lifeHoursList"></ul>
+                </div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="ugr"></h6>
+                  <div class="spec-value"> 
+                  <ul class="wattage-details" data-key="ugrValue"></ul>
+                </div>
+                </li>
+              </ul>
+            </div>
+  <!-- Right Column -->
+            <div class="col-lg-3" style="margin-top: 0px;">
+              <br>
+              <br>
+              <ul class="construction-list-l3 list-unstyled">
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="efficacy"></h6>
+                  <div class="spec-value" data-key="efficacyValue"></div>
+                  <div class="spec-value" data-key="efficacyValue2"></div>
+                  <div class="spec-value" data-key="efficacyValue3"></div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="cri"></h6>
+                  <div class="spec-value" data-key="criValue"></div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="dimming"></h6>
+                  <div class="spec-value" data-key="dimmingValue"></div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="mounting"></h6>
+                  <div class="spec-value" data-key="mountingValue"></div>
+                </li>
+                <li class="spec-item scroll-animate">
+                  <h6 class="spec-title" data-key="warrantyTitle"></h6>
+                  <div class="spec-value" data-key="warrantyList"></div>
+                </li>
+                <h6 class="spec-title" data-key="availableFinishesTitle"></h6>
+              <div class="available-finishes scroll-animate" style="display: flex; gap: 2rem; flex-wrap: wrap; align-items: center; padding: 5px 0px;">
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                  <img src="/assets/img/zeta_downlight/finishes/White.svg" alt="White" width="25" height="25" />
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                  <img src="/assets/img/zeta_downlight/finishes/Black Finish.svg" alt="Black" width="25" height="25" />
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                  <img src="/assets/img/zeta_downlight/finishes/Custom.svg" alt="Custom" width="25" height="25" />
+                </div>
+              </div>
+                <h6 class="spec-title" data-key="certificationsAndComplianceTitle"></h6>
+                <div class="available-finishes scroll-animate" style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 20px 0px;">
+                  <div class="scroll-animate" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <img src="/assets/img/triton/icons 2/UL.png" alt="Black" width="40" height="40" />
+                  </div>
+                </div>
+              </ul>
+            </div>
+
+            <div class="col-lg-3" style="margin-top: 0px;">
+              <h2 class="product-section-2-titles scroll-animate" data-key="downloadsTitle"></h2>
+            <div class="document-buttons d-grid gap-3">            
+              <!-- English Downloads -->
+              <div id="downloads-en" class="downloads-lang">
+                <a href="/assets/documents/evoke/english/evoke-spec-sheet.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" download>
+                  <span><i class="me-2"></i><span data-key="specSheet"></span></span>
+                  <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+                </a>
+                <a href="/assets/documents/evoke/english/evoke-install-guide.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" download>
+                  <span><i class="me-2"></i><span data-key="installationGuide"></span></span>
+                  <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+                </a>
+                <a href="/assets/documents/evoke/english/evoke-sell-sheet.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" download>
+                  <span><i class="me-2"></i><span data-key="sellSheet"></span></span>
+                  <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+                </a>
+              </div>
+            
+              <!-- French Downloads -->
+              <div id="downloads-fr" class="downloads-lang" style="display:none;">
+                 <a href="/assets/documents/evoke/french/evoke-spec-sheet-fr.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" download>
+                  <span><i class="me-2"></i><span data-key="specSheet"></span></span>
+                  <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+                </a>
+                <a href="/assets/documents/evoke/french/evoke-install-guide-fr.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" download>
+                  <span><i class="me-2"></i><span data-key="installationGuide"></span></span>
+                  <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+                </a>
+                <a href="/assets/documents/evoke/french/evoke-sell-sheet-fr.pdf" class="btn btn-downloads w-100 d-flex justify-content-between align-items-center scroll-animate" download>
+                  <span><i class="me-2"></i><span data-key="sellSheet"></span></span>
+                  <img src="/assets/img/Download Icon.svg" alt="Download" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+  
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile-only image section -->
+      <section class="evoke-mobile-image-section d-lg-none">
+        <img id="evoke-mobile-img-en" src="/assets/img/evoke/mobile/finishes.webp" alt="Evoke Features EN" class="img-fluid w-100" loading="lazy">
+        <img id="evoke-mobile-img-fr" src="/assets/img/evoke/mobile/finishes-fr.webp" alt="Evoke Features FR" class="img-fluid w-100" loading="lazy" style="display:none;">
+      </section>
+
+      <section class="aerolux-streamlined-section d-none d-lg-block">
+      <!-- Full-width image -->
+      <img
+        src="/assets/img/evoke/mulit-color.webp"
+        alt="Aerolux area light – side profile"
+        class="asl-product-img"
+        loading="lazy"
+      />
+
+      <!-- Bottom-left text block -->
+      <div class="asl-text-left">
+        <h2 class="asl-left-heading" data-key="streamlined2LeftHeading"></h2>
+        <p class="asl-left-body" data-key="streamlined2LeftBody"></p>
+      </div>
+
+      <!-- Bottom-right text block -->
+      <div class="asl-text-right">
+        <h2 class="asl-right-heading" data-key="streamlined2RightHeading"></h2>
+        <p class="asl-right-finishes" data-key="streamlined2RightFinishes"></p>
+        <p class="asl-right-custom" data-key="streamlined2RightCustom"></p>
+      </div>
+    </section>
+
+    <!-- Mobile-only lens images -->
+    <section class="evoke-lens-mobile-section d-lg-none">
+      <img id="evoke-mobile-lens-en" src="/assets/img/evoke/mobile/lens_EN.webp" class="img-fluid w-100" loading="lazy">
+      <img id="evoke-mobile-lens-fr" src="/assets/img/evoke/mobile/lens_FR.webp" class="img-fluid w-100" loading="lazy" style="display:none;">
+    </section>
+
+    <section class="evoke-lens-section d-none d-lg-block" id="lens-section">
+      <!-- Full-width image -->
+      <img
+        src="/assets/img/evoke/prismatic_lens.webp"
+        alt="Aerolux area light – side profile"
+        class="evoke-lens-product-img"
+        loading="lazy"
+      />
+
+      <!-- Bottom-left text block -->
+      <div class="evoke-lens-text-left">
+        <h2 class="evoke-lens-left-heading" data-key="lensLeftHeading"></h2>
+        <p class="evoke-lens-left-body" data-key="lensLeftBody"></p>
+      </div>
+
+      <!-- Bottom-right text block -->
+      <div class="evoke-lens-text-right">
+        <h2 class="evoke-lens-right-heading" data-key="lensRightHeading"></h2>
+        <p class="evoke-lens-right-custom" data-key="lensRightBody"></p>
+      </div>
+    </section>
+
+    <!-- Evoke Distribution Section -->
+    <section class="evoke-distribution-section" id="evoke-switch">
+      <style>
+        .evoke-bg-off { background-image: url('/assets/img/evoke/lighting/evoke_lights_off.webp'); }
+        .evoke-bg-direct { background-image: url('/assets/img/evoke/lighting/evoke_direct.webp'); }
+        .evoke-bg-indirect { background-image: url('/assets/img/evoke/lighting/evoke_direct_indirect.webp'); }
+
+        @media (max-width: 991.98px) {
+          /* Replace these URLs with the mobile versions of the images */
+          .evoke-bg-off { background-image: url('/assets/img/evoke/mobile/off.png'); }
+          .evoke-bg-direct { background-image: url('/assets/img/evoke/mobile/direct.png'); }
+          .evoke-bg-indirect { background-image: url('/assets/img/evoke/mobile/indirect.png'); }
+        }
+      </style>
+      <div class="row mt-5 pt-4">
+          <div class="col-12">
+            <div class="evoke-distribution-container w-100 position-relative" style="height: 100vh; border-radius: 5px; overflow: hidden; background-color: #0b0b0b;">
+              <!-- Background Images -->
+              <div class="evoke-bg-image evoke-bg-off position-absolute top-0 start-0 w-100 h-100 pointer-events-none" style="background-size: cover; background-position: center; transition: opacity 0.4s ease-in-out; opacity: 1; z-index: 1;"></div>
+              
+              <div class="evoke-bg-image evoke-bg-direct position-absolute top-0 start-0 w-100 h-100 pointer-events-none" style="background-size: cover; background-position: center; transition: opacity 0.4s ease-in-out; opacity: 0; z-index: 2;"></div>
+              
+              <div class="evoke-bg-image evoke-bg-indirect position-absolute top-0 start-0 w-100 h-100 pointer-events-none" style="background-size: cover; background-position: center; transition: opacity 0.4s ease-in-out; opacity: 0; z-index: 3;"></div>
+
+              <!-- Static Text Overlay & Buttons (Left Side) -->
+              <div class="position-absolute top-50 start-0 translate-middle-y p-4 p-md-5 slider-text" style="z-index: 10;">
+                <h2 class="text-white mb-3 slider-title" data-key="indirectLeftHeading"></h2>
+                <p class="text-white slider-description mb-4" data-key="indirectLeftBody"></p>
+
+                <!-- Buttons Overlay -->
+                <div class="evoke-switch-buttons d-flex gap-3 flex-wrap align-items-center" style="background: rgba(0,0,0,0.5); padding: 10px 15px; border-radius: 5px; width: max-content; backdrop-filter: blur(4px); pointer-events: auto;">
+                  <button class="btn btn-outline-light evoke-state-btn active" data-state="off">Off</button>
+                  <button class="btn btn-outline-light evoke-state-btn" data-state="direct">Direct</button>
+                  <button class="btn btn-outline-light evoke-state-btn" data-state="indirect">Indirect/Direct</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+
+    
+    <!-- =====================================================
+         EVOKE 3D CONFIGURATOR SECTION
+         ===================================================== -->
+    <!-- Mobile-only configurator images -->
+    <section class="evoke-configurator-mobile-section d-lg-none">
+      <img id="evoke-mobile-configurator-en" src="/assets/img/evoke/mobile/mounting.webp" class="img-fluid w-100" loading="lazy">
+      <img id="evoke-mobile-configurator-fr" src="/assets/img/evoke/mobile/mounting-fr.webp" class="img-fluid w-100" loading="lazy" style="display:none;">
+    </section>
+
+    <section class="evoke-configurator-section d-none d-lg-block" id="evoke-configurator">
+      <div class="evoke-cfg-inner">
+
+        <!-- Section Header -->
+        <div class="evoke-cfg-header">
+          <h2 class="evoke-cfg-title" data-key="interactiveModelTitle"></h2>
+          <p class="evoke-cfg-hint" data-key="interactiveModelDragHint"></p>
+        </div>
+
+        <!-- Model Viewer + CCT Overlay -->
+        <div class="evoke-model-wrap" id="evoke-model-wrap">
+
+          <!-- Finish Selection Bar -->
+          <div class="evoke-finish-bar">
+            <div class="evoke-finish-bar-inner">
+              <span class="evoke-finish-label-left" data-key="finishLabel">Finish</span>
+              <div class="evoke-finish-options">
+                <!-- Standard Presets -->
+                <div class="evoke-swatch-group">
+                  <div class="evoke-swatch-item">
+                    <span class="evoke-swatch active" id="evoke-swatch-white" style="background:#f5f5f0; border:2px solid #ccc;" title="White" data-finish="white"></span>
+                    <span class="evoke-swatch-label" data-key="finishWhite">White</span>
+                  </div>
+                  <div class="evoke-swatch-item">
+                    <span class="evoke-swatch" id="evoke-swatch-black" style="background:#1a1a1a;" title="Black" data-finish="black"></span>
+                    <span class="evoke-swatch-label" data-key="finishBlack">Black</span>
+                  </div>
+                </div>
+
+                <div class="evoke-divider-v"></div>
+
+                <!-- Custom Spectrum Slider -->
+                <div class="evoke-custom-color-wrap">
+                  <span class="evoke-finish-label-left" data-key="finishCustom">Custom Finish</span>
+                  <div class="evoke-spectrum-slider-wrap">
+                    <input type="range" id="evoke-spectrum-slider" min="0" max="360" value="210" class="evoke-spectrum-slider" aria-label="Custom color spectrum">
+                    <div class="evoke-color-preview small" id="evoke-custom-preview"></div>
+                    <span id="evoke-ral-code" class="evoke-ral-display">RAL 5015</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- END Finish Selection Bar -->
+
+          <model-viewer
+            id="evoke-model-viewer"
+            src="/assets/models/evoke/evokeoff.glb"
+            alt="A 3D model of the Evoke product"
+            camera-controls
+            disable-pan
+            disable-zoom
+            camera-orbit="90deg 120deg 9m"
+            min-camera-orbit="auto 90deg auto"
+            max-camera-orbit="auto 180deg auto"
+            field-of-view="20deg"
+            camera-target="0m auto 0m"
+            shadow-intensity="0.0"
+            environment-image="neutral"
+            exposure="0.65"
+            interaction-prompt="none"
+            style="width:100%; height:100%; outline:none;">
+          </model-viewer>
+
+          <!-- Light output glow halo removed -->
+
+          <!-- CCT + Wattage Overlay -->
+          <div class="evoke-cct-panel" id="evoke-cct-panel">
+            <div class="evoke-cct-header-flex">
+              <p class="evoke-cct-label" data-key="cctLabel">CCT &amp; Output</p>
+              <button id="evoke-power-toggle" class="evoke-power-btn" aria-label="Toggle Power" data-key="turnOn">Turn On</button>
+            </div>
+            <!-- CCT row -->
+            <div class="evoke-cct-row" role="group" aria-label="Select colour temperature">
+              <button class="evoke-cct-btn evoke-cct-main active" data-cct="2700" id="ecct-2700">2700K</button>
+              <button class="evoke-cct-btn evoke-cct-main" data-cct="3000" id="ecct-3000">3000K</button>
+              <button class="evoke-cct-btn evoke-cct-main" data-cct="3500" id="ecct-3500">3500K</button>
+              <button class="evoke-cct-btn evoke-cct-main"        data-cct="4000" id="ecct-4000">4000K</button>
+              <button class="evoke-cct-btn evoke-cct-main"        data-cct="5000" id="ecct-5000">5000K</button>
+            </div>
+            
+            <div class="evoke-divider-h" style="margin: 12px 0; border-top: 1px solid rgba(255,255,255,0.1);"></div>
+            <div class="evoke-cct-header-flex">
+              <p class="evoke-cct-label" data-key="mountingLabel">Mounting</p>
+            </div>
+            <div class="evoke-cct-row" role="group" aria-label="Select mounting">
+              <button class="evoke-cct-btn evoke-mount-btn active" data-model="/assets/models/evoke/Evoke-Surface.glb" data-key="surface">Surface</button>
+              <button class="evoke-cct-btn evoke-mount-btn"        data-model="/assets/models/evoke/Evoke-Pendant.glb" data-key="pendantPole">Pendant Pole</button>
+              <button class="evoke-cct-btn evoke-mount-btn"        data-model="assets/models/evoke/Evoke-Cable.glb" data-key="pendant">Pendant</button>
+
+            </div>
+          </div>
+          <!-- END CCT Overlay -->
+
+        </div>
+        <!-- END Model Viewer -->
+
+      </div>
+    </section>
+    <!-- END EVOKE 3D CONFIGURATOR -->
+
+
+
+    
+
+    <!-- =====================================================
+         APPLICATION PHOTO SLIDER SECTION
+         ===================================================== -->
+    <section class="app-photo-slider-section d-none d-lg-block">
+
+      <!-- Row: stage on the left, vertical controls on the right -->
+      <div class="aps-body">
+        <div class="aps-stage" id="apsStage">
+          <!-- Cards are injected by JS -->
+        </div>
+
+        <div class="aps-controls">
+          <button class="aps-btn aps-prev" id="apsPrev" aria-label="Previous photo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+          </button>
+          <div class="aps-dots" id="apsDots"></div>
+          <button class="aps-btn aps-next" id="apsNext" aria-label="Next photo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="other-models-section">
+      <div class="container">
+        <h2 class="mb-4 zeta-models-title" data-key="relatedProductsTitle"></h2>
+        <div class="row g-4 related-models-products">
+          <div class="col-md-3">
+            <a href="product-aurora.html" class="text-decoration-none text-reset">
+              <div class="other-model-card p-3" style="background: #DEDEDD; border-radius: 20px; text-align: center;">
+                <div class="swiper model-image-swiper mb-3">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <img src="/assets/img/aurora/[R34406] RENO-CIRSUS-48-DV-MW-MCCT-BK .png" alt="Model A - Image 1" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+                <h5 class="zeta-models-product-name" data-key="relatedProduct1Name"></h5>
+                <p class="mb-0 zeta-part-numbers" data-key="relatedProduct1Desc"></p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-3">
+            <a href="product-noir.html" class="text-decoration-none text-reset">
+              <div class="other-model-card p-3" style="background: #DEDEDD; border-radius: 20px; text-align: center;">
+                <div class="swiper model-image-swiper mb-3">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <img src="/assets/img/Thumbnails/reno_noir.png" alt="Model A - Image 1" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+                <h5 class="zeta-models-product-name" data-key="relatedProduct2Name"></h5>
+                <p class="mb-0 zeta-part-numbers" data-key="relatedProduct2Desc"></p>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js?v=12345"></script>
+  <script src="/assets/vendor/php-email-form/validate.js?v=12345"></script>
+  <script src="/assets/vendor/glightbox/js/glightbox.min.js?v=12345"></script>
+  <script src="/assets/vendor/swiper/swiper-bundle.min.js?v=12345"></script>
+  <script src="/assets/vendor/purecounter/purecounter_vanilla.js?v=12345"></script>
+  <script src="/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js?v=12345"></script>
+  <script src="/assets/vendor/isotope-layout/isotope.pkgd.min.js?v=12345"></script>
+  <!-- Add GSAP + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <script src="/assets/js/evoke.js?v=12346"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.cells.min.js"></script>
+
+
+
+
+  <!-- Model Viewer JS -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="/assets/js/main.js?v=12345"></script>
+</body>
+
+</html>
