@@ -40,22 +40,5 @@ ssh_options=(-p 18765 -o BatchMode=yes -o StrictHostKeyChecking=yes
 ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
   "test -d '$SG_TARGET_PATH' && test -w '$SG_TARGET_PATH' && command -v rsync >/dev/null && command -v python3 >/dev/null"
 
-rsync_options=(-az --checksum --delay-updates --itemize-changes --chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r)
-export RSYNC_RSH="ssh -p 18765 -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$ssh_dir/known_hosts -o ConnectTimeout=20"
-if [[ "${SG_DRY_RUN:-true}" == true ]]; then
-  ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" 'site-tools-client -j api list; site-tools-client -j -f id,name,settings.cdn_enabled domain-all list'
-  echo 'Dry run: no website files will be uploaded.' 
-  echo "Read-only cache discovery completed."
-else
-  # Prepare changes outside public_html; existing matching assets can be linked.
-  parent_dir="${SG_TARGET_PATH%/}"
-  parent_dir="${parent_dir%/*}"
-  work_dir=$(ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" "mktemp -d '$parent_dir/.github-deploy-XXXXXXXX'")
-  [[ "$work_dir" == "$parent_dir/".github-deploy-* && "$work_dir" =~ ^/[A-Za-z0-9_./-]+$ ]] || { echo 'Invalid server staging directory'; exit 1; }
-  rsync "${rsync_options[@]}" --link-dest="${SG_TARGET_PATH%/}" -- "$upload_dir/" "$SG_USER@$SG_HOST:$work_dir/site/"
-  # Preserve Maps keys on SiteGround itself; they never enter GitHub or its logs.
-  script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
-  ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
-    "python3 - '${SG_TARGET_PATH%/}' '$work_dir/site' '$work_dir/backup'" < "$script_dir/publish-siteground.py"
-fi
-echo 'SiteGround sync completed.'
+script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" "python3 - '$SG_TARGET_PATH'" < "$script_dir/check-siteground-cache.py"

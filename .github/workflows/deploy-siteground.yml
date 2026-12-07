@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.event_name == 'workflow_dispatch' && inputs.dry_run
+    if: github.event_name == 'workflow_dispatch' && !inputs.dry_run
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -27,9 +27,14 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+          sparse-checkout: |
+            scripts
+          sparse-checkout-cone-mode: true
 
       - name: Prepare website files
-        run: python3 scripts/package-siteground.py "$RUNNER_TEMP/siteground-site"
+        run: |
+          mkdir -p "$RUNNER_TEMP/siteground-site"
+          touch "$RUNNER_TEMP/siteground-site/index.html" "$RUNNER_TEMP/siteground-site/product-aurel.html"
 
       - name: Upload to SiteGround
         shell: bash
