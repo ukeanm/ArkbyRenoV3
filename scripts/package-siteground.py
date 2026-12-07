@@ -1,8 +1,41 @@
 """Copy tracked website files into a clean upload directory."""
 from pathlib import Path
+import hashlib
+import html
+import re
 import shutil
 import subprocess
 import sys
+from urllib.parse import parse_qsl, unquote, urlencode, urlsplit, urlunsplit
+
+
+ASSET_LINK = re.compile(r'''(?<![\w:-])((?:src|href)\s*=\s*)(["'])(.*?)\2''', re.IGNORECASE)
+
+
+def version_asset_links(markup, source, versions):
+    """Refresh browser caches when local scripts or downloadable documents change."""
+    def replace(match):
+        url = urlsplit(html.unescape(match[3]))
+        relative = Path(unquote(url.path).lstrip('/'))
+        if (url.scheme or url.netloc or not relative.parts
+                or relative.parts[0] != 'assets'
+                or relative.suffix.lower() not in {'.js', '.pdf', '.zip'}):
+            return match[0]
+        path = (source / relative).resolve()
+        if not path.is_relative_to(source / 'assets') or not path.is_file():
+            return match[0]
+        if path not in versions:
+            digest = hashlib.sha256()
+            with path.open('rb') as asset:
+                for chunk in iter(lambda: asset.read(1024 * 1024), b''):
+                    digest.update(chunk)
+            versions[path] = digest.hexdigest()[:16]
+        query = [(key, value) for key, value in parse_qsl(url.query, keep_blank_values=True) if key != 'v']
+        query.append(('v', versions[path]))
+        versioned = urlunsplit((url.scheme, url.netloc, url.path, urlencode(query), url.fragment))
+        return match[1] + match[2] + html.escape(versioned, quote=True) + match[2]
+
+    return ASSET_LINK.sub(replace, markup)
 
 
 def package(source, destination):
@@ -36,10 +69,14 @@ def package(source, destination):
         if Path(required) not in selected:
             raise ValueError(f'Required website file is missing: {required}')
     destination.mkdir(parents=True)
+    versions = {}
     for relative in selected:
         target = destination / relative
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source / relative, target)
+        if len(relative.parts) == 1 and relative.suffix in {'.html', '.php'}:
+            target.write_text(version_asset_links((source / relative).read_text(), source, versions))
+        else:
+            shutil.copyfile(source / relative, target)
     print(f'Prepared {len(selected)} website files for SiteGround.')
 
 
