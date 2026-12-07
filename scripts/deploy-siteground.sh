@@ -38,14 +38,23 @@ ssh_options=(-p 18765 -o BatchMode=yes -o StrictHostKeyChecking=yes
   -o "UserKnownHostsFile=$ssh_dir/known_hosts" -o ConnectTimeout=20)
 # The destination must already exist; never guess or create a public website root.
 ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
-  "test -d '$SG_TARGET_PATH' && test -w '$SG_TARGET_PATH' && command -v rsync >/dev/null"
+  "test -d '$SG_TARGET_PATH' && test -w '$SG_TARGET_PATH' && command -v rsync >/dev/null && command -v python3 >/dev/null"
 
-rsync_options=(-az --checksum --delay-updates --itemize-changes --chmod=D755,F644)
-if [[ "${SG_DRY_RUN:-true}" == true ]]; then
-  rsync_options+=(--dry-run)
-  echo 'Dry run: no website files will be uploaded.'
-fi
-# No --delete: preserve files managed separately on the hosting account.
+rsync_options=(-az --checksum --delay-updates --itemize-changes --chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r)
 export RSYNC_RSH="ssh -p 18765 -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$ssh_dir/known_hosts -o ConnectTimeout=20"
-rsync "${rsync_options[@]}" -- "$upload_dir/" "$SG_USER@$SG_HOST:${SG_TARGET_PATH%/}/"
+if [[ "${SG_DRY_RUN:-true}" == true ]]; then
+  echo 'Dry run: no website files will be uploaded.'
+  rsync "${rsync_options[@]}" --dry-run -- "$upload_dir/" "$SG_USER@$SG_HOST:${SG_TARGET_PATH%/}/"
+else
+  # Prepare changes outside public_html; existing matching assets can be linked.
+  parent_dir="${SG_TARGET_PATH%/}"
+  parent_dir="${parent_dir%/*}"
+  work_dir=$(ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" "mktemp -d '$parent_dir/.github-deploy-XXXXXXXX'")
+  [[ "$work_dir" == "$parent_dir/".github-deploy-* && "$work_dir" =~ ^/[A-Za-z0-9_./-]+$ ]] || { echo 'Invalid server staging directory'; exit 1; }
+  rsync "${rsync_options[@]}" --link-dest="${SG_TARGET_PATH%/}" -- "$upload_dir/" "$SG_USER@$SG_HOST:$work_dir/site/"
+  # Preserve Maps keys on SiteGround itself; they never enter GitHub or its logs.
+  script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+  ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
+    "python3 - '${SG_TARGET_PATH%/}' '$work_dir/site' '$work_dir/backup'" < "$script_dir/publish-siteground.py"
+fi
 echo 'SiteGround sync completed.'

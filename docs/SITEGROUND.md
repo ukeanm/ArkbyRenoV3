@@ -21,7 +21,7 @@ Obtain the host key with `ssh-keyscan -p 18765 YOUR_SSH_HOST`, then verify its f
 
 ## First deployment
 
-1. Include the latest website files in `main`. Review site-specific PHP form/mail settings and the Google Maps API key placeholders before publishing to the live domain.
+1. Include the latest website files in `main`. PHP form/mail settings must match the intended live configuration. Google Maps placeholders are resolved on SiteGround using each existing live page’s key; that credential stays on the server.
 2. Back up the current SiteGround website. Uploads replace same-path files, including `.htaccess` and PHP handlers.
 3. Add the secrets above. Leave `SITEGROUND_DEPLOY_ENABLED` absent/off during the first test.
 4. Run **Actions → Deploy website to SiteGround → Run workflow**, on `main`, with **dry_run checked**. Inspect the listed changes and resolve any connection errors.
@@ -32,6 +32,10 @@ For the first setup, the enable variable is intentionally absent/off until the a
 
 ## Behavior and recovery
 
-Deployments run one at a time. The first upload includes the complete website media library and may take longer; subsequent runs use checksums to transfer changed files. No remote files are deleted. If a file is removed from GitHub it remains on the server until deliberately removed separately. Sync failures may leave a partially updated site; restore the SiteGround backup if needed. Reverting a Git commit and deploying it restores tracked file content but does not remove newly added remote files.
+Deployments run one at a time. Changes are staged outside `public_html`, with unchanged media linked from the current site. The first checkout includes the complete website media library and may take longer; uploads use checksums to transfer changed files. The server must have Python 3 and rsync. No remote files are deleted. If a file is removed from GitHub it remains on the server until deliberately removed separately. Before publication, host-only Maps settings are inserted into the staged pages without leaving SiteGround. Previous versions of replaced files are backed up outside the document root in a unique `.github-deploy-*/backup` directory printed in the run log. Sync failures may leave a partially updated site; use this backup or a SiteGround backup if needed. Reverting a Git commit and deploying it restores tracked file content but does not remove newly added remote files.
 
 References: [SiteGround SSH](https://www.siteground.com/kb/how_to_log_in_to_my_shared_account_via_ssh_in_mac_os), [GitHub Actions secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
+
+## Confirmed hosting connection
+
+Verified December 7, 2026: `/home/customer/www/arkbyreno.com/public_html` is the writable document root, and Python 3 and rsync are available. The dedicated SiteGround key is `github-actions-arkbyreno-20261207`; its private key and generated passphrase are in GitHub Actions secrets. Original SiteGround keys remain unchanged.
