@@ -294,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
       construction: {en: "Construction", fr: "Construction"},
     model1Wi: {en: 'Width: 12.5" (317.5mm)', fr: "Largeur : 317.5 mm"},
     model1H: {en: 'Height: 6.3" (160.0mm)', fr: "Hauteur : 160.0 mm"},
-    model1D: {en: 'Depth: 9.5" (241.3mm)', fr: "Longueur du fil : 241.3 mm"},
+    model1D: { en: "Depth: 9.5\" (241.3mm)", fr: "Profondeur : 241,3 mm" },
     model1We: {en: 'Weight: 3 lbs (1.36 kgs)', fr: "Poid :  3 lbs"},
 
 

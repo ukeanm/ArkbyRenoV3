@@ -337,7 +337,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     
     operatingTempTitle: { en: "Environmental/Operating Temperature:", fr: "Température d'exploitation/environnementale:" },
-    operatingTempList: { en: ["-20°C to +40°C | -4°F to +104°F"], fr: ["-20°C to +40°C | -4°F to +104°F"] },
+    operatingTempList: { en: ["-20°C to +45°C | -4°F to +113°F"], fr: ["-20°C à +45°C | -4°F à +113°F"] },
 
     lifeHoursTitle: { en: "Rated LifeTime Hours", fr: "Durée de vie nominale" },
     lifeHoursList: { en: ["L70(hrs): > 50,000 hrs"], fr: ["L70 (heures): > 50 000 heures"] },
@@ -346,7 +346,7 @@ document.addEventListener("DOMContentLoaded", () => {
     certificationsAndComplianceList: { en: "Certifications: DLC Premium, UL", fr: "Certifications: DLC Premium, UL"},
 
     warrantyTitle: { en: "Warranty", fr: "Garantie" },
-    warrantyList: { en: ["10-Year Limited "], fr: ["Garantie de 10 ans"] },
+    warrantyList: { en: ["5-Year Limited"], fr: ["Garantie limitée de 5 ans"] },
 
 
     construction: {en: "Construction", fr: "Construction"},
@@ -384,12 +384,12 @@ document.addEventListener("DOMContentLoaded", () => {
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "27/30/35/40/5000K", fr: "27/30/35/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
-    criValue: { en: ">90", fr: ">90" },
+    criValue: { en: "90", fr: "90" },
     lumens: { en: "Lumens", fr: "Lumens" },
     lumensValue: { en: "Circle: Up to 900 lm", fr: "Jusqu'à 900 lm" },
     lumensValue2: { en: "Square: Up to 2700 lm", fr: "Jusqu'à 2700 lm" },
     dimming: { en: "Dimming", fr: "Gradation" },
-    dimmingValue: { en: "0-10V Dimming", fr: "Gradation 0-10V" },
+    dimmingValue: { en: "120V TRIAC Dimming", fr: "Gradation TRIAC 120 V" },
     mounting: { en: "Mounting", fr: "Montage" },
     mountingValue: { en: "Recessed", fr: "Encastré" },
     dimensions: {en: "Dimensions (Circle)", fr: "Dimensions (Cercle)"},

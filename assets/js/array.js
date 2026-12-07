@@ -324,7 +324,7 @@ if (ref < top - blendDistance) {
     operatingTempList: { en: ["-25°C to +40°C | -13°F to +104°F"], fr: ["-25°C to +40°C | -13°F to +104°F"] },
 
     lifeHoursTitle: { en: "Rated LifeTime Hours", fr: "Durée de vie nominale" },
-    lifeHoursList: { en: ["L70(hrs): > 100,000 hrs"], fr: ["L70 (heures): > 100 000 heures"] },
+    lifeHoursList: { en: ["L70(hrs): > 50,000 hrs"], fr: ["L70 (heures): > 50 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certifications & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: "Certifications: DLC Premium, UL", fr: "Certifications: DLC Premium, UL"},
@@ -334,20 +334,20 @@ if (ref < top - blendDistance) {
 
 
     construction: {en: "Construction", fr: "Construction"},
-    model1: {en: '2 FT Model', fr: "Modèle 2 pattes"},
+    model1: { en: "2 FT Model", fr: "Modèle 2 pi" },
     model1L: {en: 'Length: 25.63" (650.88mm)', fr: "Longueur : 650.88 mm"},
-    model1H: {en: 'Height: 2.95" (75mm)', fr: "Hauteur : 75 mm"},
-    model1W: {en: 'Width: 2.36" (59.94mm)', fr: "Largeur : 59,94 mm"},
+    model1H: { en: "Height: 2.36\" (59.93mm)", fr: "Hauteur : 59,93 mm" },
+    model1W: { en: "Width: 2.95\" (75.01mm)", fr: "Largeur : 75,01 mm" },
 
-    model2: {en: '4 FT Model', fr: "Modèle 4 pattes"},
-    model2L: {en: 'Length: 47.25" (1200.2mm)', fr: "Longueur : 1200,2 mm"},
-    model2H: {en: 'Height: 2.95" (75mm)', fr: "Hauteur : 75 mm"},
-    model2W: {en: 'Width: 2.36" (59.94mm)', fr: "Largeur : 59,94 mm"},
+    model2: { en: "4 FT Model", fr: "Modèle 4 pi" },
+    model2L: { en: "Length: 47.25\" (1200.15mm)", fr: "Longueur : 1200,15 mm" },
+    model2H: { en: "Height: 2.36\" (59.93mm)", fr: "Hauteur : 59,93 mm" },
+    model2W: { en: "Width: 2.95\" (75.01mm)", fr: "Largeur : 75,01 mm" },
 
-    model3: {en: '8 FT Model', fr: "Modèle 8 pattes"},
-    model3L: {en: 'Length: 94.48" (2399.2mm)', fr: "Longueur : 2399.2 mm"},
-    model3H: {en: 'Height: 2.95" (75mm)', fr: "Hauteur : 75 mm"},
-    model3W: {en: 'Width: 2.36" (59.94mm)', fr: "Largeur : 59,94 mm"},
+    model3: { en: "8 FT Model", fr: "Modèle 8 pi" },
+    model3L: { en: "Length: 94.48\" (2399.90mm)", fr: "Longueur : 2399,90 mm" },
+    model3H: { en: "Height: 2.36\" (59.93mm)", fr: "Hauteur : 59,93 mm" },
+    model3W: { en: "Width: 2.95\" (75.01mm)", fr: "Largeur : 75,01 mm" },
 
     
         specificationsTitle: { en: "Specifications", fr: "Spécifications" },
@@ -359,7 +359,7 @@ if (ref < top - blendDistance) {
         cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
         cctValue: { en: "30/35/40/5000K", fr: "30/35/40/5000 K" },
         cri: { en: "CRI", fr: "IRC" },
-        criValue: { en: ">80", fr: ">80" },
+        criValue: { en: ">90", fr: ">90" },
         lumens: { en: "Lumens", fr: "Lumens" },
         lumensValue: { en: "Up to 13,000 lm", fr: "Jusqu'à 13,000 lm" },
         beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },

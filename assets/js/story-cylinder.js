@@ -321,7 +321,7 @@ document.addEventListener("DOMContentLoaded", () => {
     certificationsAndComplianceList: { en: "Certifications: DLC Premium, UL", fr: "Certifications: DLC Premium, UL" },
 
     warrantyTitle: { en: "Warranty", fr: "Garantie" },
-    warrantyList: { en: ["10-Year Limited Warranty"], fr: ["Garantie limitée de 10 ans"] },
+    warrantyList: { en: ["5-Year Limited Warranty"], fr: ["Garantie limitée de 5 ans"] },
 
     construction: { en: "Construction", fr: "Construction" },
     model1Dia: { en: 'Diameter: 4.5" (115mm)', fr: "Diamètre : 115 mm" },
@@ -332,7 +332,7 @@ document.addEventListener("DOMContentLoaded", () => {
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
     wattageDetails: { en: "30W", fr: "30 W" },
     efficacy: { en: "Efficacy", fr: "Efficacité" },
-    efficacyValue: { en: "Up to 90 lm/W", fr: "Jusqu'à 90 lm/W" },
+    efficacyValue: { en: "100 lm/W", fr: "100 lm/W" },
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "27/30/35/40/5000K", fr: "27/30/35/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
@@ -342,7 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
     beamAngleValue: { en: "40°", fr: "40°" },
     dimming: { en: "Dimming", fr: "Gradation" },
-    dimmingValue: { en: "120V TRIAC Dimming", fr: "" },
+    dimmingValue: { en: "120V TRIAC Dimming", fr: "Gradation TRIAC 120 V" },
     mounting: { en: "Mounting", fr: "Montage" },
     mountingValue: { en: "Surface, Ceiling Pendant, Track Pendant", fr: "Surface, Suspendu, Rail" },
     dimensions: { en: "Dimensions", fr: "Dimensions" },

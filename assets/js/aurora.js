@@ -297,7 +297,7 @@ document.addEventListener("DOMContentLoaded", () => {
     operatingTempList: { en: ["-20°C to +40°C | -4°F to +104°F"], fr: ["-20°C to +40°C | -4°F to +104°F"] },
 
     lifeHoursTitle: { en: "Life Hours", fr: "Durée de vie" },
-    lifeHoursList: { en: ["L70(hrs): > 50,000 hrs"], fr: ["L70 (heures): > 50 000 heures"] },
+    lifeHoursList: { en: ["L70(hrs): 100,000 hrs"], fr: ["L70 (heures): 100 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certifications & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: "Certifications: UL", fr: "Certifications: UL"},
@@ -312,17 +312,17 @@ document.addEventListener("DOMContentLoaded", () => {
     model1: {en: '24" Model', fr: "Modèle de 24 pouces"},
     model1Dia: {en: 'Diameter: 23.7" (602mm)', fr: "Diamètre : 23,7 po (602 mm)"},
     model1H: {en: 'Height: 3.35"(85mm)', fr: "Hauteur : 3,35 po (85 mm)"},
-    model1W: {en: 'Weight: 10.85kg (23.92lbs)', fr: "Poids : 23,92 lb"},
+    model1W: { en: "Weight: 5.6kg (12.4lbs)", fr: "Poids : 12,4 lb" },
 
     model2: {en: '36" Model', fr: "Modèle de 36 pouces"},
     model2Dia: {en: 'Diameter: 35.5" (902mm)', fr: "Diamètre : 35,5 po (902 mm)"},
     model2H: {en: 'Height: 3.35"(85mm)', fr: "Hauteur : 3,35 po (85 mm)"},
-    model2W: {en: 'Weight: 12.8kg (28.2lbs)', fr: "Poids : 28,2 lb"},
+    model2W: { en: "Weight: 8.40kg (18.5lbs)", fr: "Poids : 18,5 lb" },
 
     model3: {en: '48" Model', fr: "Modèle de 48 pouces"},
     model3Dia: {en: 'Diameter: 47.3" (1202mm)', fr: "Diamètre : 47,3 po (1202 mm)"},
     model3H: {en: 'Height: 3.35"(85mm)', fr: "Hauteur : 3,35 po (85 mm)"},
-    model3W: {en: 'Weight: 14.7kg (32.4lbs)', fr: "Poids : 34,4 lb"},
+    model3W: { en: "Weight: 11.05kg (24.3lbs)", fr: "Poids : 24,3 lb" },
 
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
     wattageDetails: { en: "24”: 10/20/30/40W", fr: "24”: 10/20/30/40 W"},
@@ -341,16 +341,16 @@ document.addEventListener("DOMContentLoaded", () => {
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "30/35/40/5000K", fr: "30/35/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
-    criValue: { en: ">80", fr: ">80" },
+    criValue: { en: "90", fr: "90" },
     lumens: { en: "Lumens", fr: "Lumens" },
-    lumensValue: { en: "White: Up to 13,788 lm", fr: "Blanc: Jusqu'à 13,000 lm" },
+    lumensValue: { en: "White: Up to 13,788 lm", fr: "Blanc: Jusqu'à 13 788 lm" },
     lumensValue2: { en: "Black: Up to 12,346 lm", fr: "Noir: Jusqu'à 12,346 lm" },
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
-    beamAngleValue: { en: "0-100°", fr: "0-100°" },
+    beamAngleValue: { en: ">100°", fr: ">100°" },
     dimming: { en: "Dimming", fr: "Gradation" },
     dimmingValue: { en: "0-10V Dimming", fr: "Gradation de 0 à 10 V" },
     mounting: { en: "Mounting", fr: "Montage" },
-    mountingValue: { en: ['Suspended'], fr: ['Suspended'] },
+    mountingValue: { en: ["Suspended","Surface"], fr: ["Suspendu","En surface"] },
     dimensions: {en: "Dimensions", fr: "Dimensions"},
     dimensionsValue1: {
       en: [

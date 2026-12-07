@@ -298,14 +298,14 @@ document.addEventListener("DOMContentLoaded", () => {
     model1D: {en: 'Total Length: 14.0" (356mm)', fr: "Longueur totale : 356 mm"},
 
     warrantyTitle: { en: "Warranty", fr: "Garantie" },
-    warrantyList: { en: ["10-Year Limited Warranty"], fr: ["Garantie limitée de 10 ans"] },
+    warrantyList: { en: ["5-Year Limited Warranty"], fr: ["Garantie limitée de 5 ans"] },
 
     specificationsTitle: { en: "Specifications", fr: "Spécifications" },
     voltage: { en: "Voltage", fr: "Tension" },
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
     wattageDetails: { en: ["16W"], fr: ["16W"]},
     efficacy: { en: "Efficacy", fr: "Efficacité" },
-    efficacyValue: { en: "125 lm/W", fr: "125 lm/W" },
+    efficacyValue: { en: "62.5 lm/W", fr: "62,5 lm/W" },
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "27/30/35/40/5000K", fr: "27/30/35/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },

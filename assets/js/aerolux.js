@@ -250,11 +250,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     model1Wi: { en: 'Width: 9.63" (244.6mm)', fr: "Largeur : 244.6 mm" },
     model1H: { en: 'Height: 7.05" (179.07mm)', fr: "Hauteur : 179.07 mm" },
-    model1L: { en: 'Length: 25.25" (636.27mm)', fr: "Longueur : 636.27 mm" },
+    model1L: { en: "Length: 26.25\" (666.8mm)", fr: "Longueur : 666,8 mm" },
 
-    model2Wi: { en: 'Width: 12.8210" (325.6mm)', fr: "Largeur : 325.6 mm" },
-    model2H: { en: 'Height: 9.65" (245.1mm)', fr: "Hauteur : 245.1 mm" },
-    model2L: { en: 'Length: 34.21" (869mm)', fr: "Longueur : 869 mm" },
+    model2Wi: { en: "Width: 12.82\" (325.5mm)", fr: "Largeur : 325,5 mm" },
+    model2H: { en: "Height: 9.65\" (245.0mm)", fr: "Hauteur : 245,0 mm" },
+    model2L: { en: "Length: 34.212\" (869.0mm)", fr: "Longueur : 869,0 mm" },
 
 
     specificationsTitle: { en: "Specifications", fr: "Spécifications" },

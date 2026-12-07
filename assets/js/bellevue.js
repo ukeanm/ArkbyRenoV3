@@ -328,14 +328,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
     },
 
-    bodyAndCompositionList2: {
-      en: [
-        "IC-Rated and Air-Tight ready and may be in direct contact with insulation"
-      ],
-      fr: [
-        "Conforme à la norme IC et étanche à l'air, et peut être en contact direct avec l'isolant"
-      ],
-    },
+    bodyAndCompositionList2: { en: ["IP65 Wet Location Rated"], fr: ["Homologation IP65 pour emplacements mouillés"] },
 
     availableFinishesTitle: { en: "Available Finishes", fr: "Finitions disponibles" },
     blackFinish: { en: "Black", fr: "Noire" },
@@ -346,10 +339,10 @@ document.addEventListener("DOMContentLoaded", () => {
     customFinish: { en: "Custom", fr: "Personnalisé" },
   
     operatingTempTitle: { en: "Environmental/Operating Temperature:", fr: "Température d'exploitation/environnementale:" },
-    operatingTempList: { en: ["-20°C to +40°C | -4°F to +104°F"], fr: ["-20°C to +40°C | -4°F to +104°F"] },
+    operatingTempList: { en: ["-40°C to +45°C | -40°F to +113°F"], fr: ["-40°C à +45°C | -40°F à +113°F"] },
 
     lifeHoursTitle: { en: "Rated LifeTime Hours", fr: "Durée de vie nominale" },
-    lifeHoursList: { en: ["L70(hrs): > 50,000 hrs"], fr: ["L70 (heures): > 50 000 heures"] },
+    lifeHoursList: { en: ["L70(hrs): > 100,000 hrs"], fr: ["L70 (heures): > 100 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certifications & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: "Certifications: DLC Premium, UL", fr: "Certifications: DLC Premium, UL"},
@@ -359,7 +352,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     construction: {en: "Construction", fr: "Construction"},
-    model1H: {en: 'Height: 3.4" (87mm)', fr: "Hauteur : 87 mm"},
+    model1H: { en: "Height: 24.89\" (632.4mm)", fr: "Hauteur : 632,4 mm" },
     model1Wi: {en: 'Width: 13.8" (350mm)', fr: "Largeur : 350 mm"},
     model1W: {en: 'Weight: 19.8 lbs (9 kg)', fr: "Poids : 19,8 lbs"},
 
@@ -368,7 +361,7 @@ document.addEventListener("DOMContentLoaded", () => {
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
     wattageDetails: { en: "40/60/80/100W", fr: "40/60/80/100 W"},
     efficacy: { en: "Efficacy", fr: "Efficacité" },
-    efficacyValue: { en: "Up to 110 lm/W", fr: "Jusqu'à 110 lm/W" },
+    efficacyValue: { en: "Up to 131 lm/W", fr: "Jusqu'à 131 lm/W" },
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "30/40/5000K", fr: "30/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },

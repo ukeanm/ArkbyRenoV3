@@ -306,20 +306,20 @@ document.addEventListener("DOMContentLoaded", () => {
     customFinish: { en: "Custom", fr: "Personnalisé" },
 
     operatingTempTitle: { en: "Environmental/Operating Temperature:", fr: "Température d'exploitation/environnementale:" },
-    operatingTempList: { en: ["-20°C to +45°C | -4°F to +104°F"], fr: ["-20°C to +45°C | -4°F to +104°F"] },
+    operatingTempList: { en: ["-20°C to +45°C | -4°F to +113°F"], fr: ["-20°C à +45°C | -4°F à +113°F"] },
 
     lifeHoursTitle: { en: "Life Hours", fr: "Durée de vie" },
-    lifeHoursList: { en: ["Rated Lifetime L70(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 100 000 heures"] },
+    lifeHoursList: { en: ["Rated Lifetime L80(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L80 (heures): > 100 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certifications & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: ["Certifications: DLC Premium, cETLus, IP20"], fr: ["Certifications: DLC Premium, cETLus, IP20"] },
 
     warrantyTitle: { en: "Warranty", fr: "Garantie" },
-    warrantyList: { en: ["5-Year Limited"], fr: ["Garantie limitée de 5 ans"] },
+    warrantyList: { en: ["10-Year Limited"], fr: ["Garantie limitée de 10 ans"] },
 
     dimensions: {en: "Dimensions", fr: "Dimensions"},
     model1Wi: {en: 'Width: 7.6" (192mm)', fr: "Largeur : 192 mm"},
-    model1H: {en: 'Height: 1.8" (44mm)', fr: "Longueur : 44 mm"},
+    model1H: { en: "Height: 1.8\" (44mm)", fr: "Hauteur : 44 mm" },
     model1L: {en: 'Length: 48.4" (1230mm)', fr: "Longueur : 1230 mm"},
 
 
@@ -338,7 +338,7 @@ document.addEventListener("DOMContentLoaded", () => {
     dimming: { en: "Dimming", fr: "Gradation" },
     dimmingValue: { en: "0-10V DC", fr: "Gradation 0-10 V" },
     mounting: { en: "Mounting", fr: "Montage" },
-    mountingValue: { en: "Suspended (Optional Row-mounting)", fr: "(Montage optionnel en rangée)" },
+    mountingValue: { en: "Suspended (Optional Row-mounting)", fr: "Suspendu (montage en rangée en option)" },
 
 
     zetaModelsTitle: { en: "Stratos Model", fr: "Modèle Stratos" },

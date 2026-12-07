@@ -233,14 +233,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
     },
 
-    bodyAndCompositionList2: {
-      en: [
-        "Polycarbonate bottom Lens and Glass Upper Lens",
-      ],
-      fr: [
-        "Lentille inférieure en polycarbonate et lentille supérieure en verre",
-      ],
-    },
+    bodyAndCompositionList2: { en: ["Polycarbonate Lens"], fr: ["Lentille en polycarbonate"] },
 
 
     availableFinishesTitle: { en: "Available Finishes", fr: "Finitions disponibles" },
@@ -254,7 +247,7 @@ document.addEventListener("DOMContentLoaded", () => {
     operatingTempList: { en: ["Operating Temperature: -40°C to +50°C | -40°F to +122°F"], fr: ["Température d'exploitation : -40°C to +50°C | -40°F to +122°F"] },
 
     lifeHoursTitle: { en: "Rated LifeTime Hours", fr: "Durée de vie nominale" },
-    lifeHoursList: { en: ["L70(hrs): > 50,000 hrs"], fr: ["L70 (heures): > 50 000 heures"] },
+    lifeHoursList: { en: ["L70(hrs): > 100,000 hrs"], fr: ["L70 (heures): > 100 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certifications & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: "Certifications: DLC Premium, UL", fr: "Certifications: DLC Premium, UL" },
@@ -266,13 +259,13 @@ document.addEventListener("DOMContentLoaded", () => {
     model1: { en: 'R1 / R2', fr: "R1 / R2" },
     model1H: { en: 'Height: 6.5" (165mm)', fr: "Hauteur : 165 mm" },
     model1Wi: { en: 'Width: 13" (330mm)', fr: "Largeur : 330 mm" },
-    model1L: { en: 'Length: 6.5" (165mm)', fr: "Longueur : 165 mm" },
-    model1We: { en: 'Weight: 7.4 lbs (3.4 kg)', fr: "Poids : 7,4 lbs" },
+    model1L: { en: "Length: 6.9\" (175.1mm)", fr: "Longueur : 175,1 mm" },
+    model1We: { en: "Weight: 6 lbs (2.72 kg)", fr: "Poids : 6 lbs" },
 
     specificationsTitle: { en: "Specifications", fr: "Spécifications" },
     voltage: { en: "Voltage", fr: "Tension" },
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
-    wattageDetails: { en: ["R1: 25/32/40W"], fr: ["R1: 25/32/40 W"] },
+    wattageDetails: { en: ["R1: 24/32/40W"], fr: ["R1: 24/32/40 W"] },
     wattageDetails2: { en: ["R2: 48/64/80W"], fr: ["R2: 48/64/80 W"] },
     efficacy: { en: "Efficacy", fr: "Efficacité" },
     efficacyValue: { en: "135 lm/W", fr: "135 lm/W" },

@@ -164,14 +164,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     productFeaturesTitle: { en: "Product Features", fr: "Caractéristiques du produit" },
     bodyAndCompositionTitle: { en: "Body & Composition", fr: "Corps & composition" },
-    bodyAndCompositionList: {
-      en: [
-        "7” diamater hour-glass shaped wall sconce.",
-      ],
-      fr: [
-        "Applique murale en forme de sablier de 7 pouces de diamètre.",
-      ],
-    },
+    bodyAndCompositionList: { en: ["6.3” diameter hour-glass shaped wall sconce."], fr: ["Applique murale en forme de sablier de 6,3 pouces de diamètre."] },
 
     bodyAndCompositionList2: {
       en: [
@@ -204,7 +197,7 @@ document.addEventListener("DOMContentLoaded", () => {
     operatingTempList: { en: ["-30°C to +50°C | -22°F to +122°F"], fr: ["-30°C to +50°C | -22°F to +122°F"] },
 
     lifeHoursTitle: { en: "Life Hours", fr: "Durée de vie" },
-    lifeHoursList: { en: ["Rated Lifetime L70(hrs): > 50,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 50 000 heures"] },
+    lifeHoursList: { en: ["Rated Lifetime L70(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 100 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certificiations & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: ["Certificiations: Energy Star Certified, JA8 Compliant"], fr: ["Certificiations: Energy Star Certified, JA8 Compliant"] },
@@ -220,17 +213,17 @@ document.addEventListener("DOMContentLoaded", () => {
     specificationsTitle: { en: "Specifications", fr: "Spécifications" },
     voltage: { en: "Voltage", fr: "Tension" },
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
-    wattageDetails: { en: "40W", fr: "40W" },
+    wattageDetails: { en: "18/30/45/60W", fr: "18/30/45/60 W" },
     efficacy: { en: "Efficacy", fr: "Efficacité" },
     efficacyValue: { en: "Up to 110 lm/W", fr: "Jusqu'à 110 lm/W" },
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
-    cctValue: { en: "30/35/40/5000K", fr: "30/35/40/5000 K" },
+    cctValue: { en: "30/40/5000K", fr: "30/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
-    criValue: { en: "<70", fr: "<70" },
+    criValue: { en: ">80", fr: ">80" },
     lumens: { en: "Lumens", fr: "Lumens" },
-    lumensValue: { en: "Up to 8,700 lm", fr: "Jusqu'à 8,700 lm" },
+    lumensValue: { en: "Up to 6,600 lm", fr: "Jusqu'à 6 600 lm" },
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
-    beamAngleValue: { en: "360°", fr: "360°" },
+    beamAngleValue: { en: "30°", fr: "30°" },
     dimming: { en: "Dimming", fr: "Gradation" },
     dimmingValue: { en: "0-10V", fr: "0-10 V" },
     mounting: { en: "Mounting", fr: "Montage" },

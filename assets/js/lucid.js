@@ -296,7 +296,7 @@ document.addEventListener("DOMContentLoaded", () => {
     customFinish: { en: "Custom", fr: "Personnalisé" },
 
     operatingTempTitle: { en: "Environmental/Operating Temperature:", fr: "Température d'exploitation/environnementale:" },
-    operatingTempList: { en: ["-20°C to +45°C | -4°F to +104°F"], fr: ["-20°C to +45°C | -4°F to +104°F"] },
+    operatingTempList: { en: ["-20°C to +45°C | -4°F to +113°F"], fr: ["-20°C à +45°C | -4°F à +113°F"] },
 
     lifeHoursTitle: { en: "Life Hours", fr: "Durée de vie" },
     lifeHoursList: { en: ["Rated Lifetime L70(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 100 000 heures"] },
@@ -309,8 +309,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     construction: {en: "Construction", fr: "Construction"},
     model1Wi: {en: 'Width: 11.7" (297mm)', fr: "Largeur : 297 mm"},
-    model1H: {en: 'Height: 0.95" (24mm)', fr: "Longueur : 24 mm"},
-    model1We: {en: 'Weight: 3.5 lbs (1.58 kg)', fr: "Largeur : 3.5 lbs"},
+    model1H: { en: "Height: 0.95\" (24mm)", fr: "Hauteur : 24 mm" },
+    model1We: { en: "Weight: 3.5 lbs (1.58 kg)", fr: "Poids : 3,5 lbs" },
     model1L: {en: 'Length: 47.2" (1198mm)', fr: "Longueur : 1198 mm"},
 
 
@@ -321,7 +321,7 @@ document.addEventListener("DOMContentLoaded", () => {
     efficacy: { en: "Efficacy", fr: "Efficacité" },
     efficacyValue: { en: "134 lm/W", fr: "134 lm/W" },
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
-    cctValue: { en: "30/40/5000K", fr: "30/40/5000 K" },
+    cctValue: { en: "35/40/5000K", fr: "35/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
     criValue: { en: ">82", fr: ">82" },
     lumens: { en: "Lumens", fr: "Lumens" },

@@ -270,14 +270,7 @@ if (ref < top - blendDistance) {
 
         productFeaturesTitle: { en: "Features", fr: "Caractéristiques" },
         bodyAndCompositionTitle: { en: "Body & Composition", fr: "Corps & composition" },
-        bodyAndCompositionList: {
-          en: [
-            "High quality cold-forge aluminum housing with glass lens for better heat dissipation"
-          ],
-          fr: [
-            "Boîtier en aluminium forgé à froid de haute qualité avec lentille en verre pour une meilleure dissipation de la chaleur"
-          ],
-        },
+        bodyAndCompositionList: { en: ["Smooth aluminum housing with durable high impact polycarbonate lens"], fr: ["Boîtier en aluminium lisse avec lentille en polycarbonate durable et résistante aux chocs"] },
 
         bodyAndCompositionList2: {
           en: [
@@ -316,7 +309,7 @@ if (ref < top - blendDistance) {
         customFinish: { en: "Custom", fr: "Personnalisé" },
 
         operatingTempTitle: { en: "Environmental/Operating Temperature:", fr: "Température d'exploitation/environnementale:" },
-        operatingTempList: { en: ["-40°C to +50°C | -40°F to +122°F"], fr: ["-40°C to +50°C | -40°F to +122°F"] },
+        operatingTempList: { en: ["-40°C to +50°C | -40°F to +122°F"], fr: ["-40°C à +50°C | -40°F à +122°F"] },
 
         lifeHoursTitle: { en: "Rated Lifetime Hours", fr: "Durée de vie" },
         lifeHoursList: { en: ["L70(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L70 (heures) : > 100 000 heures"] },
@@ -332,7 +325,7 @@ if (ref < top - blendDistance) {
         model1L: {en: 'Length: 21" (534mm)', fr: "Longueur : 534 mm"},
         model1H: {en: 'Height: 2.29" (58.1mm)', fr: "Hauteur : 58.1 mm"},
         model1Wi: {en: 'Width: 12.8" (325mm)', fr: "Largeur : 325 mm"},
-        model1We: {en: 'Weight: 11.5 lbs" (5.2 kg)', fr: "Poid : 11.5 lbs"},
+        model1We: { en: "Weight: 11.5 lbs (5.2 kg)", fr: "Poids : 11,5 lbs" },
 
         specificationsTitle: { en: "Specifications", fr: "Spécifications" },
         voltage: { en: "Voltage", fr: "Tension" },

@@ -320,10 +320,7 @@
           en: "Environmental/Operating Temperature:",
           fr: "Température d'exploitation/environnementale:",
         },
-        operatingTempList: {
-          en: ["-40°C to +40°C | -40°F to +104°F"],
-          fr: ["-40°C to +40°C | -40°F to +104°F"],
-        },
+        operatingTempList: { en: ["-40°C to +50°C | -40°F to +122°F"], fr: ["-40°C à +50°C | -40°F à +122°F"] },
 
         lifeHoursTitle: { en: "Rated Lifetime Hours", fr: "Durée de vie" },
           lifeHoursList: { en: ["L70(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 100 000 heures"] },
@@ -343,14 +340,14 @@
 
         construction: {en: "Construction", fr: "Construction"},
         model1: {en: '41" Model', fr: "Modèle 41 po"},
-        model1W: {en: 'Width: 6.4" (160mm)', fr: "Largeur : 160 mm"},
+        model1W: { en: "Width: 6.3\" (160mm)", fr: "Largeur : 160 mm" },
         model1Dia: {en: 'Diameter: 6.3" (160mm)', fr: "Diamètre : 160 mm"},
         model1BH: {en: 'Body Height: 34.1" (865mm)', fr: "Taille du corps : 865 mm"},
         model1FH: {en: 'Full Height: 41.3" (1048mm)', fr: "Taille du corps : 1048 mm"},
 
 
         model2: {en: '42" Model', fr: "Modèle 42 po"},
-        model2W: {en: 'Width: 6.4" (160mm)', fr: "Largeur : 160 mm"},
+        model2W: { en: "Width: 6.3\" (160mm)", fr: "Largeur : 160 mm" },
         model2Dia: {en: 'Diameter: 6.3" (160mm)', fr: "Diamètre : 160 mm"},
         model2BH: {en: 'Body Height: 34.1" (865mm)', fr: "Taille du corps : 865 mm"},
         model2FH: {en: 'Full Height: 42.2" (1073mm)', fr: "Taille du corps : 1073 mm"},
@@ -375,7 +372,7 @@
         },
         cctValue: { en: "30/40/5000K", fr: "30/40/5000 K" },
         cri: { en: "CRI", fr: "IRC" },
-        criValue: { en: ">70", fr: ">70" },
+        criValue: { en: "76", fr: "76" },
         lumens: { en: "Lumens", fr: "Lumens" },
         lumensValue: { en: "Up to 2,760 lm", fr: "Jusqu'à 2 760 lm" },
         beamAngle: {en: "Beam Distribution", fr: "Répartition du faisceau"},

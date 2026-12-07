@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
     customFinish: { en: "Custom", fr: "Personnalisé" },
 
     operatingTempTitle: { en: "Environmental/Operating Temperature:", fr: "Température d'exploitation/environnementale:" },
-    operatingTempList: { en: ["-25°C to +45°C | -4°F to +113°F"], fr: ["-25°C to +45°C | -4°F to +113°F"] },
+    operatingTempList: { en: ["-20°C to +45°C | -4°F to +113°F"], fr: ["-20°C à +45°C | -4°F à +113°F"] },
 
     lifeHoursTitle: { en: "Rated LifeTime Hours", fr: "Durée de vie nominale" },
     lifeHoursList: { en: ["L70(hrs): > 100,000 hrs"], fr: ["L70 (heures): > 100 000 heures"] },
@@ -394,11 +394,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     efficacy: { en: "Efficacy", fr: "Efficacité" },
-    efficacyValue: { en: "Up to 130 lm/W", fr: "Jusqu'à 130 lm/W" },
+    efficacyValue: { en: "Up to 62.5 lm/W", fr: "Jusqu'à 62,5 lm/W" },
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "30/35/40/5000K", fr: "30/35/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
-    criValue: { en: ">90", fr: ">90" },
+    criValue: { en: "90+", fr: "90+" },
     lumens: { en: "Lumens", fr: "Lumens" },
     lumensValue: { en: "Up to 133-1190 lm", fr: "Jusqu'à 133-1190 lm" },
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
@@ -406,7 +406,7 @@ document.addEventListener("DOMContentLoaded", () => {
     dimming: { en: "Dimming", fr: "Gradation" },
     dimmingValue: { en: "TRIAC Dimming with compatible dimmers", fr: "Gradation avec dimmer compatible" },
     mounting: { en: "Mounting", fr: "Montage" },
-    mountingValue: { en: ['Recessed', ' Surface (2 brackets included)'], fr: ['Montage mural', 'Suspendu', 'En saillie'] },
+    mountingValue: { en: ["Recessed"," Surface (2 brackets included)"], fr: ["Encastré","En surface (2 supports inclus)"] },
     dimensions: { en: "Dimensions", fr: "Dimensions" },
     dimensionsValue1: {
       en: [

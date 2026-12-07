@@ -6,6 +6,24 @@
 * License: https://bootstrapmade.com/license/
 */
 
+document.addEventListener("DOMContentLoaded", () => {
+  const downloadsEn = document.getElementById("downloads-en");
+  const downloadsFr = document.getElementById("downloads-fr");
+  if (!downloadsEn || !downloadsFr) return;
+
+  function syncDownloadLanguage() {
+    const isFrench = document.documentElement.lang.toLowerCase().startsWith("fr");
+    downloadsEn.style.display = isFrench ? "none" : "block";
+    downloadsFr.style.display = isFrench ? "block" : "none";
+  }
+
+  new MutationObserver(syncDownloadLanguage).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["lang"]
+  });
+  syncDownloadLanguage();
+});
+
 (function () {
   "use strict";
 

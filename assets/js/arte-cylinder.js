@@ -322,10 +322,7 @@ document.addEventListener("DOMContentLoaded", () => {
       fr: ["Design hermétique adapté aux emplacements humides"],
     },
 
-    bodyAndCompositionList2: {
-      en: ["Simple Snap-in installation mounted via clips"],
-      fr: ["Installation simple par encliquetage montée à l'aide de clips"],
-    },
+    bodyAndCompositionList2: { en: ["Ready for ceiling or cord mounting"], fr: ["Prêt pour un montage au plafond ou sur cordon"] },
     bodyAndCompositionList3: {
       en: ["Durable aluminum construction"],
       fr: ["Construction robuste en aluminium"],
@@ -357,8 +354,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     construction: {en: "Construction", fr: "Construction"},
     model1: {en: 'Adjustable Cylinder Downlight', fr: "Modèle 2 pattes"},
-    model1Dia: {en: 'Diameter: 6" (145mm)', fr: "Longueur : 145 mm"},
-    model1L: {en: 'Length: 9.53" (242mm)', fr: "Hauteur : 242 mm"},
+    model1Dia: { en: "Diameter: 6\" (145mm)", fr: "Diamètre : 145 mm" },
+    model1L: { en: "Length: 8.66\" (220mm)", fr: "Hauteur : 220 mm" },
     model1W: {en: 'Weight: 4.75 lbs (2.15kg)', fr: "Poids : 4.75 lbs"},
 
 

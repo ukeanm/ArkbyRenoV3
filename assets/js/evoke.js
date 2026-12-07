@@ -255,7 +255,7 @@ document.addEventListener("DOMContentLoaded", () => {
     operatingTempList: { en: ["-20°C to +40°C | -4°F to +104°F"], fr: ["-20°C to +40°C | -4°F to +104°F"] },
 
     lifeHoursTitle: { en: "Life Hours", fr: "Durée de vie" },
-    lifeHoursList: { en: ["Rated Lifetime L70(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 100 000 heures"] },
+    lifeHoursList: { en: ["Rated Lifetime L70(hrs): > 50,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 50 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certifications & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: ["Certifications: DLC Premium, UL, IP65"], fr: ["Certifications: DLC Premium, UL, IP65"] },
@@ -269,7 +269,7 @@ document.addEventListener("DOMContentLoaded", () => {
     model3: { en: '36"', fr: '36"' },
 
 
-    model1Wei: { en: 'Weight: 13.22 lbs (5.99kg)', fr: "Poids : 13.22 lbs (5.99kg)" },
+    model1Wei: { en: "Weight: 13.22 lbs (6.0kg)", fr: "Poids : 13,22 lbs (6,0kg)" },
     model1H: { en: 'Height: 3.15" (80mm)', fr: "Hauteur : 80 mm" },
     model1D: { en: 'Diameter: 17.72" (450mm)', fr: "Diamètre : 450 mm" },
 
@@ -277,7 +277,7 @@ document.addEventListener("DOMContentLoaded", () => {
     model2H: { en: 'Height: 3.15" (80mm)', fr: "Hauteur : 80 mm" },
     model2D: { en: 'Diameter: 23.62" (600mm)', fr: "Diamètre : 600 mm" },
 
-    model3Wei: { en: 'Weight: 35.43 lbs (16.07kg)', fr: "Poids : 35.43 lbs (16.07kg)" },
+    model3Wei: { en: "Weight: 19.84 lbs (9.0kg)", fr: "Poids : 19,84 lbs (9,0kg)" },
     model3H: { en: 'Height: 3.15" (80mm)', fr: "Hauteur : 80 mm" },
     model3D: { en: 'Diameter: 35.43" (900mm)', fr: "Diamètre : 900 mm" },
 
@@ -288,7 +288,7 @@ document.addEventListener("DOMContentLoaded", () => {
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
     wattageDetails: { en: ['18": 30/40/50/60W'], fr: ['18": 30 / 40 / 50 / 60W'] },
     wattageDetails2: { en: ['24": 40/60/80/100W'], fr: ['24": 40 / 60 / 80 / 100W'] },
-    wattageDetails3: { en: ['36": 80/100/140/175W'], fr: ['36": 80 / 100 / 140 / 175W'] },
+    wattageDetails3: { en: ["36\": 60/100/140/175W"], fr: ["36\": 60 / 100 / 140 / 175W"] },
 
     efficacy: { en: "Efficacy", fr: "Efficacité" },
     efficacyValue: { en: "Up to 125 lm/W", fr: "Jusqu'à 125 lm/W" },

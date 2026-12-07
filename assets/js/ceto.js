@@ -289,14 +289,7 @@ const translations = {
 
     productFeaturesTitle: { en: "Features", fr: "Caractéristiques" },
     bodyAndCompositionTitle: { en: "Body & Composition", fr: "Corps & composition" },
-    bodyAndCompositionList: {
-      en: [
-        "Smooth aluminum housing protects the fixture from accumulation of substances such as food debris and dust."
-      ],
-      fr: [
-        "Protègement de l'aluminium liquide pour protéger la fixation de l'accumulation de substances such comme food debris et dust.",
-      ],
-    },
+    bodyAndCompositionList: { en: ["Smooth aluminum housing protects the fixture from accumulation of substances such as food debris and dust."], fr: ["Boîtier en aluminium lisse qui protège le luminaire contre l'accumulation de débris alimentaires et de poussière."] },
 
     availableFinishesTitle: { en: "Available Finishes", fr: "Finitions disponibles" },
     blackFinish: { en: "Black ", fr: "Noire" },
@@ -319,7 +312,7 @@ const translations = {
     operatingTempList: { en: ["-40°C to +45°C | -40°F to +113°F"], fr: ["-40°C to +45°C | -40°F to +113°F"] },
 
     lifeHoursTitle: { en: "Rated LifeTime Hours", fr: "Durée de vie nominale" },
-    lifeHoursList: { en: ["L70(hrs): > 50,000 hrs"], fr: ["L70 (heures): > 50 000 heures"] },
+    lifeHoursList: { en: ["L70(hrs): > 100,000 hrs"], fr: ["L70 (heures): > 100 000 heures"] },
 
     certificationsAndComplianceTitle: { en: "Certifications & Compliance", fr: "Certifications & Conformités" },
     certificationsAndComplianceList: { en: "Certifications: DLC Premium, UL", fr: "Certifications: DLC Premium, UL"},
@@ -336,13 +329,13 @@ const translations = {
     specificationsTitle: { en: "Specifications", fr: "Spécifications" },
     voltage: { en: "Voltage", fr: "Tension" },
     wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
-    wattageDetails : {en: "100/150/200W", fr: "100/150/200 W" },
+    wattageDetails : { en: "150/200/240W", fr: "150/200/240 W" },
     efficacy: { en: "Efficacy", fr: "Efficacité" },
-    efficacyValue: { en: "169 lm/W", fr: "169 lm/W" },
+    efficacyValue: { en: "167 lm/W", fr: "167 lm/W" },
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "35/40/5000K", fr: "35/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
-    criValue: { en: "<80", fr: "<80" },
+    criValue: { en: ">80", fr: ">80" },
     lumens: { en: "Lumens", fr: "Lumens" },
     lumensValue: { en: "Up to 36,754 lm", fr: "Jusqu'à 36,754 lm" },
     ugr: { en: "UGR", fr: "UGR" },

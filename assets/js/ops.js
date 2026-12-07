@@ -264,12 +264,12 @@ document.addEventListener("DOMContentLoaded", () => {
     model1: { en: 'R1 Model', fr: "Modèle R1" },
     model1L: { en: 'Length: 8.3" (211mm)', fr: "Longueur : 211 mm" },
     model1H: { en: 'Height: 6.69" (170mm)', fr: "Hauteur : 170 mm" },
-    model1W: { en: 'Width: 2.72" (69mm)', fr: "Largeur : 69 mm" },
+    model1W: { en: "Width: 5.43\" (138mm)", fr: "Largeur : 138 mm" },
 
     model2: { en: 'R2 Model', fr: "Modèle R2" },
     model2L: { en: 'Length: 13.34" (339mm)', fr: "Longueur : 339 mm" },
     model2H: { en: 'Height: 8.26" (210mm)', fr: "Hauteur : 210 mm" },
-    model2W: { en: 'Width: 2.72" (69mm)', fr: "Largeur : 69 mm" },
+    model2W: { en: "Width: 5.86\" (149mm)", fr: "Largeur : 149 mm" },
 
     model3: { en: 'R3 Model', fr: "Modèle R3" },
     model3L: { en: 'Length: 16.92" (430mm)', fr: "Longueur : 430 mm" },
@@ -298,7 +298,7 @@ document.addEventListener("DOMContentLoaded", () => {
     lumensValue3: { en: "R3: Up to 24,748 lm", fr: "R3 : Jusqu'à 24,748 lm" },
 
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
-    beamAngleValue: { en: "T2, T3, T5", fr: "T2, T3, T5" },
+    beamAngleValue: { en: "T2, T3, T4", fr: "T2, T3, T4" },
     dimming: { en: "Dimming", fr: "Gradation" },
     dimmingValue: { en: "0-10V", fr: "0-10 V" },
     mounting: { en: "Mounting", fr: "Montage" },
