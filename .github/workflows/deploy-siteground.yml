@@ -31,9 +31,10 @@ jobs:
       - name: Prepare website files
         run: python3 scripts/package-siteground.py "$RUNNER_TEMP/siteground-site"
 
-      - name: Upload to SiteGround
+      - name: Upload to SiteGround and clear cache
         shell: bash
         env:
+          SG_DOMAIN: arkbyreno.com
           SG_HOST: ${{ secrets.SG_HOST }}
           SG_USER: ${{ secrets.SG_USER }}
           SG_TARGET_PATH: ${{ secrets.SG_TARGET_PATH }}

@@ -39,3 +39,15 @@ References: [SiteGround SSH](https://www.siteground.com/kb/how_to_log_in_to_my_s
 ## Confirmed hosting connection
 
 Verified December 7, 2026: `/home/customer/www/arkbyreno.com/public_html` is the writable document root, and Python 3 and rsync are available. The dedicated SiteGround key is `github-actions-arkbyreno-20261207`; its private key and generated passphrase are in GitHub Actions secrets. Original SiteGround keys remain unchanged.
+
+## Automatic cache clearing
+
+After a successful live upload, the existing SSH credentials run `scripts/purge-siteground-cache.py` for `SG_DOMAIN` (`arkbyreno.com` in the workflow). It uses SiteGround's installed `site-tools-client` to flush all paths through `domain-all update id=arkbyreno.com flush_cache=1 'path=/(.*)'`. The server response must explicitly confirm the domain's CDN purge. No additional credentials or WordPress installation are needed.
+
+Dry runs and failed publications never purge the cache. A purge command failure, timeout, malformed response, or missing CDN confirmation fails the workflow; the newly published website and its backup remain in place. Re-run the failed job to retry publication and purging. As a manual fallback, use **Site Tools → Speed → CDN → Purge cache**.
+
+SiteGround says worldwide propagation may take up to 180 seconds. This clears hosting/CDN caches; a visitor's already-open page or browser-cached file may still need a refresh. The cache tool must remain installed, and this workflow expects SiteGround CDN to be active for the configured domain.
+
+Verified December 7, 2026 using disposable HTML and static files: both returned the old version with `x-sg-cdn: 1` and `x-proxy-cache: HIT` after changing the origin file, then the new version with `MISS` immediately after the native purge. The test files were removed.
+
+Reference: [SiteGround CDN configuration and purging](https://www.siteground.com/kb/siteground-cdn-configuration).

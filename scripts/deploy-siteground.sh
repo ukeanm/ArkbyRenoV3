@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+: "${SG_DOMAIN:?Set SG_DOMAIN to the public website domain}"
 : "${SG_HOST:?Set SG_HOST in GitHub Actions secrets}"
 : "${SG_USER:?Set SG_USER in GitHub Actions secrets}"
 : "${SG_TARGET_PATH:?Set SG_TARGET_PATH in GitHub Actions secrets}"
 : "${SG_SSH_KEY:?Set SG_SSH_KEY in GitHub Actions secrets}"
 : "${SG_KNOWN_HOSTS:?Set SG_KNOWN_HOSTS in GitHub Actions secrets}"
 
+[[ "$SG_DOMAIN" =~ ^[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}$ ]] || { echo 'Invalid public website domain'; exit 1; }
 [[ "$SG_HOST" =~ ^[A-Za-z0-9][A-Za-z0-9.-]*$ ]] || { echo 'Invalid SSH hostname'; exit 1; }
 [[ "$SG_USER" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]] || { echo 'Invalid SSH username'; exit 1; }
 [[ "$SG_TARGET_PATH" =~ ^/[A-Za-z0-9_./-]+$ && "$SG_TARGET_PATH" != / ]] || { echo 'Use an absolute website folder path'; exit 1; }
@@ -38,7 +40,7 @@ ssh_options=(-p 18765 -o BatchMode=yes -o StrictHostKeyChecking=yes
   -o "UserKnownHostsFile=$ssh_dir/known_hosts" -o ConnectTimeout=20)
 # The destination must already exist; never guess or create a public website root.
 ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
-  "test -d '$SG_TARGET_PATH' && test -w '$SG_TARGET_PATH' && command -v rsync >/dev/null && command -v python3 >/dev/null"
+  "test -d '$SG_TARGET_PATH' && test -w '$SG_TARGET_PATH' && command -v rsync >/dev/null && command -v python3 >/dev/null && command -v site-tools-client >/dev/null"
 
 rsync_options=(-az --checksum --delay-updates --itemize-changes --chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r)
 export RSYNC_RSH="ssh -p 18765 -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$ssh_dir/known_hosts -o ConnectTimeout=20"
@@ -56,5 +58,9 @@ else
   script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
   ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
     "python3 - '${SG_TARGET_PATH%/}' '$work_dir/site' '$work_dir/backup'" < "$script_dir/publish-siteground.py"
+  echo '::group::Clear SiteGround server and CDN cache'
+  ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
+    "python3 - '$SG_DOMAIN'" < "$script_dir/purge-siteground-cache.py"
+  echo '::endgroup::'
 fi
 echo 'SiteGround sync completed.'
