@@ -43,7 +43,8 @@ ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" \
 rsync_options=(-az --checksum --delay-updates --itemize-changes --chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r)
 export RSYNC_RSH="ssh -p 18765 -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$ssh_dir/known_hosts -o ConnectTimeout=20"
 if [[ "${SG_DRY_RUN:-true}" == true ]]; then
-  echo 'Dry run: no website files will be uploaded.'
+  ssh "${ssh_options[@]}" "$SG_USER@$SG_HOST" 'command -v site-tools-client; site-tools-client --help; site-tools-client cdn --help; site-tools-client domain --help'
+  echo 'Dry run: no website files will be uploaded.' 
   rsync "${rsync_options[@]}" --dry-run -- "$upload_dir/" "$SG_USER@$SG_HOST:${SG_TARGET_PATH%/}/"
 else
   # Prepare changes outside public_html; existing matching assets can be linked.
