@@ -284,6 +284,7 @@ document.addEventListener("DOMContentLoaded", () => {
     pendant: { en: "Pendant", fr: "Pendant" },
     indoor: { en: "Indoor", fr: "Intérieur" },
 
+    productAurel: {"en": "LED Architectural Vanity Sconce with Ambient Nightlight", "fr": "Applique architecturale DEL pour meuble-lavabo avec veilleuse d’ambiance"},
     productAero: { en: "Field Adjustable Distribution Area Light", fr: "Luminaire de zone à distribution réglable sur le terrain" },
     productAim: { en: "Indirect Curved Panel", fr: "Panneau Indirect Incurvé" },
     productArrayHex: { en: "Hexagon", fr: "Hexagone" },
@@ -303,6 +304,7 @@ document.addEventListener("DOMContentLoaded", () => {
     productFusion: { en: "Cylinder Wall Sconce", fr: "Applique Murale Cylindrique" },
     productHaloDA: { en: "Double-Arm Post Top", fr: "Style À Deux Bras" },
     productHaloUrban: { en: "Urban Post Top", fr: "Style Urbain En Forme De A" },
+    productHalotube: { en: "Architectural Adjustable Sign Light", fr: "Éclairage de panneau architectural réglable" },
     productLucid: { en: "Bi-Directional Pendant", fr: "Luminaire Rectangulaire Bidirectionnel" },
     productLumaflex: { en: "Neon Strip", fr: "Bandes Néon" },
     productMeridian: { en: "Full Cut-Off Pack", fr: "Appliques murales à coupure totale" },

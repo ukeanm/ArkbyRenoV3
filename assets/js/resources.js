@@ -129,6 +129,7 @@ window.RENO_RESOURCES = {
   // ── SPEC SHEETS ───────────────────────────────────────────
   specSheets: {
     en: [
+      { id: 'spec-aurel-en', product: 'Aurel', title: 'Spec Sheet', pdf: '/assets/documents/aurel/english/aurel-spec-sheet.pdf' },
       { id: 'spec-aerolux-en', product: 'Aerolux', title: 'Spec Sheet', pdf: '/assets/documents/aerolux/english/aerolux-spec-sheet.pdf' },
       { id: 'spec-aim-en', product: 'Aim', title: 'Spec Sheet', pdf: '/assets/documents/aim/english/aim-spec-sheet.pdf' },
       { id: 'spec-array-en', product: 'Array', title: 'Spec Sheet', pdf: '/assets/documents/array/english/array-spec-sheet.pdf' },
@@ -163,6 +164,7 @@ window.RENO_RESOURCES = {
       { id: 'spec-zeta-en', product: 'Zeta', title: 'Spec Sheet', pdf: '/assets/documents/zeta/english/zeta-spec-sheet.pdf' },
     ],
     fr: [
+      { id: 'spec-aurel-fr', product: 'Aurel', title: 'Fiche technique', pdf: '/assets/documents/aurel/french/aurel-spec-sheet-fr.pdf' },
       { id: 'spec-aerolux-fr', product: 'Aerolux', title: 'Fiche Technique', pdf: '/assets/documents/aerolux/french/aerolux-spec-sheet-fr.pdf' },
       { id: 'spec-aim-fr', product: 'Aim', title: 'Fiche Technique', pdf: '/assets/documents/aim/french/aim-spec-sheet-fr.pdf' },
       { id: 'spec-array-fr', product: 'Array', title: 'Fiche Technique', pdf: '/assets/documents/array/french/array-spec-sheet-fr.pdf' },
@@ -201,6 +203,7 @@ window.RENO_RESOURCES = {
   // ── SELL SHEETS ───────────────────────────────────────────
   sellSheets: {
     en: [
+      { id: 'sell-aurel-en', product: 'Aurel', title: 'Sell Sheet', pdf: '/assets/documents/aurel/english/aurel-sell-sheet.pdf' },
       { id: 'sell-aerolux-en', product: 'Aerolux', title: 'Sell Sheet', pdf: '/assets/documents/aerolux/english/aerolux-sell-sheet.pdf' },
       { id: 'sell-aim-en', product: 'Aim', title: 'Sell Sheet', pdf: '/assets/documents/aim/english/aim-sell-sheet.pdf' },
       { id: 'sell-array-en', product: 'Array', title: 'Sell Sheet', pdf: '/assets/documents/array/english/array-sell-sheet.pdf' },
@@ -227,6 +230,7 @@ window.RENO_RESOURCES = {
       { id: 'sell-triton-en', product: 'Triton', title: 'Sell Sheet', pdf: '/assets/documents/triton/english/triton-sell-sheet.pdf' },
     ],
     fr: [
+      { id: 'sell-aurel-fr', product: 'Aurel', title: 'Fiche de vente', pdf: '/assets/documents/aurel/french/aurel-sell-sheet-fr.pdf' },
       { id: 'sell-aerolux-fr', product: 'Aerolux', title: 'Feuille de Vente', pdf: '/assets/documents/aerolux/french/aerolux-sell-sheet-fr.pdf' },
       { id: 'sell-aim-fr', product: 'Aim', title: 'Feuille de Vente', pdf: '/assets/documents/aim/french/aim-sell-sheet-fr.pdf' },
       { id: 'sell-array-fr', product: 'Array', title: 'Feuille de Vente', pdf: '/assets/documents/array/french/array-sell-sheet-fr.pdf' },
@@ -257,6 +261,7 @@ window.RENO_RESOURCES = {
   // ── INSTALL GUIDES ────────────────────────────────────────
   installGuides: {
     en: [
+      { id: 'install-aurel-en', product: 'Aurel', title: 'Installation Guide', pdf: '/assets/documents/aurel/english/aurel-installation-guide.pdf' },
       { id: 'install-aim-en', product: 'Aim', title: 'Install Guide', pdf: '/assets/documents/aim/english/aim-install-guide.pdf' },
       { id: 'install-array-en', product: 'Array', title: 'Install Guide', pdf: '/assets/documents/array/english/array-install-guide.pdf' },
       { id: 'install-arte-adj-en', product: 'Arte Adjustable', title: 'Install Guide', pdf: '/assets/documents/arte/adj-cylinder/english/arte-adj-cyinder-instal-guide.pdf' },
@@ -285,6 +290,7 @@ window.RENO_RESOURCES = {
       { id: 'install-zeta-en', product: 'Zeta', title: 'Install Guide', pdf: '/assets/documents/zeta/english/zeta-install-guide.pdf' },
     ],
     fr: [
+      { id: 'install-aurel-fr', product: 'Aurel', title: 'Guide d’installation (anglais)', pdf: '/assets/documents/aurel/english/aurel-installation-guide.pdf' },
       { id: 'install-aim-fr', product: 'Aim', title: 'Guide d\'installation', pdf: '/assets/documents/aim/french/aim-install-guide-fr.pdf' },
       { id: 'install-arte-adj-fr', product: 'Arte Ajustable', title: 'Guide d\'installation', pdf: '/assets/documents/arte/adj-cylinder/french/arte-adj-cylinder-install-guide-fr.pdf' },
       { id: 'install-arte-cyl-fr', product: 'Arte Cylindre', title: 'Guide d\'installation', pdf: '/assets/documents/arte/cylinder/french/arte-cylinder-install-guide-fr.pdf' },

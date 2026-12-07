@@ -354,6 +354,7 @@ document.addEventListener('DOMContentLoaded', function () {
 document.addEventListener('DOMContentLoaded', () => {
   const toggleBtn = document.querySelector('.mobile-nav-toggle');
   const mobileMenu = document.getElementById('mobile-menu');
+  if (!toggleBtn || !mobileMenu) return;
 
   toggleBtn?.addEventListener('click', () => {
     const isActive = mobileMenu.classList.toggle('active');
@@ -380,7 +381,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 document.addEventListener('DOMContentLoaded', function () {
-  const gallerySwiper = new Swiper('.gallery-swiper', {
+  const gallery = document.querySelector('.gallery-swiper');
+  if (!gallery || gallery.swiper) return;
+  const gallerySwiper = new Swiper(gallery, {
     slidesPerView: 2, // default for larger screens
     spaceBetween: 0,
     loop: true,
@@ -525,10 +528,12 @@ var setVanta = () => {
     speed: 2.00
   })
 }
-_strk.push(function () {
-  setVanta()
-  window.edit_page.Event.subscribe("Page.beforeNewOneFadeIn", setVanta)
-})
+if (typeof _strk !== "undefined") {
+  _strk.push(function () {
+    setVanta();
+    window.edit_page?.Event?.subscribe("Page.beforeNewOneFadeIn", setVanta);
+  });
+}
 
 document.addEventListener("DOMContentLoaded", function () {
   const previewButtons = document.querySelectorAll(".btn-preview");
