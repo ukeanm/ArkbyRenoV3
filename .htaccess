@@ -7,3 +7,9 @@ ErrorDocument 404 /404.html
 
 AddHandler application/x-httpd-php .html .htm
 
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html?|php)$">
+    Header set Cache-Control "no-cache, max-age=0, must-revalidate"
+    Header unset Expires
+  </FilesMatch>
+</IfModule>
