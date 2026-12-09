@@ -378,7 +378,7 @@
         beamAngle: {en: "Beam Distribution", fr: "Répartition du faisceau"},
         beamAngleValue: {en: "360°", fr: "360°" },
         mounting: { en: "Mounting", fr: "Montage" },
-        mountingValue: { en: "Recessed", fr: "Encastré" },
+        mountingValue: { en: "R56003: Ground/base-mounted with anchor bolts", fr: "R56003 : Montage au sol/sur socle avec boulons d'ancrage" },
         dimensions: { en: "Dimensions", fr: "Dimensions" },
         dimensionsValue1: {
           en: '41": 41.3" H x 6.3" W (1048 x 160 mm)',
