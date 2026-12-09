@@ -50,6 +50,19 @@ class BrowserCacheTests(unittest.TestCase):
         digest = hashlib.sha256(archive.read_bytes()).hexdigest()[:16]
         self.assertEqual(self.render("<a href='assets/documents/aura.zip'>ZIP</a>"), f"<a href='assets/documents/aura.zip?v={digest}'>ZIP</a>")
 
+    def test_stylesheet_cache_url_is_stable_until_its_content_changes(self):
+        stylesheet = self.source / 'assets/css/main.css'
+        stylesheet.parent.mkdir(parents=True)
+        stylesheet.write_bytes(b'body { color: black; }')
+        markup = '<link href="/assets/css/main.css?v=<?php echo time(); ?>" rel="stylesheet">'
+        digest = hashlib.sha256(stylesheet.read_bytes()).hexdigest()[:16]
+        first = self.render(markup)
+        self.assertEqual(first, f'<link href="/assets/css/main.css?v={digest}" rel="stylesheet">')
+        self.assertEqual(first, self.render(markup))
+        self.assertEqual(first, self.render(first))
+        stylesheet.write_bytes(b'body { color: white; }')
+        self.assertNotEqual(first, self.render(markup))
+
     def test_unrelated_external_and_missing_links_are_unchanged(self):
         text = '<a href="product-ceto">Ceto</a><img src="/assets/photo.png"><link href="/assets/style.css"><script src="https://example.com/asset.js"></script><a href="/assets/missing.pdf">Missing</a><script data-src="/assets/js/main.js"></script>'
         self.assertEqual(self.render(text), text)

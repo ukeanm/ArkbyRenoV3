@@ -13,13 +13,13 @@ ASSET_LINK = re.compile(r'''(?<![\w:-])((?:src|href)\s*=\s*)(["'])(.*?)\2''', re
 
 
 def version_asset_links(markup, source, versions):
-    """Refresh browser caches when local scripts or downloadable documents change."""
+    """Refresh browser caches when local styles, scripts, or documents change."""
     def replace(match):
         url = urlsplit(html.unescape(match[3]))
         relative = Path(unquote(url.path).lstrip('/'))
         if (url.scheme or url.netloc or not relative.parts
                 or relative.parts[0] != 'assets'
-                or relative.suffix.lower() not in {'.js', '.pdf', '.zip'}):
+                or relative.suffix.lower() not in {'.css', '.js', '.pdf', '.zip'}):
             return match[0]
         path = (source / relative).resolve()
         if not path.is_relative_to(source / 'assets') or not path.is_file():

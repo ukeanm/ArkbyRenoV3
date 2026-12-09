@@ -561,6 +561,7 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
   const swatchButtons = document.querySelectorAll(".swatch-pill .swatch-btn");
   const selectedText = document.getElementById("selected-cct-text");
+  if (!selectedText || !swatchButtons.length) return;
 
   const temperatureLabels = ["Off", "3000K", "4000K", "5000K"];
 

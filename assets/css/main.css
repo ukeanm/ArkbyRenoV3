@@ -6305,6 +6305,8 @@ section,
     margin-bottom: 0px;
     color: #333333;
     font-size: 30px;
+    font-weight: 500;
+    line-height: 1.2;
 }
 
 .product-description-title {
@@ -6319,6 +6321,7 @@ section,
 
 .btn-downloads {
     font-size: 15px;
+    min-height: 44px;
     --bs-btn-color: #343434;
     --bs-btn-border-color: none;
     --bs-btn-hover-color: #fff;
@@ -6334,6 +6337,11 @@ section,
     --bs-btn-disabled-border-color: #0d6efd;
     --bs-gradient: none;
     --bs-btn-bg: #f3f3f3;
+}
+
+/* Intrinsic dimensions reserve logo space; CSS height controls its display size. */
+.reno-logo-img {
+    width: auto;
 }
 
 
@@ -6638,6 +6646,7 @@ button:hover .resource-button-text {
 
 .header .logo .logo-dark {
     display: none;
+    filter: brightness(0);
 }
 
 .header.header-scrolled .logo .logo-white,

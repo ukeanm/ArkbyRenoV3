@@ -302,7 +302,7 @@ document.addEventListener("DOMContentLoaded", () => {
     navCollection: { en: "Collection", fr: "Collection" },
 
     productName: { en: "Clair Obscure", fr: "Clair Obscure" },
-    productSubheading: { en: "Changeable Silhoulette Wall Light", fr: "Applique à silhouette modifiable" },
+    productSubheading: { en: "Changeable Silhouette Wall Light", fr: "Applique à silhouette modifiable" },
     productDescriptionTitle: { en: "Product Description", fr: "Description du produit" },
     productDescription: {
       en:
@@ -314,6 +314,7 @@ document.addEventListener("DOMContentLoaded", () => {
     downloadsTitle: { en: "Downloads", fr: "Téléchargements" },
     specSheet: { en: "Spec Sheet", fr: "Fiche technique" },
     installationGuide: { en: "Installation Guide", fr: "Guide d'installation" },
+    installationGuideEnglish: { en: "Installation Guide (EN; French warnings)", fr: "Guide d’installation (EN ; avertissements FR)" },
     sellSheet: { en: "Sell Sheet", fr: "Fiche de vente" },
     iesFile: { en: "IES File", fr: "Fichier IES" },
     productVideo: { en: "Product Video", fr: "Vidéo du produit" },
@@ -372,23 +373,23 @@ document.addEventListener("DOMContentLoaded", () => {
     model1: {en: 'Clair Model', fr: "Modèle Clair"},
     model1W: {en: 'Width: 5.12" (130mm)', fr: "Largeur : 130 mm"},
     model1L: {en: 'Height: 5.51" (140mm)', fr: "Hauteur : 140 mm"},
-    model1D: {en: 'Depth: 3.94" (100mm)', fr: "Hauteur : 100 mm"},
+    model1D: {en: 'Depth: 3.94" (100mm)', fr: "Profondeur : 100 mm"},
     model1We: {en: 'Weight: 3.0 lbs (1.56 kg)', fr: "Poids : 3.0 lbs"},
 
     model2: {en: 'Clair Square', fr: "Carré Clair"},
     model2W: {en: 'Width: 5.66" (144mm)', fr: "Largeur : 144 mm"},
     model2L: {en: 'Height: 5.70" (145mm)', fr: "Hauteur : 145 mm"},
-    model2D: {en: 'Depth: 4.09" (104mm)', fr: "Hauteur : 104 mm"},
+    model2D: {en: 'Depth: 4.09" (104mm)', fr: "Profondeur : 104 mm"},
 
     model3: {en: 'Clair Round', fr: "Round Clair"},
     model3W: {en: 'Width: 5.66" (144mm)', fr: "Largeur : 144 mm"},
     model3L: {en: 'Height: 5.70" (145mm)', fr: "Hauteur : 145 mm"},
-    model3D: {en: 'Depth: 5.47" (139mm)', fr: "Hauteur : 139 mm"},
+    model3D: {en: 'Depth: 5.47" (139mm)', fr: "Profondeur : 139 mm"},
 
     model4: {en: 'Clair Cloud', fr: "Clair Cloud"},
     model4W: {en: 'Width: 11.45" (291mm)', fr: "Largeur : 291 mm"},
     model4L: {en: 'Height: 7.71" (196mm)', fr: "Hauteur : 196 mm"},
-    model4D: {en: 'Depth: 4.29" (109mm)', fr: "Hauteur : 109 mm"},
+    model4D: {en: 'Depth: 4.29" (109mm)', fr: "Profondeur : 109 mm"},
 
 
 
@@ -402,7 +403,7 @@ document.addEventListener("DOMContentLoaded", () => {
     cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
     cctValue: { en: "27/30/40/5000K", fr: "27/30/40/5000 K" },
     cri: { en: "CRI", fr: "IRC" },
-    criValue: { en: ">80", fr: ">80" },
+    criValue: { en: "80", fr: "80" },
     lumens: { en: "Lumens", fr: "Lumens" },
     lumensValue: { en: "Up to 1,582 lm", fr: "Jusqu'à 1 582 lm" },
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
@@ -433,7 +434,7 @@ fr: [
     modelDName: { en: "Round", fr: "Ronde" },
     modelDPartNumber: { en: "R59432", fr: "R59432" },
     modelEName: { en: "Cloud", fr: "Nuage" },
-    modelEPartNumber: { en: "R59433", fr: "R31313" },
+    modelEPartNumber: { en: "R59433", fr: "R59433" },
     modelFName: { en: "Black / 30W", fr: "Noir / 30W" },
     modelFPartNumber: { en: "R31314", fr: "R31314" },
 

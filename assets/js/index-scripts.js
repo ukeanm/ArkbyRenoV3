@@ -319,16 +319,6 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 document.addEventListener("DOMContentLoaded", function () {
-  const howWeWork = document.getElementById('how-we-work');
-  const img = new Image();
-  img.src = '/assets/img/smt_led_grid_homepage.png';
-
-  img.onload = function () {
-    howWeWork.classList.add('bg-loaded');
-  };
-});
-
-document.addEventListener("DOMContentLoaded", function () {
   const sections = [
     document.getElementById("how-we-work"),
     document.getElementById("gallery-slider"),
@@ -505,6 +495,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const scrollWrapper = document.querySelector(".reno-products-scroll-wrapper");
   const scrollContent = document.querySelector(".reno-products-scroll");
+  // The current homepage does not include the legacy horizontal scroller.
+  if (!scrollWrapper || !scrollContent) return;
 
   function setupHorizontalScroll() {
     const totalScrollWidth = scrollContent.scrollWidth - scrollWrapper.clientWidth;
@@ -853,7 +845,10 @@ var setVanta = () => {
     speed: 2.00
   })
 }
-_strk.push(function () {
-  setVanta()
-  window.edit_page.Event.subscribe("Page.beforeNewOneFadeIn", setVanta)
-})
+// Editor integrations are optional on the published website.
+if (typeof _strk !== "undefined") {
+  _strk.push(function () {
+    setVanta();
+    window.edit_page?.Event?.subscribe("Page.beforeNewOneFadeIn", setVanta);
+  });
+}

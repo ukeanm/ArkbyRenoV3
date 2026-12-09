@@ -331,9 +331,9 @@ document.addEventListener("DOMContentLoaded", () => {
     productDescriptionTitle: { en: "Product Description", fr: "Description du produit" },
     productDescription: {
       en:
-        "The Aim Series Curved Panel delivers sleek, recessed architectural lighting with a unique concave design that softens glare and provides even illumination. Its slim profile fits shallow plenums, while a UGR of 19 makes it ideal for offices, schools, and conference rooms.",
+        "The Aim Series Curved Panel delivers sleek, recessed architectural lighting with a unique concave design that softens glare and provides even illumination. Its slim profile fits shallow plenums, while a UGR of less than 19 makes it ideal for offices, schools, and conference rooms.",
       fr:
-        "Le panneau incurvé de la série AIM offre un éclairage architectural encastré élégant grâce à son design concave unique qui atténue l'éblouissement et assure un éclairage uniforme. Son profil mince s'adapte aux plénums peu profonds, tandis qu'un UGR de 19 le rend idéal pour les bureaux, les écoles et les salles de conférence.",
+        "Le panneau incurvé de la série AIM offre un éclairage architectural encastré élégant grâce à son design concave unique qui atténue l'éblouissement et assure un éclairage uniforme. Son profil mince s'adapte aux plénums peu profonds, tandis qu'un UGR inférieur à 19 le rend idéal pour les bureaux, les écoles et les salles de conférence.",
     },
 
     downloadsTitle: { en: "Downloads", fr: "Téléchargements" },
@@ -393,7 +393,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     construction: {en: "Construction", fr: "Construction"},
     model1: {en: '1x4 Model', fr: "Modèle 1x4"},
-    model1L: {en: 'Length: 11.97" (304mm)', fr: "Longueur : 304 mm"},
+    model1L: {en: 'Length: 11.91" (302.4mm)', fr: "Longueur : 302,4 mm"},
     model1H: {en: 'Height: 1.97"(50mm)', fr: "Hauteur : 50 mm"},
     model1W: {en: 'Width: 47.69" (1211.26mm)', fr: "Largeur : 1211,26 mm"},
 

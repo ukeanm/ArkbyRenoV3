@@ -144,6 +144,7 @@ let map;
 let marker;
 
 function initMap() {
+  if (!document.getElementById("map") || !window.google?.maps) return;
   map = new google.maps.Map(document.getElementById("map"), {
     center: { lat: 39.8283, lng: -98.5795 }, // Center USA
     zoom: 4,
@@ -155,7 +156,7 @@ function initMap() {
 
 function zoomToLocation(repKey) {
   const location = repLocations[repKey];
-  if (!location) return;
+  if (!location || !map || !marker) return;
   map.setCenter(location);
   map.setZoom(10);
   marker.setPosition(location);
