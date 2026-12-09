@@ -351,12 +351,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     specificationsTitle: { en: "Specifications", fr: "Spécifications" },
     voltage: { en: "Voltage", fr: "Tension" },
-    wattageSelectable: { en: "Wattage Selectable", fr: "Puissance sélectionnable" },
-    wattageDetails: { en: "4.27W/ft", fr: "4,27 W/pi"},
+    wattageSelectable: { en: "Wattage", fr: "Puissance" },
+    wattageDetails: { en: "4.27W/ft (fixed)", fr: "4,27 W/pi (fixe)" },
     efficacy: { en: "Efficacy", fr: "Efficacité" },
     efficacyValue: { en: "Up to 110 lm/W", fr: "Jusqu'à 110 lm/W" },
-    cctSelectable: { en: "CCT Selectable", fr: "Température de couleur sélectionnable" },
-    cctValue: { en: "27/30/4000K", fr: "27/30/4000 K" },
+    cctSelectable: { en: "CCT Options", fr: "Options de température de couleur" },
+    cctValue: { en: "R11001: 2700K; R11003: 3000K; R11005: 4000K (fixed per model)", fr: "R11001 : 2700 K; R11003 : 3000 K; R11005 : 4000 K (fixe selon le modèle)" },
     cri: { en: "CRI", fr: "IRC" },
     criValue: { en: "90", fr: "90" },
     lumens: { en: "Lumens", fr: "Lumens" },
@@ -364,15 +364,15 @@ document.addEventListener("DOMContentLoaded", () => {
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
     beamAngleValue: { en: "120°", fr: "120°" },
     dimming: { en: "Dimming", fr: "Gradation" },
-    dimmingValue: { en: "0-10V", fr: "0-10 V" },
+    dimmingValue: { en: "PWM", fr: "PWM" },
     mounting: { en: "Mounting", fr: "Montage" },
     mountingValue: { en: "Via Brackets or Aluminum Channel", fr: "Supports ou profilés en aluminium" },
     dimensions: {en: "Dimensions", fr: "Dimensions"},
    
 
-    availableCCT: {en: "Selectable Color Temperature", fr: "Température de couleur sélectionnable"},
+    availableCCT: { en: "Color Temperature Options (fixed per model)", fr: "Options de température de couleur (fixe selon le modèle)" },
 
-    multiCctTitle: { en: "Selectable Color Temperatures (CCT)", fr: "Températures de couleur sélectionnables (CCT)" },
+    multiCctTitle: { en: "Color Temperature Options (fixed per model)", fr: "Options de température de couleur (fixe selon le modèle)" },
 
     zetaModelsTitle: { en: "Clessidra Models", fr: "Modèles Clessidra" },
     modelAName: { en: "Black", fr: "Noir" },
@@ -380,7 +380,7 @@ document.addEventListener("DOMContentLoaded", () => {
     modelBName: { en: "Silver", fr: "Argent" },
     modelBPartNumber: { en: "R31409", fr: "R31409" },
     
-    availableCCT: {en: "Selectable Color Temperature", fr: "Température de couleur sélectionnable"},
+    availableCCT: { en: "Color Temperature Options (fixed per model)", fr: "Options de température de couleur (fixe selon le modèle)" },
     button1: {en: "2700K", fr: "2700 K"},
     button2: {en: "3000K", fr: "3000 K"},
     button3: {en: "4000K", fr: "4000 K"},

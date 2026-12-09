@@ -341,7 +341,7 @@ document.addEventListener("DOMContentLoaded", () => {
     lumensValue3: { en: "30w: 2,700 lm", fr: "30W : 2,700 lm" },
 
     beamAngle: { en: "Beam Angle", fr: "Angle du faisceau" },
-    beamAngleValue: { en: "20-50°", fr: "20-50°" },
+    beamAngleValue: { en: "Standard 12W (R31301–02): 36°; Zoom 20W/30W: 20–50°", fr: "Standard 12 W (R31301–02) : 36°; Zoom 20 W/30 W : 20–50°" },
     dimming: { en: "Dimming", fr: "Gradation" },
     dimmingValue: { en: "120V Dimming", fr: "" },
     mounting: { en: "Mounting", fr: "Montage" },

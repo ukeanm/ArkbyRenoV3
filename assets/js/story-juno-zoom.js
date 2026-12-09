@@ -308,11 +308,11 @@ document.addEventListener("DOMContentLoaded", () => {
     construction: { en: "Construction", fr: "Construction" },
     model1: { en: 'Zoomable Juno Track Head | 20W', fr: "Projecteur sur rail Juno à faisceau réglable | 20W" },
     model1Dia: { en: 'Diameter: 2.95" (74.9mm)', fr: "Diamètre : 74.9 mm" },
-    model1L: { en: 'Length: 6.22" (100mm)', fr: "Longueur : 158 mm" },
+    model1L: { en: "Length: 6.22\" (158mm)", fr: "Longueur : 158 mm" },
     model1W: { en: 'Weight: 0.8 kg', fr: "Poids : 1.76 lbs" },
 
     model2: { en: 'Zoomable Juno Track Head | 30W', fr: "Projecteur sur rail Juno à faisceau réglable | 30 W" },
-    model2Dia: { en: 'Diameter: 3.55" (65mm)', fr: "Diamètre : 90.2 mm" },
+    model2Dia: { en: "Diameter: 3.55\" (90.17mm)", fr: "Diamètre : 90,17 mm" },
     model2L: { en: 'Length: 7.48" (190mm)', fr: "Longueur : 190 mm" },
     model2W: { en: 'Weight: 1.11 kg', fr: "Poids : 1,11 lbs" },
 

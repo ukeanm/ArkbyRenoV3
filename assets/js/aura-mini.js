@@ -325,7 +325,7 @@ document.addEventListener("DOMContentLoaded", () => {
     certificationsAndComplianceList: { en: "Certifications: DLC Premium, UL", fr: "Certifications: DLC Premium, UL" },
 
     warrantyTitle: { en: "Warranty", fr: "Garantie" },
-    warrantyList: { en: ["10-Year Limited "], fr: ["Garantie de 10 ans"] },
+    warrantyList: { en: ["5-Year Warranty"], fr: ["Garantie de 5 ans"] },
 
 
     construction: { en: "Construction", fr: "Construction" },

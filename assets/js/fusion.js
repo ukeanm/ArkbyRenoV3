@@ -357,7 +357,7 @@ navCollection: { en: "Collection", fr: "Collection" },
     dimming: { en: "Dimming", fr: "Gradation" },
     dimmingValue: { en: "0-10V Dimming", fr: "Gradation 0-10 V" },
     mounting: { en: "Mounting", fr: "Montage" },
-    mountingValue: { en: "Recessed", fr: "Encastré" },
+    mountingValue: { en: "Wall", fr: "Montage mural" },
     dimensions: { en: "Dimensions", fr: "Dimensions" },
     dimensionsValue1: {
       en: '4": 11.02" H x 5.53" W x 4.17" Ø (280 x 115 x 106 mm)',

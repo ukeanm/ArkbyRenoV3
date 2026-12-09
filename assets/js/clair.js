@@ -357,7 +357,7 @@ document.addEventListener("DOMContentLoaded", () => {
     customFinish: { en: "Custom", fr: "Personnalisé" },
 
     operatingTempTitle: { en: "Environmental/Operating Temperature:", fr: "Température d'exploitation/environnementale:" },
-    operatingTempList: { en: ["-20°C to +65°C | -4°F to +149°F"], fr: ["-20°C to +65°C | -4°F to +149°F"] },
+    operatingTempList: { en: ["-40°C to +50°C | -40°F to +122°F"], fr: ["-40°C à +50°C | -40°F à +122°F"] },
 
     lifeHoursTitle: { en: "Life Hours", fr: "Durée de vie" },
     lifeHoursList: { en: ["Rated Lifetime L70(hrs): > 100,000 hrs"], fr: ["Durée de vie nominale L70 (heures): > 100 000 heures"] },
