@@ -37,6 +37,15 @@ def publish(live, staged, backup):
         'rsync', '-ac', '--delay-updates', '--itemize-changes', '--chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r',
         '--backup', '--backup-dir=' + str(backup), str(staged) + '/', str(live) + '/'
     ], check=True)
+    # Hosting keeps files omitted by rsync. Retire only explicitly withdrawn
+    # pages, retaining a backup and allowing a later release to restore them.
+    for name in ('product-flexa.html',):
+        current = live / name
+        if not (staged / name).exists() and current.is_file():
+            saved = backup / name
+            if not saved.exists():
+                shutil.copy2(current, saved)
+            current.unlink()
     shutil.rmtree(staged)
     print(f'Published website. Previous versions of replaced files: {backup}')
     print(f'Preserved Maps settings locally in {len(replacements)} page(s).')
