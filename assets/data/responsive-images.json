@@ -16,14 +16,14 @@
     ]
   },
   "summary": {
-    "pageCount": 52,
-    "uniqueSourceCount": 362,
-    "optimizedSourceCount": 325,
-    "sourceBytes": 418549710,
-    "optimizedSourceBytes": 413943535,
-    "largestCandidateBytes": 16435558,
-    "generatedFileCount": 969,
-    "generatedBytes": 32186804,
+    "pageCount": 51,
+    "uniqueSourceCount": 356,
+    "optimizedSourceCount": 319,
+    "sourceBytes": 416771029,
+    "optimizedSourceBytes": 412164854,
+    "largestCandidateBytes": 16282438,
+    "generatedFileCount": 951,
+    "generatedBytes": 31810852,
     "missingSourceCount": 0
   },
   "images": {
@@ -446,7 +446,6 @@
         "product-clessidra.html",
         "product-eclipse.html",
         "product-evoke.html",
-        "product-flexa.html",
         "product-fusion.html",
         "product-halo-DA.html",
         "product-halo-Urban.html",
@@ -3782,7 +3781,6 @@
         "product-clessidra.html",
         "product-eclipse.html",
         "product-evoke.html",
-        "product-flexa.html",
         "product-fusion.html",
         "product-halo-DA.html",
         "product-halo-Urban.html",
@@ -4229,217 +4227,6 @@
         "product-evoke.html"
       ]
     },
-    "/assets/img/flexa/flexa-r36241.png": {
-      "width": 1200,
-      "height": 1200,
-      "sourceBytes": 238924,
-      "sourceDigest": "46e416897570d3c3ac5a80926d46f0ebb405af5c0aaf6d8c59b070d3a3bd9945",
-      "format": "png",
-      "hasAlpha": true,
-      "recipe": "webp-v1-q84-alpha100-effort5-auto-orient:standard:sharp0.35.6:webp1.6.0:vips8.18.8",
-      "webp": [
-        {
-          "url": "/assets/img/responsive/flexa-r36241-480w-422e3e196e111f44.webp",
-          "width": 480,
-          "height": 480,
-          "bytes": 11356,
-          "digest": "422e3e196e111f440511beb2ca6169cd88214155b9924935e91de06c7343f345"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-r36241-960w-7e017a51fb9efb47.webp",
-          "width": 960,
-          "height": 960,
-          "bytes": 28310,
-          "digest": "7e017a51fb9efb4754e26b9b8f8bb58aacaa1c07b9a74c34836ab01f79324f5f"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-r36241-1200w-e6df1c8badd9dd02.webp",
-          "width": 1200,
-          "height": 1200,
-          "bytes": 28664,
-          "digest": "e6df1c8badd9dd0289779d4d1c05c8ef3cda31e4d019f41e43db967486ccc667"
-        }
-      ],
-      "pages": [
-        "collection.html",
-        "product-flexa.html"
-      ]
-    },
-    "/assets/img/flexa/flexa-r36242.png": {
-      "width": 1200,
-      "height": 1200,
-      "sourceBytes": 237149,
-      "sourceDigest": "f77757cf55eff5d0fd57617c24f1c8351a34ca1cf26830faf6fc0a9b5c48f98f",
-      "format": "png",
-      "hasAlpha": true,
-      "recipe": "webp-v1-q84-alpha100-effort5-auto-orient:standard:sharp0.35.6:webp1.6.0:vips8.18.8",
-      "webp": [
-        {
-          "url": "/assets/img/responsive/flexa-r36242-480w-24c061895271dea3.webp",
-          "width": 480,
-          "height": 480,
-          "bytes": 11304,
-          "digest": "24c061895271dea3770cb31c6e4506d01babc60c5cb576d4a80e6d2123758987"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-r36242-960w-7cbdd1adacc00bcb.webp",
-          "width": 960,
-          "height": 960,
-          "bytes": 28582,
-          "digest": "7cbdd1adacc00bcb8e7f2aa7e89d5bcbcee1c9cca0ec0696884c3d21218b2cbd"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-r36242-1200w-1f843e49184b39b5.webp",
-          "width": 1200,
-          "height": 1200,
-          "bytes": 28296,
-          "digest": "1f843e49184b39b50c38cfb70d59610e0b45628dcdf35a74c76fe63f1849ba61"
-        }
-      ],
-      "pages": [
-        "product-flexa.html"
-      ]
-    },
-    "/assets/img/flexa/flexa-r36243.png": {
-      "width": 1200,
-      "height": 1200,
-      "sourceBytes": 297539,
-      "sourceDigest": "6abfb06e37c65443af669fa978f5a779674bef743ec697180556afb0c2d3027e",
-      "format": "png",
-      "hasAlpha": true,
-      "recipe": "webp-v1-q84-alpha100-effort5-auto-orient:standard:sharp0.35.6:webp1.6.0:vips8.18.8",
-      "webp": [
-        {
-          "url": "/assets/img/responsive/flexa-r36243-480w-f4e64dc2d6a132ea.webp",
-          "width": 480,
-          "height": 480,
-          "bytes": 14280,
-          "digest": "f4e64dc2d6a132ea3f8c2030c7b304c33922637b67e2ea60084e60c921d236e0"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-r36243-960w-6b21521dbc02adfa.webp",
-          "width": 960,
-          "height": 960,
-          "bytes": 33384,
-          "digest": "6b21521dbc02adfa45c533ed895da19a4217a51e505fa7ff65c452ef5d49f1b6"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-r36243-1200w-105897ec44432e12.webp",
-          "width": 1200,
-          "height": 1200,
-          "bytes": 34214,
-          "digest": "105897ec44432e12e494654786aea462c08bc1432c3ea7b10d1a7ad9b7bc4d49"
-        }
-      ],
-      "pages": [
-        "product-flexa.html"
-      ]
-    },
-    "/assets/img/flexa/flexa-round-r39240.png": {
-      "width": 1200,
-      "height": 1200,
-      "sourceBytes": 287066,
-      "sourceDigest": "7eb0a851926677eef9e339b05889339465929f227e2ccf8d7a02c70d9da4c2a1",
-      "format": "png",
-      "hasAlpha": true,
-      "recipe": "webp-v1-q84-alpha100-effort5-auto-orient:standard:sharp0.35.6:webp1.6.0:vips8.18.8",
-      "webp": [
-        {
-          "url": "/assets/img/responsive/flexa-round-r39240-480w-c64caa7ed7b5ca6f.webp",
-          "width": 480,
-          "height": 480,
-          "bytes": 10376,
-          "digest": "c64caa7ed7b5ca6f30b759f86fe2f17425234d5f4d7ad51cc46df44baa29d4b9"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-round-r39240-960w-86982cd3b8cbf612.webp",
-          "width": 960,
-          "height": 960,
-          "bytes": 22600,
-          "digest": "86982cd3b8cbf612546f1101e961a6c9234f8ac35b639ba5227a161c0fbdc256"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-round-r39240-1200w-1feee1bdca41ad05.webp",
-          "width": 1200,
-          "height": 1200,
-          "bytes": 21600,
-          "digest": "1feee1bdca41ad0514d3cd67d0db3f41b7aa173269da3261ae1562d596132bfe"
-        }
-      ],
-      "pages": [
-        "product-flexa.html"
-      ]
-    },
-    "/assets/img/flexa/flexa-square-r39248.png": {
-      "width": 1200,
-      "height": 1200,
-      "sourceBytes": 334425,
-      "sourceDigest": "430eae44d32d04e2394d7a32d2cc5b22f798d9183787d928a84ece14e8233ba5",
-      "format": "png",
-      "hasAlpha": true,
-      "recipe": "webp-v1-q84-alpha100-effort5-auto-orient:standard:sharp0.35.6:webp1.6.0:vips8.18.8",
-      "webp": [
-        {
-          "url": "/assets/img/responsive/flexa-square-r39248-480w-a902eb91152ee857.webp",
-          "width": 480,
-          "height": 480,
-          "bytes": 8564,
-          "digest": "a902eb91152ee8579ddadf507d81c2ba24085bb249e24ea8e3cf07be64d625ea"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-square-r39248-960w-07c388c4cad3b80e.webp",
-          "width": 960,
-          "height": 960,
-          "bytes": 18478,
-          "digest": "07c388c4cad3b80e187003a7e83a327e4237d2555fb4b8d051d5b70a23bcc937"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-square-r39248-1200w-dcc8a9cf18d9324d.webp",
-          "width": 1200,
-          "height": 1200,
-          "bytes": 17400,
-          "digest": "dcc8a9cf18d9324d7d12292d196f1e6086cf94785eec1073411239519399b3d3"
-        }
-      ],
-      "pages": [
-        "product-flexa.html"
-      ]
-    },
-    "/assets/img/flexa/flexa-wallwash-r39254.png": {
-      "width": 1200,
-      "height": 1200,
-      "sourceBytes": 383578,
-      "sourceDigest": "bce6df830eeaa5e60793bfaacbd6f66bde0eeac95f7da065e857b90f6280a72c",
-      "format": "png",
-      "hasAlpha": true,
-      "recipe": "webp-v1-q84-alpha100-effort5-auto-orient:standard:sharp0.35.6:webp1.6.0:vips8.18.8",
-      "webp": [
-        {
-          "url": "/assets/img/responsive/flexa-wallwash-r39254-480w-0eb9354b8fbf3c3f.webp",
-          "width": 480,
-          "height": 480,
-          "bytes": 10936,
-          "digest": "0eb9354b8fbf3c3f4e2f42542f9603b3972eb0157beea7a82e854fc53c2aed62"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-wallwash-r39254-960w-064a5668e93f41cf.webp",
-          "width": 960,
-          "height": 960,
-          "bytes": 24662,
-          "digest": "064a5668e93f41cf0cce1a1619a49c06b3c22496406a4b004655f03a8bbabb45"
-        },
-        {
-          "url": "/assets/img/responsive/flexa-wallwash-r39254-1200w-1132df0b65a4d5e6.webp",
-          "width": 1200,
-          "height": 1200,
-          "bytes": 22946,
-          "digest": "1132df0b65a4d5e63b810f7616f7abd1054f57897e0525e852c4341d05ce093e"
-        }
-      ],
-      "pages": [
-        "product-flexa.html"
-      ]
-    },
     "/assets/img/footer/reno_white.png": {
       "width": 1198,
       "height": 337,
@@ -4450,8 +4237,7 @@
       "recipe": "webp-v1-q84-alpha100-effort5-auto-orient:standard:sharp0.35.6:webp1.6.0:vips8.18.8",
       "webp": [],
       "pages": [
-        "footer.html",
-        "product-flexa.html"
+        "footer.html"
       ]
     },
     "/assets/img/fusion/fusion_4_bk_1.png": {
@@ -7998,7 +7784,6 @@
         "product-clessidra.html",
         "product-eclipse.html",
         "product-evoke.html",
-        "product-flexa.html",
         "product-fusion.html",
         "product-halo-DA.html",
         "product-halo-Urban.html",

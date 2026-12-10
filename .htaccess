@@ -1,4 +1,7 @@
 RewriteEngine On
+# Withdraw Flexa even if an older page file remains on the hosting server.
+RewriteRule ^product-flexa(?:\.html)?/?$ /collection [R=302,L,NC]
+
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^([^\.]+)$ $1.html [NC,L]

@@ -301,7 +301,6 @@ document.addEventListener("DOMContentLoaded", () => {
     productClair: { en: "Changeable Silhoulette Wall Light", fr: "Applique à silhouette modifiable" },
     productEclipse: { en: "Half-Moon Wall Sconce", fr: "Appliques murales demi-lune" },
     productEvoke: { en: "Round Architectural Highbay", fr: "Luminaire architectural à forme circulaire " },
-    productFlexa: { en: "Architectural Commercial Downlight", fr: "Encastré architectural commercial" },
     productFusion: { en: "Cylinder Wall Sconce", fr: "Applique Murale Cylindrique" },
     productHaloDA: { en: "Double-Arm Post Top", fr: "Style À Deux Bras" },
     productHaloUrban: { en: "Urban Post Top", fr: "Style Urbain En Forme De A" },
@@ -555,6 +554,66 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+  const products = Array.from(document.querySelectorAll('.product-card'));
+
+  const normalize = (str) => {
+    if (!str) return '';
+    const s = String(str).trim().toLowerCase();
+    if (s === 'shapes' || s === 'shape') return 'shape';
+    if (s === 'pendant' || s === 'Pendant') return 'Pendant';
+    if (s === 'wall' || s === 'wall') return 'wall';
+    if (s === 'recessed' || s === 'recessed') return 'recessed';
+    if (s === 'outdoor' || s === 'outdoor') return 'outdoor';
+    if (s === 'surface' || s === 'surface') return 'surface';
+    return s;
+  };
+
+  // Build a set of tags for each product from hidden .product-filter (+ series as fallback)
+  const productTags = new Map();
+  products.forEach(prod => {
+    const tags = new Set();
+
+    // Read hidden product-filter tags if present
+    prod.querySelectorAll('.product-filter').forEach(el => {
+      const tag = normalize(el.textContent);
+      if (tag) tags.add(tag);
+    });
+
+    // Include series as a fallback
+    const seriesAttr = prod.getAttribute('data-series');
+    if (seriesAttr) tags.add(normalize(seriesAttr));
+    const seriesText = prod.querySelector('.product-series')?.textContent;
+    if (seriesText) tags.add(normalize(seriesText));
+
+    productTags.set(prod, tags);
+  });
+
+  filterButtons.forEach(button => {
+    button?.addEventListener('click', () => {
+      // Update active state and aria-pressed
+      filterButtons.forEach(btn => {
+        btn.classList.remove('active');
+        btn.setAttribute('aria-pressed', 'false');
+      });
+      button.classList.add('active');
+      button.setAttribute('aria-pressed', 'true');
+
+      const filter = normalize(button.getAttribute('data-filter'));
+
+      products.forEach(prod => {
+        const tags = productTags.get(prod);
+        const show = filter === 'all' || (tags && tags.has(filter));
+        prod.style.display = show ? '' : 'none';
+      });
+
+      // Intentionally no scrollIntoView to prevent page jump on filter click
+    });
+  });
+});
 
 
 // Toggle navigation menu on mobile when burger menu is clicked
