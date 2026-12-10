@@ -71,9 +71,9 @@ test('metadata contains only source facts, escapes script terminators, and is id
   assert.equal(second.html, first.html);
 });
 
-test('all 42 real product pages render English content and one accurate Product schema', async () => {
+test('all 43 real product pages render English content and one accurate Product schema', async () => {
   const files = (await fs.readdir(root)).filter(name => /^product-.*\.html$/.test(name));
-  assert.equal(files.length, 42);
+  assert.equal(files.length, 43);
   for (const filename of files) {
     const source = await fs.readFile(path.join(root, filename), 'utf8');
     const result = await renderPage(source, filename, root);

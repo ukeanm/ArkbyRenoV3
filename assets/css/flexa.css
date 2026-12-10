@@ -1,0 +1,40 @@
+/* Flexa follows the shared product layout; these rules stay scoped to this page. */
+.flexa-main { padding-top: 125px; background: #fff; }
+.flexa-page .product-image-swiper img { display: block; width: 100%; height: auto; }
+.flexa-engine-caption { text-align: center; color: #555; margin: 0 0 32px; font-size: 14px; }
+.flexa-page .product-swiper-pagination { text-align: center; }
+.flexa-page .swiper-pagination-bullet { width: 12px; height: 12px; margin: 0 8px !important; }
+.flexa-page .swiper-pagination-bullet:focus-visible { outline: 2px solid #0056a4; outline-offset: 4px; }
+.flexa-features { padding-left: 20px; line-height: 1.7; font-size: 15px; }
+.flexa-features li + li { margin-top: 14px; }
+.flexa-page .spec-item { margin-bottom: 24px; }
+.flexa-page .spec-value { overflow-wrap: anywhere; line-height: 1.6; }
+.flexa-table { font-size: 15px; }
+.flexa-table th, .flexa-table td { padding: 16px 12px; }
+.flexa-table thead th { font-weight: 600; color: #555; }
+.flexa-models .flexa-table { min-width: 900px; }
+.flexa-spec-note { color: #555; font-size: 14px; max-width: 1000px; }
+.flexa-warranty-note { border-left: 3px solid #333; padding-left: 16px; margin: 24px 0 0; font-size: 14px; }
+.flexa-accessories { background: #000; color: #fff; padding: 80px 0; }
+.flexa-accessories .zeta-models-title { font-size: clamp(32px, 4.2vw, 60px); line-height: 1.2; padding-bottom: 44px; }
+.flexa-accessory-card { background: #dededd; border-radius: 20px; text-align: center; color: #333; }
+.flexa-accessory-card h3 { position: relative; z-index: 1; font-size: 26px; font-weight: 600; margin: 8px 0 12px; }
+.flexa-accessory-card p { position: relative; z-index: 1; }
+.flexa-accessory-sizes { font-size: 16px; margin-bottom: 10px; }
+.flexa-accessory-finish { font-size: 14px; line-height: 1.5; }
+.flexa-accessory-note { font-size: 14px; color: #ccc; margin: 32px 0; max-width: 900px; }
+.flexa-dimensions { border-top: 1px solid #555; padding-top: 16px; }
+.flexa-dimensions summary { min-height: 44px; cursor: pointer; font-size: 20px; }
+.flexa-dimensions a { display: inline-block; color: #fff; text-decoration: underline; padding: 12px 0; }
+.flexa-dimensions .flexa-table { min-width: 480px; --bs-table-bg: #111; }
+.flexa-dimensions .flexa-table thead th { color: #ddd; }
+.flexa-page .table-responsive:focus-visible { outline: 2px solid #2585dc; outline-offset: 3px; }
+@media (min-width: 1200px) { .flexa-spec-continuation { padding-top: 60px; } }
+@media (max-width: 767.98px) {
+  .flexa-main { padding-top: 110px; }
+  .flexa-accessories { padding: 56px 0; }
+  .flexa-accessory-card { max-width: 480px; margin-inline: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flexa-accessory-card img, .flexa-accessory-card::before { transition: none !important; }
+}
