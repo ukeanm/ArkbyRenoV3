@@ -209,7 +209,9 @@ export async function addMetadata(html, filename, root) {
   }
   let productMetadata = false;
   if (product) {
-    if (!name || !description || !imageUrl) throw new Error(`${filename}: product metadata needs an existing name, description and gallery image`);
+    const isDraft = all.some(node => node.tagName === 'meta' && attribute(node, 'name') === 'robots' && /\bnoindex\b/.test(attribute(node, 'content') || ''));
+    // Unindexed drafts may await photography; never substitute another product's image.
+    if (!name || !description || (!imageUrl && !isDraft)) throw new Error(`${filename}: product metadata needs an existing name, description and gallery image`);
     const data = {
       '@context': 'https://schema.org', '@type': 'Product', name,
       description, image: imageUrl, url: canonical,

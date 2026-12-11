@@ -1,0 +1,7 @@
+/* Image areas remain blank until the approved Flexa photography is supplied. */
+.flexa-page .flexa-image-placeholder { width: 100%; aspect-ratio: 1; }
+.flexa-page .flexa-hero-placeholder { background: #f3f3f3; border-radius: 20px; }
+.flexa-page .spec-value { white-space: pre-line; }
+@media (min-width: 992px) {
+  .flexa-page .flexa-spec-continuation { height: 56px; }
+}

@@ -71,9 +71,9 @@ test('metadata contains only source facts, escapes script terminators, and is id
   assert.equal(second.html, first.html);
 });
 
-test('all 42 real product pages render English content and one accurate Product schema', async () => {
+test('all product pages render English content and one accurate Product schema', async () => {
   const files = (await fs.readdir(root)).filter(name => /^product-.*\.html$/.test(name));
-  assert.equal(files.length, 42);
+  assert.equal(files.length, 43);
   for (const filename of files) {
     const source = await fs.readFile(path.join(root, filename), 'utf8');
     const result = await renderPage(source, filename, root);
@@ -91,6 +91,14 @@ test('all 42 real product pages render English content and one accurate Product 
     const scripts = source.match(/<script\b[^>]*src=[^>]*>[\s\S]*?<\/script>/g) || [];
     for (const script of scripts) assert.ok(result.html.includes(script), `${filename}: script source preserved`);
   }
+});
+
+test('an unindexed draft can await images but a public product still requires its own image', async () => {
+  const source = await fs.readFile(path.join(root, 'product-flexa.html'), 'utf8');
+  const result = await renderPage(source, 'product-flexa.html', root);
+  const schemaNode = descendants(parse(result.html)).find(node => attr(node, 'id') === 'static-product-jsonld');
+  assert.equal(JSON.parse(text(schemaNode)).image, undefined);
+  await assert.rejects(renderPage(source.replace('<meta name="robots" content="noindex, nofollow">', ''), 'product-flexa.html', root), /gallery image/);
 });
 
 test('general pages receive descriptions and canonical URLs without repeat-run drift', async () => {
