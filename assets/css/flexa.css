@@ -1,4 +1,5 @@
 /* Page-specific layout; finish swatches reuse the Evoke styles. */
+.flexa-page .language-toggle .btn.active { display: none; }
 .flexa-page .spec-value { white-space: pre-line; }
 @media (min-width: 992px) {
   .flexa-page .flexa-spec-continuation { height: 56px; }
