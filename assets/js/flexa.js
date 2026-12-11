@@ -409,6 +409,18 @@ document.addEventListener("DOMContentLoaded", () => {
   "warrantyValue": {
     "en": "10-Year Limited Warranty",
     "fr": "Garantie limitée de 10 ans"
+  },
+  "availableFinishesTitle": {
+    "en": "Available Finishes",
+    "fr": "Finitions disponibles"
+  },
+  "whiteFlangeFinish": {
+    "en": "Haze reflector with white flange",
+    "fr": "Réflecteur haze avec collerette blanche"
+  },
+  "blackFlangeFinish": {
+    "en": "Black reflector with black flange",
+    "fr": "Réflecteur noir avec collerette noire"
   }
 };
 
