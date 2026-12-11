@@ -170,30 +170,42 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-document.addEventListener("DOMContentLoaded", function () {
-  const modelSwipers = document.querySelectorAll(".other-models-section .model-image-swiper");
-  if (!window.Swiper || !modelSwipers.length) return;
-
-  modelSwipers.forEach((container) => {
-    const slides = container.querySelectorAll(".swiper-slide");
-    const hasLoop = slides.length > 1;
-
-    new Swiper(container, {
-      loop: hasLoop,
+// Reuse Evoke's finish swatches with Aura Mini's accessory galleries.
+document.addEventListener("DOMContentLoaded", () => {
+  function gallery(panel) {
+    const container = panel.querySelector('.model-image-swiper');
+    if (!container || !window.Swiper) return null;
+    if (!container.swiper) new Swiper(container, {
+      loop: false,
       speed: 500,
-      navigation: {
-        nextEl: container.querySelector(".swiper-button-next"),
-        prevEl: container.querySelector(".swiper-button-prev"),
-      },
-      pagination: {
-        el: container.querySelector(".product-swiper-pagination"),
-        clickable: true,
-      },
+      pagination: { el: container.querySelector('.product-swiper-pagination'), clickable: true },
     });
+    return container.swiper;
+  }
+  document.querySelectorAll('[data-flexa-accessory]').forEach(card => {
+    const panels = [...card.querySelectorAll('[data-finish-panel]')];
+    const buttons = [...card.querySelectorAll('[data-finish]')];
+    let current = panels.find(panel => !panel.hidden);
+    if (!current) return;
+    gallery(current);
+    buttons.forEach(button => button.addEventListener('click', () => {
+      const next = panels.find(panel => panel.dataset.finishPanel === button.dataset.finish);
+      if (!next || next === current) return;
+      const index = gallery(current)?.activeIndex || 0;
+      current.hidden = true;
+      next.hidden = false;
+      const swiper = gallery(next);
+      swiper?.update();
+      swiper?.slideTo(index, 0);
+      current = next;
+      buttons.forEach(item => {
+        const selected = item === button;
+        item.setAttribute('aria-pressed', String(selected));
+        item.querySelector('.evoke-swatch').classList.toggle('active', selected);
+      });
+    }));
   });
 });
-
-
 
 // Language toggle & translation logic
 document.addEventListener("DOMContentLoaded", () => {
@@ -425,6 +437,14 @@ document.addEventListener("DOMContentLoaded", () => {
   "certificationsAndComplianceTitle": {
     "en": "Certifications & Compliance",
     "fr": "Certifications et conformité"
+  },
+  "finishWhite": {
+    "en": "White",
+    "fr": "Blanc"
+  },
+  "finishBlack": {
+    "en": "Black",
+    "fr": "Noir"
   }
 };
 

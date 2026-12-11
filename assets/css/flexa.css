@@ -1,7 +1,17 @@
-/* Image areas remain blank until the approved Flexa photography is supplied. */
-.flexa-page .flexa-image-placeholder { width: 100%; aspect-ratio: 1; }
-.flexa-page .flexa-hero-placeholder { background: #f3f3f3; border-radius: 20px; }
+/* Page-specific layout; finish swatches reuse the Evoke styles. */
 .flexa-page .spec-value { white-space: pre-line; }
 @media (min-width: 992px) {
   .flexa-page .flexa-spec-continuation { height: 56px; }
 }
+.flexa-page .flexa-finish-selector { flex-direction: row; justify-content: center; gap: 8px; }
+.flexa-page .flexa-finish-button { min-width: 44px; min-height: 56px; padding: 8px; background: transparent; border: 0; border-radius: 8px; }
+.flexa-page .flexa-finish-button:focus-visible { outline: 2px solid #0d6efd; outline-offset: 2px; }
+.flexa-page .flexa-swatch-white { background: #f5f5f0; border-color: #aaa; }
+.flexa-page .flexa-swatch-black { background: #1a1a1a; }
+.flexa-page .flexa-finish-button[aria-pressed="true"] .evoke-swatch { box-shadow: 0 0 0 2px #dededd, 0 0 0 3px #333; }
+.flexa-page .evoke-swatch-label { color: #333; }
+.flexa-page .model-image-swiper .product-swiper-pagination { position: relative; left: 0; bottom: auto; justify-content: center; width: 100%; margin-top: 12px; min-height: 20px; }
+.flexa-page .model-image-swiper .product-swiper-pagination .swiper-pagination-bullet { background: #767676; }
+.flexa-page .model-image-swiper .product-swiper-pagination .swiper-pagination-bullet-active { background: #333; }
+.flexa-page .flexa-size-label { color: #333; font-size: 14px; }
+.flexa-page .flexa-accessory-card { height: 100%; }

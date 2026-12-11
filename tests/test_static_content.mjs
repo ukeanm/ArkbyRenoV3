@@ -94,7 +94,7 @@ test('all product pages render English content and one accurate Product schema',
 });
 
 test('an unindexed draft can await images but a public product still requires its own image', async () => {
-  const source = await fs.readFile(path.join(root, 'product-flexa.html'), 'utf8');
+  const source = '<html><head><meta name="robots" content="noindex, nofollow"></head><body><main><h1 data-key="productName">Draft product</h1><p data-key="productDescription">Existing source description.</p></main></body></html>';
   const result = await renderPage(source, 'product-flexa.html', root);
   const schemaNode = descendants(parse(result.html)).find(node => attr(node, 'id') === 'static-product-jsonld');
   assert.equal(JSON.parse(text(schemaNode)).image, undefined);
