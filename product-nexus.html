@@ -18,18 +18,15 @@
   
     <!-- Fonts -->
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
   
   <!-- Vendor CSS Files -->
   <link href="/assets/vendor/bootstrap/css/bootstrap.min.css?v=<?php echo time(); ?>" rel="stylesheet">
-  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons-site.css?v=<?php echo time(); ?>" rel="stylesheet">
   <link href="/assets/vendor/glightbox/css/glightbox.min.css?v=<?php echo time(); ?>" rel="stylesheet">
   <link href="/assets/vendor/swiper/swiper-bundle.min.css?v=<?php echo time(); ?>" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="/assets/css/main.css?v=<?php echo time(); ?>" rel="stylesheet">
+  <link href="/assets/css/main.min.css?v=<?php echo time(); ?>" rel="stylesheet">
   
     <!-- Preload Files -->
 
@@ -431,8 +428,8 @@
 
           </div>
           <div class="col-lg-6">
-            <video id="nexus-video" autoplay loop muted playsinline controls style="width: 100%; height: auto; object-fit: cover; padding: 10px; accent-color: var(--accent-color); border-radius: 20px;">
-              <source id="nexus-video-src" src="/assets/video/nexus/Nexus_video_2_EN.mp4" type="video/mp4">
+            <video id="nexus-video" preload="none" loop muted playsinline controls width="1920" height="1080" poster="/assets/img/nexus/video-poster.webp" style="width: 100%; height: auto; object-fit: cover; padding: 10px; accent-color: var(--accent-color); border-radius: 20px;">
+              <source id="nexus-video-src" data-src="/assets/video/nexus/Nexus_video_2_EN.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>

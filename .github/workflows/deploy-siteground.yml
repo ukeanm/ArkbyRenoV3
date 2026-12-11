@@ -28,6 +28,12 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Build styles and verify website
+        run: |
+          npm ci
+          npm run build:styles
+          npm test
+
       - name: Prepare website files
         run: python3 scripts/package-siteground.py "$RUNNER_TEMP/siteground-site"
 

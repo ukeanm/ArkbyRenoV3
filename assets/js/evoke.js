@@ -714,6 +714,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const bgIndirect = document.querySelector('.evoke-bg-indirect');
 
   if (stateButtons.length > 0 && bgOff && bgDirect && bgIndirect) {
+    const section = document.getElementById('evoke-switch');
+    const loadImages = () => section.classList.add('evoke-media-ready');
+    // Prepare all three states near the section so switching stays seamless.
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) { loadImages(); observer.disconnect(); }
+      }, { rootMargin: '300px' });
+      observer.observe(section);
+    } else {
+      loadImages();
+    }
+
     stateButtons.forEach(btn => {
       btn.addEventListener('click', () => {
         // Remove active class from all buttons

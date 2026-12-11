@@ -24,16 +24,16 @@ document.addEventListener("DOMContentLoaded", () => {
     gsap.set(textPanels.slice(1), { opacity: 0, visibility: "hidden", y: "100%" });
     gsap.set(imgPanels.slice(1), { opacity: 0, visibility: "hidden", y: "-100%" });
 
-    // Create a timeline pinned to the container
+    // CSS sticky keeps the stage in normal flow, avoiding pin/unpin layout shifts.
+    const stage = container.querySelector('.ph-container');
     const tl = gsap.timeline({
         scrollTrigger: {
             trigger: container,
             start: "top top",      // pin when the top of the container hits the top of the viewport
             // Extended end distance to account for the extra pauses at the end and in-between panels
-            end: () => `+=${container.offsetHeight * (textPanels.length * 1.75)}`, // Scroll duration based on prolonged pauses
+            end: () => `+=${container.offsetHeight - stage.offsetHeight}`,
             scrub: 1,              // smooth scrubbing, takes 1 second to "catch up" to the scrollbar
-            pin: true,             // pin the container
-            anticipatePin: 1,      // helps avoid jumpiness
+            invalidateOnRefresh: true,
             snap: {
                 snapTo: "labels",  // snap to the closest label in the timeline
                 duration: { min: 0.2, max: 0.6 }, // snapping animation duration depending on distance

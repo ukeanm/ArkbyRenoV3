@@ -489,9 +489,12 @@ document.addEventListener("DOMContentLoaded", () => {
         ? "/assets/video/nexus/Nexus_video_2_FR.mp4"
         : "/assets/video/nexus/Nexus_video_2_EN.mp4";
 
-      if (!videoSrcElem.src.endsWith(targetSrc)) {
+      videoSrcElem.dataset.src = targetSrc;
+      if (videoSrcElem.hasAttribute('src') && !videoSrcElem.src.endsWith(targetSrc)) {
+        const wasPlaying = !videoElem.paused;
         videoSrcElem.src = targetSrc;
         videoElem.load();
+        if (wasPlaying) videoElem.play().catch(() => {});
       }
     }
 
@@ -622,4 +625,26 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Initialize downloads visibility based on initial language, default to English
   toggleDownloads("en");
+});
+
+// Load the selected language only when the video is about to enter view.
+document.addEventListener('DOMContentLoaded', () => {
+  const video = document.getElementById('nexus-video');
+  const source = document.getElementById('nexus-video-src');
+  if (!video || !source) return;
+  const load = () => {
+    if (source.hasAttribute('src')) return;
+    source.src = source.dataset.src;
+    video.load();
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(() => {});
+  };
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) { load(); observer.disconnect(); }
+    }, { rootMargin: '200px' });
+    observer.observe(video);
+  } else {
+    video.addEventListener('pointerdown', load, { once: true });
+    video.addEventListener('keydown', load, { once: true });
+  }
 });

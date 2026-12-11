@@ -5,10 +5,12 @@
     "test": "python3 -m unittest discover -s tests -v && node --test tests/*.mjs",
     "render:content": "node scripts/render-static-content.mjs",
     "optimize:images": "node scripts/optimize-media.mjs",
-    "render:images": "node scripts/apply-responsive-images.mjs"
+    "render:images": "node scripts/apply-responsive-images.mjs",
+    "build:styles": "node scripts/build-styles.mjs"
   },
   "devDependencies": {
     "acorn": "8.19.0",
+    "esbuild": "0.27.3",
     "parse5": "8.1.1",
     "sharp": "0.35.6"
   }

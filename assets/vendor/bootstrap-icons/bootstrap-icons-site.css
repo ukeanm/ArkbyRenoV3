@@ -1,0 +1,44 @@
+/*!
+ * Bootstrap Icons v1.13.1 (https://icons.getbootstrap.com/)
+ * Copyright 2019-2024 The Bootstrap Authors
+ * Licensed under MIT (https://github.com/twbs/icons/blob/main/LICENSE)
+ */
+
+@font-face {
+  font-display: swap;
+  font-family: "bootstrap-icons";
+  src: url("./fonts/bootstrap-icons-site.woff2?v=ab8115e0e8f1a7e3") format("woff2");
+}
+
+.bi::before,
+[class^="bi-"]::before,
+[class*=" bi-"]::before {
+  display: inline-block;
+  font-family: bootstrap-icons !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bi-arrow-up-short::before { content: "\f145"; }
+.bi-chevron-down::before { content: "\f282"; }
+.bi-dash::before { content: "\f2ea"; }
+.bi-download::before { content: "\f30a"; }
+.bi-eye::before { content: "\f341"; }
+.bi-file-earmark-pdf-fill::before { content: "\f63d"; }
+.bi-file-earmark-richtext-fill::before { content: "\f382"; }
+.bi-file-earmark-text-fill::before { content: "\f38a"; }
+.bi-instagram::before { content: "\f437"; }
+.bi-linkedin::before { content: "\f472"; }
+.bi-list::before { content: "\f479"; }
+.bi-play-circle-fill::before { content: "\f4f2"; }
+.bi-play-fill::before { content: "\f4f4"; }
+.bi-plus::before { content: "\f4fe"; }
+.bi-search::before { content: "\f52a"; }
+.bi-tools::before { content: "\f5db"; }
+.bi-x::before { content: "\f62a"; }

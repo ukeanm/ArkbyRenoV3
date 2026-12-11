@@ -36,3 +36,12 @@ test('cropped homepage hero requests enough pixels for its portrait cover height
  const result=transformImages('<div class="hero-slider"><img src="/assets/img/product.png"></div>',manifest);
  assert.equal(elements(result,'source')[0].sizes,'(max-width: 767.98px) 1334px, max(100vw, 134vh)');
 });
+test('collection prioritizes its visible row and sizes images to three desktop columns',()=>{
+ const card='<article class="product-card"><a><img src="/assets/img/product.png" loading="lazy"></a></article>';
+ const result=transformImages('<section class="products-grid">'+card.repeat(5)+'</section>',manifest);
+ const imgs=elements(result,'img'),sources=elements(result,'source');
+ assert.equal(imgs[0].loading,'eager');assert.equal(imgs[0].fetchpriority,'high');
+ assert.equal(imgs[2].loading,'eager');assert.equal(imgs[3].loading,'lazy');
+ assert.equal(sources[0].sizes,'(max-width: 480px) calc(100vw - 40px), calc((100vw - 60px) / 3)');
+ assert.equal(transformImages(result,manifest),result);
+});

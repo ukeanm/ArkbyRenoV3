@@ -19,18 +19,15 @@
   
     <!-- Fonts -->
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
   
     <!-- Vendor CSS Files -->
     <link href="/assets/vendor/bootstrap/css/bootstrap.min.css?v=<?php echo time(); ?>" rel="stylesheet">
-    <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css?v=<?php echo time(); ?>" rel="stylesheet">
+    <link href="/assets/vendor/bootstrap-icons/bootstrap-icons-site.css?v=<?php echo time(); ?>" rel="stylesheet">
     <link href="/assets/vendor/glightbox/css/glightbox.min.css?v=<?php echo time(); ?>" rel="stylesheet">
     <link href="/assets/vendor/swiper/swiper-bundle.min.css?v=<?php echo time(); ?>" rel="stylesheet">
   
     <!-- Main CSS File -->
-    <link href="/assets/css/main.css?v=<?php echo time(); ?>" rel="stylesheet">
+    <link href="/assets/css/main.min.css?v=<?php echo time(); ?>" rel="stylesheet">
     <!-- Preload Files -->
 
 
@@ -412,15 +409,18 @@
     <!-- Evoke Distribution Section -->
     <section class="evoke-distribution-section" id="evoke-switch">
       <style>
-        .evoke-bg-off { background-image: url('/assets/img/evoke/lighting/evoke_lights_off.webp'); }
-        .evoke-bg-direct { background-image: url('/assets/img/evoke/lighting/evoke_direct.webp'); }
-        .evoke-bg-indirect { background-image: url('/assets/img/evoke/lighting/evoke_direct_indirect.webp'); }
-
+        .evoke-media-ready .evoke-bg-off { background-image: url('/assets/img/evoke/lighting/evoke_lights_off.webp'); }
+        .evoke-media-ready .evoke-bg-direct { background-image: url('/assets/img/evoke/lighting/evoke_direct.webp'); }
+        .evoke-media-ready .evoke-bg-indirect { background-image: url('/assets/img/evoke/lighting/evoke_direct_indirect.webp'); }
         @media (max-width: 991.98px) {
-          /* Replace these URLs with the mobile versions of the images */
-          .evoke-bg-off { background-image: url('/assets/img/evoke/mobile/off.png'); }
-          .evoke-bg-direct { background-image: url('/assets/img/evoke/mobile/direct.png'); }
-          .evoke-bg-indirect { background-image: url('/assets/img/evoke/mobile/indirect.png'); }
+          .evoke-media-ready .evoke-bg-off { background-image: url('/assets/img/evoke/mobile/off.png'); background-image: image-set(url('/assets/img/evoke/mobile/off-880w-92625d2ca5a96cbc.webp') type("image/webp"), url('/assets/img/evoke/mobile/off.png') type("image/png")); }
+          .evoke-media-ready .evoke-bg-direct { background-image: url('/assets/img/evoke/mobile/direct.png'); background-image: image-set(url('/assets/img/evoke/mobile/direct-880w-5d33814f39b0fdec.webp') type("image/webp"), url('/assets/img/evoke/mobile/direct.png') type("image/png")); }
+          .evoke-media-ready .evoke-bg-indirect { background-image: url('/assets/img/evoke/mobile/indirect.png'); background-image: image-set(url('/assets/img/evoke/mobile/indirect-880w-d34d3968beed5027.webp') type("image/webp"), url('/assets/img/evoke/mobile/indirect.png') type("image/png")); }
+        }
+        @media (max-width: 440px) {
+          .evoke-media-ready .evoke-bg-off { background-image: image-set(url('/assets/img/evoke/mobile/off-440w-d54842d7f689a85a.webp') 1x type("image/webp"), url('/assets/img/evoke/mobile/off-880w-92625d2ca5a96cbc.webp') 2x type("image/webp"), url('/assets/img/evoke/mobile/off.png') 2x type("image/png")); }
+          .evoke-media-ready .evoke-bg-direct { background-image: image-set(url('/assets/img/evoke/mobile/direct-440w-13f5fa7eb875ec30.webp') 1x type("image/webp"), url('/assets/img/evoke/mobile/direct-880w-5d33814f39b0fdec.webp') 2x type("image/webp"), url('/assets/img/evoke/mobile/direct.png') 2x type("image/png")); }
+          .evoke-media-ready .evoke-bg-indirect { background-image: image-set(url('/assets/img/evoke/mobile/indirect-440w-528fb161b2dcddc8.webp') 1x type("image/webp"), url('/assets/img/evoke/mobile/indirect-880w-d34d3968beed5027.webp') 2x type("image/webp"), url('/assets/img/evoke/mobile/indirect.png') 2x type("image/png")); }
         }
       </style>
       <div class="row mt-5 pt-4">

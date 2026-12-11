@@ -13,6 +13,8 @@ function findNode(node, predicate) {
 }
 function nodeText(node) {return node?.nodeName==='#text'?node.value:(node?.childNodes||[]).map(nodeText).join('').trim();}
 function sizesFor(parents,item) {
+  if(parents.some(n=>hasClass(n,'products-grid')))
+    return '(max-width: 480px) calc(100vw - 40px), calc((100vw - 60px) / 3)';
   // The hero uses object-fit:cover: portrait screens crop a much wider image.
   if(parents.some(n=>hasClass(n,'hero-slider'))){
     const ratio=(item?.width||1)/(item?.height||1);
@@ -30,7 +32,7 @@ export function transformImages(markup, manifest) {
   const doc=parse(markup,{sourceCodeLocationInfo:true}), changes=[];
   const title=nodeText(findNode(doc,n=>n.tagName==='h1'&&attrs(n)['data-key']==='productName')) ||
     (markup.match(/<title>([^<]+)<\/title>/i)?.[1] || 'Ark by RENO').split(/ [–|] | - /)[0].replace(/ Series$/,'');
-  let heroFound=false, view=0;
+  let heroFound=false, view=0, collectionImage=0;
   function visit(node) {
     const a=attrs(node),loc=node.sourceCodeLocation;
     if(node.tagName==='link'&&a.rel==='preload'&&a.href?.includes('smt_led_grid_homepage.png')&&loc) {
@@ -38,6 +40,8 @@ export function transformImages(markup, manifest) {
     }
     if(node.tagName==='img'&&loc){
       const parents=ancestors(node), item=manifest.images[a.src];
+      const inCollection=parents.some(n=>hasClass(n,'products-grid'));
+      const collectionIndex=inCollection?collectionImage++:-1;
       const inHero=parents.some(n=>hasClass(n,'hero-slider')||hasClass(n,'product-image-swiper'));
       const firstHero=inHero&&!heroFound;
       if(firstHero)heroFound=true;
@@ -48,6 +52,11 @@ export function transformImages(markup, manifest) {
         else if(!a.width&&Number(a.height))a.width=String(Math.max(1,Math.round(Number(a.height)*item.width/item.height)));
       }
       if(firstHero){a.loading='eager';a.fetchpriority='high';}
+      else if(inCollection){
+        a.loading=collectionIndex<3?'eager':'lazy';
+        if(collectionIndex===0)a.fetchpriority='high';
+        else delete a.fetchpriority;
+      }
       else if(!parents.some(n=>n.tagName==='header')&&!a.loading)a.loading='lazy';
       if(!small)a.decoding='async';
       if(a.alt==='Site Logo')a.alt='Ark by RENO';

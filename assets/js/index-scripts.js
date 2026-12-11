@@ -552,7 +552,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 document.addEventListener('DOMContentLoaded', () => {
   const clientsSwiper = new Swiper('.clients-swiper', {
-    loop: true,
+    loop: false,
+    rewind: true,
     speed: 6000,
     autoplay: {
       delay: 0,
