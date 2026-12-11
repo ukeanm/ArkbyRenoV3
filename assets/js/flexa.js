@@ -286,10 +286,6 @@ document.addEventListener("DOMContentLoaded", () => {
     "en": "Modular commercial downlight featuring interchangeable twist-lock trims. Interchangeable reflector options available in haze with white flanges or black with black flanges. Available with round, square, or wall wash reflector options in multiple sizes.",
     "fr": "Encastré commercial modulaire avec garnitures interchangeables à verrouillage par rotation. Réflecteurs interchangeables disponibles en finition haze avec collerettes blanches ou en noir avec collerettes noires. Réflecteurs ronds, carrés ou lèche-mur disponibles en plusieurs tailles."
   },
-  "featuresLifetime": {
-    "en": "Operating Temperature: -20°C to +40°C (-4°F to +104°F). Rated Lifespan: L70 – 100,000 Hrs. 10-Year Limited Warranty.",
-    "fr": "Température de fonctionnement : -20 °C à +40 °C (-4 °F à +104 °F). Durée de vie nominale : L70 – 100 000 heures. Garantie limitée de 10 ans."
-  },
   "warrantyNote": {
     "en": "R36243: Use of the 4” reflector at higher wattages may reduce product lifespan. A 5-year limited warranty applies under these conditions.",
     "fr": "R36243 : l’utilisation du réflecteur de 4 po à des puissances élevées peut réduire la durée de vie du produit. Une garantie limitée de 5 ans s’applique dans ces conditions."
@@ -389,6 +385,30 @@ document.addEventListener("DOMContentLoaded", () => {
   "applicationsValue": {
     "en": "Commercial buildings, Hospitality, Offices, Lobbies",
     "fr": "Bâtiments commerciaux, hôtellerie, bureaux, halls"
+  },
+  "operatingTemperature": {
+    "en": "Operating Temperature",
+    "fr": "Température de fonctionnement"
+  },
+  "operatingTemperatureValue": {
+    "en": "-20°C to +40°C (-4°F to +104°F)",
+    "fr": "-20 °C à +40 °C (-4 °F à +104 °F)"
+  },
+  "ratedLifespan": {
+    "en": "Rated Lifespan",
+    "fr": "Durée de vie nominale"
+  },
+  "ratedLifespanValue": {
+    "en": "L70 – 100,000 Hrs",
+    "fr": "L70 – 100 000 heures"
+  },
+  "warranty": {
+    "en": "Warranty",
+    "fr": "Garantie"
+  },
+  "warrantyValue": {
+    "en": "10-Year Limited Warranty",
+    "fr": "Garantie limitée de 10 ans"
   }
 };
 
