@@ -16,4 +16,4 @@
 .flexa-page .flexa-size-label { color: #333; font-size: 14px; }
 .flexa-page .flexa-accessory-card { height: 100%; }
 
-.flexa-page .product-image-swiper .flexa-hero-rotated { transform: rotate(180deg); }
+.flexa-page .product-image-swiper .flexa-hero-rotated { transform: rotate(180deg) scaleX(-1); }
