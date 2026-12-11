@@ -421,6 +421,10 @@ document.addEventListener("DOMContentLoaded", () => {
   "blackFlangeFinish": {
     "en": "Black reflector with black flange",
     "fr": "Réflecteur noir avec collerette noire"
+  },
+  "certificationsAndComplianceTitle": {
+    "en": "Certifications & Compliance",
+    "fr": "Certifications et conformité"
   }
 };
 
