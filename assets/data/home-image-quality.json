@@ -1,0 +1,740 @@
+{
+  "version": 1,
+  "encoding": "lossless-webp",
+  "images": {
+    "/assets/img/ark_logo_wh.png": {
+      "width": 996,
+      "height": 519,
+      "sourceDigest": "e660687605f86c7ff7a93e11c835c5726d249513a5c53db7617bcf103f2281b0",
+      "sourceBytes": 19899,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/ark-logo-wh-480w-a5d4dec461fb8d7a.webp",
+          "width": 480,
+          "height": 250,
+          "bytes": 13304,
+          "digest": "a5d4dec461fb8d7a47bc6c35a07ee17a7af8d742e6095f14d1c5cd76c226d79d"
+        },
+        {
+          "url": "/assets/img/home/quality/ark-logo-wh-960w-b84236461f28ae93.webp",
+          "width": 960,
+          "height": 500,
+          "bytes": 28098,
+          "digest": "b84236461f28ae93064fa41849ea1954d675e9ae8ba396430c5ecfa700b90d83"
+        },
+        {
+          "url": "/assets/img/home/quality/ark-logo-wh-996w-5bad3112800bf01e.webp",
+          "width": 996,
+          "height": 519,
+          "bytes": 7524,
+          "digest": "5bad3112800bf01e43dc3e6743fb2c603d8f5194e53ef78ff9591c2a302bbea5"
+        }
+      ]
+    },
+    "/assets/img/Reno logo WH.png": {
+      "width": 1013,
+      "height": 286,
+      "sourceDigest": "acaca6256159a66c0b54f2bbefb9ef6e62e1697a4263cdc613575ad233d136c9",
+      "sourceBytes": 42764,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-logo-wh-480w-1aa6894dc3590403.webp",
+          "width": 480,
+          "height": 136,
+          "bytes": 16018,
+          "digest": "1aa6894dc35904030da4b94bcc6a2311d4cec0218a7f49054fa41ed03efe9387"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-logo-wh-960w-83628b02a6656871.webp",
+          "width": 960,
+          "height": 271,
+          "bytes": 39002,
+          "digest": "83628b02a66568711ae476a6aea781c860be6f3e1a70b7422e68b9c2a4117525"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-logo-wh-1013w-cbc979a95ba05adf.webp",
+          "width": 1013,
+          "height": 286,
+          "bytes": 24374,
+          "digest": "cbc979a95ba05adf6b57c01eb4fa0a248b6fe6c5e26772dc620a79c9f847a476"
+        }
+      ]
+    },
+    "/assets/img/home/hero/evoke_banner_options2.png": {
+      "width": 1920,
+      "height": 750,
+      "sourceDigest": "c14b01f973dc939c32c7d268e248a713265ba31cdeb0bb227afd871a890cb3b5",
+      "sourceBytes": 250634,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/evoke-banner-options2-480w-e92ce0a056787f5b.webp",
+          "width": 480,
+          "height": 188,
+          "bytes": 73720,
+          "digest": "e92ce0a056787f5bba6a25cd3131e797bb7044ee505b805e37c3cadaccab1411"
+        },
+        {
+          "url": "/assets/img/home/quality/evoke-banner-options2-960w-f8aa92b1e09e245d.webp",
+          "width": 960,
+          "height": 375,
+          "bytes": 260514,
+          "digest": "f8aa92b1e09e245d10a69676cf0cadbc5b7d8cc63c73244bf7c1d91934f17089"
+        },
+        {
+          "url": "/assets/img/home/quality/evoke-banner-options2-1440w-24703cd3a89ab6ec.webp",
+          "width": 1440,
+          "height": 563,
+          "bytes": 618416,
+          "digest": "24703cd3a89ab6ecdd90dda6105156e7923c58eca8e44a12ba661d0621e7ae06"
+        },
+        {
+          "url": "/assets/img/home/quality/evoke-banner-options2-1920w-ca885c1020e7bd70.webp",
+          "width": 1920,
+          "height": 750,
+          "bytes": 269948,
+          "digest": "ca885c1020e7bd703d5ffebb58dcecadfa12d44573d086e027ecd7914ced9ba8"
+        }
+      ]
+    },
+    "/assets/img/home/hero/hero_section.png": {
+      "width": 1920,
+      "height": 1080,
+      "sourceDigest": "391707faee3d6249ae22d962c6d2df19663b7bcd05ac0a37173b3a4cf6c7a382",
+      "sourceBytes": 420592,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/hero-section-480w-8780ad0c11f386da.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 97614,
+          "digest": "8780ad0c11f386da58ca2041e608352a96930f4a7d7f2cc6814e86c6b207b639"
+        },
+        {
+          "url": "/assets/img/home/quality/hero-section-960w-057fac1e09f148f8.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 411350,
+          "digest": "057fac1e09f148f84ea5c157cafb4ce7928c6f830512e4f93c87907878d5ffc1"
+        },
+        {
+          "url": "/assets/img/home/quality/hero-section-1440w-25a5b003e785d687.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 1083782,
+          "digest": "25a5b003e785d6870906c3699bb745a16df3e08a65400ca17d62e3d8ae7a0947"
+        },
+        {
+          "url": "/assets/img/home/quality/hero-section-1920w-52c759cb3fc49dfb.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 392494,
+          "digest": "52c759cb3fc49dfb8727d518840fb550f452e165dd59a45c65a670b4043e2a9c"
+        }
+      ]
+    },
+    "/assets/img/home/hero/reno-nexus_banner.jpg": {
+      "width": 1920,
+      "height": 1080,
+      "sourceDigest": "68fb70122dfb89a5ce4589cbc8ce52491655d1740b6758b12ebbf02290d103fa",
+      "sourceBytes": 38648,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-nexus-banner-480w-701a001490e01e7b.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 32450,
+          "digest": "701a001490e01e7b79ed8422005879c9fa68c1ef8d7132d02a5582d3b510688b"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-nexus-banner-960w-2509b03c78c5afde.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 78384,
+          "digest": "2509b03c78c5afde4cd444597812720bd6b478e52947295b85d6476b56079bca"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-nexus-banner-1440w-7e87b88c2e4006c4.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 138640,
+          "digest": "7e87b88c2e4006c4be16376e130b8949c3379dc972f150bdb1a91f5f9e21203b"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-nexus-banner-1920w-722d37f0c5a00d28.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 180178,
+          "digest": "722d37f0c5a00d28e5e836242b9d4e0a0d7ede7bff30d730fe8db5890055f3c5"
+        }
+      ]
+    },
+    "/assets/img/home/hero/reno_slider_2.png": {
+      "width": 1920,
+      "height": 1080,
+      "sourceDigest": "591f4fbc3a0a8a9d888eda5a7fbbdf972620a28a959f6b9aaa23bb6510cb5fec",
+      "sourceBytes": 200400,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-slider-2-480w-c1e54ffaf9357150.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 34614,
+          "digest": "c1e54ffaf93571504a9499ff1538e5a9f42d35987105aa3bea33833bab37bada"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-slider-2-960w-0f7e0a4366892dd5.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 138348,
+          "digest": "0f7e0a4366892dd5a285312f6e291323506065c1dd9b954c5124db7b14588b93"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-slider-2-1440w-f94168cf3b8116aa.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 374430,
+          "digest": "f94168cf3b8116aa65140cdadc05ece99d6023fdedff009f9fa3965b10a4051d"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-slider-2-1920w-21683e35dad676fa.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 190070,
+          "digest": "21683e35dad676fa5cabd24bbe1c30159f8a415dfce7f3bca82345c82d9da96c"
+        }
+      ]
+    },
+    "/assets/img/home/hero/reno_slider_4.png": {
+      "width": 1920,
+      "height": 1080,
+      "sourceDigest": "8b692623c72812df24e89bb79634fdd536bd04fc8664c4e12152aa3498041bab",
+      "sourceBytes": 312732,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-slider-4-480w-02cd387035fd6161.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 53900,
+          "digest": "02cd387035fd61611c8db9da1036523900ffde9f39aac6a4f238e72ea9793bf6"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-slider-4-960w-c784df853b0bdff8.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 229268,
+          "digest": "c784df853b0bdff82c73b08bbfc0e2c700da39320df13486cae12ea550b4180e"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-slider-4-1440w-18cffddd43a686a6.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 535440,
+          "digest": "18cffddd43a686a69efa5b0f5d7c982722a4ef502e30d536fc344eb3204230b4"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-slider-4-1920w-c6dac2f8f7df6858.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 315522,
+          "digest": "c6dac2f8f7df68581242b7425b662b7578b575ef58a42f973bdb2da55f027066"
+        }
+      ]
+    },
+    "/assets/img/home/hero/stratos_vertical_pendant.png": {
+      "width": 1920,
+      "height": 1080,
+      "sourceDigest": "41baa48e01620c97d65a18a0763b481c22f236271150ffc97447414393f4ee6a",
+      "sourceBytes": 160299,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/stratos-vertical-pendant-480w-0a540868c38a208f.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 26274,
+          "digest": "0a540868c38a208f1323ba45cd9e0cfee479692f604ca54572b14d98161bddba"
+        },
+        {
+          "url": "/assets/img/home/quality/stratos-vertical-pendant-960w-ff3c33f70e4cce8f.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 111814,
+          "digest": "ff3c33f70e4cce8f9b55312fb613ca4e673859cce11690c3c82d6bcc76083ba2"
+        },
+        {
+          "url": "/assets/img/home/quality/stratos-vertical-pendant-1440w-f0b92de6e2c1a478.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 282026,
+          "digest": "f0b92de6e2c1a47809f66a79240d29eb9e96460e5e28e16b3d216a41d8f35caf"
+        },
+        {
+          "url": "/assets/img/home/quality/stratos-vertical-pendant-1920w-4b28a38a231d4c38.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 169702,
+          "digest": "4b28a38a231d4c38bbcc0548fb2b42317071a32bec7f319630b0e0cb21a3db00"
+        }
+      ]
+    },
+    "/assets/img/gallery_1.png": {
+      "width": 1000,
+      "height": 993,
+      "sourceDigest": "f0ae3fcd7875761bf7e32675dcfc34b571caa73698fc785d37891c19789ef114",
+      "sourceBytes": 667289,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/gallery-1-480w-4157eb9b4f12b15c.webp",
+          "width": 480,
+          "height": 477,
+          "bytes": 113074,
+          "digest": "4157eb9b4f12b15c624497150200f6b68a6a5eec54c3e09f0b0d00e41fc3b894"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-1-960w-b53f98872fb6b05f.webp",
+          "width": 960,
+          "height": 953,
+          "bytes": 377574,
+          "digest": "b53f98872fb6b05fe618726e7cbd5fa19e5e2b6fd7bb825c285d8965e7429729"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-1-1000w-d85df2c73b12ecac.webp",
+          "width": 1000,
+          "height": 993,
+          "bytes": 403022,
+          "digest": "d85df2c73b12ecaccbdb82aabb1edd1e70d7463564a73cafcc468cac34b469d2"
+        }
+      ]
+    },
+    "/assets/img/reno_aurora_rings.jpg": {
+      "width": 1000,
+      "height": 993,
+      "sourceDigest": "fbf54812bb1d2086a7f41971fdf287309ce89c491a85208ac8e3ba4b05f8a06a",
+      "sourceBytes": 54233,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-aurora-rings-480w-53630373d55cb2a2.webp",
+          "width": 480,
+          "height": 477,
+          "bytes": 39110,
+          "digest": "53630373d55cb2a21fd1574d305c669fee96b6892961e0a91d87311eaae3621c"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-aurora-rings-960w-a2ab802306b7857e.webp",
+          "width": 960,
+          "height": 953,
+          "bytes": 114202,
+          "digest": "a2ab802306b7857e840d6a477cb5171b7ee506a2d31b371dfab2d0e21b99f5e2"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-aurora-rings-1000w-666e42a954ec35b6.webp",
+          "width": 1000,
+          "height": 993,
+          "bytes": 117212,
+          "digest": "666e42a954ec35b65da74a3c940f9292dbc24141cd943032e1378f04ebd70e44"
+        }
+      ]
+    },
+    "/assets/img/gallery_3.png": {
+      "width": 1000,
+      "height": 993,
+      "sourceDigest": "ae4839ef225a48562a2131172f9516646e74e0b58988df26e7fcf8bea62c367e",
+      "sourceBytes": 566891,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/gallery-3-480w-868c9186dfba32fa.webp",
+          "width": 480,
+          "height": 477,
+          "bytes": 102430,
+          "digest": "868c9186dfba32fad73205cb272d1be6de87ef90ab89ab5cabbd3d9c11d7b639"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-3-960w-8638fc89e0574fe8.webp",
+          "width": 960,
+          "height": 953,
+          "bytes": 321166,
+          "digest": "8638fc89e0574fe88666e1c35b81fdae9059ad247cf5667944c1616c9c5aba7f"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-3-1000w-06d89b1632fb1c17.webp",
+          "width": 1000,
+          "height": 993,
+          "bytes": 333446,
+          "digest": "06d89b1632fb1c17263663abcc1fdbf6afb3137cf6e0fc80b3de9f2e99e34065"
+        }
+      ]
+    },
+    "/assets/img/gallery_4.png": {
+      "width": 1000,
+      "height": 993,
+      "sourceDigest": "51fc679b7b16677912264c3041b332947bf90413a5ff9942a58656fd88ce9707",
+      "sourceBytes": 700847,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/gallery-4-480w-f0dc7dd67902fe2b.webp",
+          "width": 480,
+          "height": 477,
+          "bytes": 129036,
+          "digest": "f0dc7dd67902fe2b6d6d8d349414fff175f3c9a66e51450c9e99fe01a8ebcf17"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-4-960w-ec13054ea2456476.webp",
+          "width": 960,
+          "height": 953,
+          "bytes": 440416,
+          "digest": "ec13054ea2456476dbb434e56b8cdf058ffe2ad4bb654e3329ffa4ebfc8960b0"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-4-1000w-e5b4091b4cd5a4ce.webp",
+          "width": 1000,
+          "height": 993,
+          "bytes": 354900,
+          "digest": "e5b4091b4cd5a4ceee7517cc9f207a7cbfcee0e278e420ac8aa091c6b2695e99"
+        }
+      ]
+    },
+    "/assets/img/gallery_5.png": {
+      "width": 1000,
+      "height": 993,
+      "sourceDigest": "5e789f9f36d2037f5a6d00fc0b81a0dd06bb3b025dd3d56cbd54092a4242bbe9",
+      "sourceBytes": 694984,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/gallery-5-480w-8402943935dcc8f8.webp",
+          "width": 480,
+          "height": 477,
+          "bytes": 95874,
+          "digest": "8402943935dcc8f86726178c3067ae5d66a4327c7f8ae0a53ed41da78d5e666f"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-5-960w-9adbf43b21fe016b.webp",
+          "width": 960,
+          "height": 953,
+          "bytes": 408144,
+          "digest": "9adbf43b21fe016b7107a34d4051f103268bb1cb646b4921b91b313c7aa31ce7"
+        },
+        {
+          "url": "/assets/img/home/quality/gallery-5-1000w-30d5ca0345906ce1.webp",
+          "width": 1000,
+          "height": 993,
+          "bytes": 456088,
+          "digest": "30d5ca0345906ce1ef20b70680d5866dd2e82410909f9937306f4c206b7cda13"
+        }
+      ]
+    },
+    "/assets/img/Thumbnails/reno_aim.png": {
+      "width": 1024,
+      "height": 1024,
+      "sourceDigest": "1227e337c8e77d5fc0da597728d8bad0d0c96ef23417833abc91731f343448bd",
+      "sourceBytes": 131070,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-aim-480w-c6b6f3ed81d480d7.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 14660,
+          "digest": "c6b6f3ed81d480d70a63542ffd6c8318d940bb79360b02414cf8dc43ff1bf539"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-aim-960w-f1e7a9cf66d9727a.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 47398,
+          "digest": "f1e7a9cf66d9727aa79f2da4c81b3db76fe9d8f87b186d8168230bb371f04220"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-aim-1024w-fb284a99f00f6f97.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 48492,
+          "digest": "fb284a99f00f6f97a0b78d575e8af6080b4372d734775f44685d17d5db51d5eb"
+        }
+      ]
+    },
+    "/assets/img/nexus/Images/product slider/1.png": {
+      "width": 1080,
+      "height": 1080,
+      "sourceDigest": "d02e4494928b26212178709a75697304aa44b864c41e2e3035da9a7e45b348a8",
+      "sourceBytes": 254112,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/1-480w-59f239b7a967e8b0.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 30400,
+          "digest": "59f239b7a967e8b026869e5ea243db49a47b46510e70171e868c750728dc33e8"
+        },
+        {
+          "url": "/assets/img/home/quality/1-960w-d2ff594bf6ef9bed.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 105608,
+          "digest": "d2ff594bf6ef9bed8d5be76b867c1a61c804521182c09957ba43d1516c31d3fe"
+        },
+        {
+          "url": "/assets/img/home/quality/1-1080w-bd0ef6be0dadfd23.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 119360,
+          "digest": "bd0ef6be0dadfd230ed8ec6959f5cce041c79b6e1e19621212783af6d79c9258"
+        }
+      ]
+    },
+    "/assets/img/Thumbnails/reno_hexagon.png": {
+      "width": 1024,
+      "height": 1024,
+      "sourceDigest": "36042f0df5bb4eaadf393faf7b335d5eb0888a306fc0add28cb58ae7cf5a17ba",
+      "sourceBytes": 84581,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-hexagon-480w-72b64cd16ada153a.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13334,
+          "digest": "72b64cd16ada153ada943fccefa18822f805ca62ecfa09401bc53347ff2d4460"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-hexagon-960w-5322e6d82fc29259.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 33138,
+          "digest": "5322e6d82fc292593fb2a858dd987e40047d31aeb4df230763ad1e1c77b5c7da"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-hexagon-1024w-adbb925f2b9f6141.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 24572,
+          "digest": "adbb925f2b9f614114f2a1e60f1e714de9b6ca9c224120f543f3c8ae6943c43b"
+        }
+      ]
+    },
+    "/assets/img/Thumbnails/reno_lucid.png": {
+      "width": 1024,
+      "height": 1024,
+      "sourceDigest": "8ab0bea4c8144a619ce1a3c8e87105c210b53f96f585d043bfee5be67c47e320",
+      "sourceBytes": 183035,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-lucid-480w-0fa3ce4f1dd9bc42.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 22574,
+          "digest": "0fa3ce4f1dd9bc42f4733bf5950c513ef7a411a0433ce5439326f358217bfaad"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-lucid-960w-70d0582d25580512.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 74284,
+          "digest": "70d0582d2558051247896331c2590b7e22c90aa3fd0333ddbb9ebcf7754774ec"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-lucid-1024w-498e58e47c7d72e6.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 74004,
+          "digest": "498e58e47c7d72e6704eda14284411fd23b888e950ab1a0beecb03c998312eb8"
+        }
+      ]
+    },
+    "/assets/img/Thumbnails/reno_noir.png": {
+      "width": 1024,
+      "height": 1024,
+      "sourceDigest": "225f2f032a476dc07a6eece249e2c82efbfa421666c3e55d0bdfeb493042df70",
+      "sourceBytes": 129847,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/reno-noir-480w-c7b019aea22618ae.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 19180,
+          "digest": "c7b019aea22618ae405526b34e66c168e54fcc517ce80714f6630c33425f3439"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-noir-960w-04aeadd00acf726f.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 69072,
+          "digest": "04aeadd00acf726f582eb3d5d36d2577d281f8b448358ba31b520e3367775166"
+        },
+        {
+          "url": "/assets/img/home/quality/reno-noir-1024w-be960f22a1104e42.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 73368,
+          "digest": "be960f22a1104e42a297d6b7f503cbf40653a5199de4b3e8d307d0574dde1b3a"
+        }
+      ]
+    },
+    "/assets/img/home/clients/bestbuy.png": {
+      "width": 791,
+      "height": 798,
+      "sourceDigest": "ede79ee065f53160cdbdeb7eb21b03598ab83a49505fe6f4d5a35547d730d1c0",
+      "sourceBytes": 45155,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/bestbuy-480w-365399ecd1063757.webp",
+          "width": 480,
+          "height": 484,
+          "bytes": 9796,
+          "digest": "365399ecd106375782935411ecd577ad9feb4ae9e94a066a914f7319b187d638"
+        },
+        {
+          "url": "/assets/img/home/quality/bestbuy-791w-72c7a574a668f906.webp",
+          "width": 791,
+          "height": 798,
+          "bytes": 15172,
+          "digest": "72c7a574a668f906ff40d63697e3a2ffc4e107517af737e1bc65fcb5e011593f"
+        }
+      ]
+    },
+    "/assets/img/home/clients/CN.png": {
+      "width": 791,
+      "height": 798,
+      "sourceDigest": "e69a41cf97e3aa02059c9aadc50da94880c2733b87a213b856f77f328229946e",
+      "sourceBytes": 13266,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/cn-480w-5faf4d977f44342e.webp",
+          "width": 480,
+          "height": 484,
+          "bytes": 3548,
+          "digest": "5faf4d977f44342ef456b037d008fe5498c293a5ce352c3d567c3bb474dd2704"
+        },
+        {
+          "url": "/assets/img/home/quality/cn-791w-6830c86dc87b355f.webp",
+          "width": 791,
+          "height": 798,
+          "bytes": 4094,
+          "digest": "6830c86dc87b355f6366f3ad7a42ec8a1bd5aea8ec9ee4765062b9eb6460c4b2"
+        }
+      ]
+    },
+    "/assets/img/home/clients/magna.png": {
+      "width": 791,
+      "height": 798,
+      "sourceDigest": "a3ffc245b21e1c62b0376369d987a5b324694fcdf570b3b229b00d5ffa387b29",
+      "sourceBytes": 26555,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/magna-480w-f0ac4f8cf10806a8.webp",
+          "width": 480,
+          "height": 484,
+          "bytes": 8400,
+          "digest": "f0ac4f8cf10806a84a6b65010571123e294179190351ad3cb1e6747ee423390f"
+        },
+        {
+          "url": "/assets/img/home/quality/magna-791w-e5353e2e6fdceace.webp",
+          "width": 791,
+          "height": 798,
+          "bytes": 9204,
+          "digest": "e5353e2e6fdceace851f867ee636af3e618f48e87b97baf6d908e757cb06f85c"
+        }
+      ]
+    },
+    "/assets/img/home/clients/riocan.png": {
+      "width": 791,
+      "height": 798,
+      "sourceDigest": "7895bbb0f1f64f28b52a65926735ea0eb3b7b4be5c6815b68bfe73b60f53f563",
+      "sourceBytes": 15262,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/riocan-480w-4efe41e60b8e1df0.webp",
+          "width": 480,
+          "height": 484,
+          "bytes": 5556,
+          "digest": "4efe41e60b8e1df043f7569864f89ecf1ebbcdeed40ae0e6b05dd04471fb6682"
+        },
+        {
+          "url": "/assets/img/home/quality/riocan-791w-3701a13acb23d2ff.webp",
+          "width": 791,
+          "height": 798,
+          "bytes": 5340,
+          "digest": "3701a13acb23d2ffdbed984d516402694937f53fa65d191af0ccdcc621400412"
+        }
+      ]
+    },
+    "/assets/img/home/clients/staples.png": {
+      "width": 791,
+      "height": 798,
+      "sourceDigest": "f44ca7d5488841f86c2d49a394873400932a265bd0e01f42f35c7bce945c8861",
+      "sourceBytes": 25628,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/staples-480w-65be8f52f1601c39.webp",
+          "width": 480,
+          "height": 484,
+          "bytes": 8364,
+          "digest": "65be8f52f1601c39c996d6c4cac05f918f4ea5ac4fff21343d986a6fe0a08a14"
+        },
+        {
+          "url": "/assets/img/home/quality/staples-791w-73b9c3f9178fb56f.webp",
+          "width": 791,
+          "height": 798,
+          "bytes": 9254,
+          "digest": "73b9c3f9178fb56f74a201e3a3dc5e644b26b677e92f1d3786413904a3a15f2f"
+        }
+      ]
+    },
+    "/assets/img/home/contact-bg.jpg": {
+      "width": 1920,
+      "height": 1073,
+      "sourceDigest": "f07f066b1a669d63a4807100d8df014f574091645736d63b5caa919e7a50ad4c",
+      "sourceBytes": 217690,
+      "homepageLossless": true,
+      "webp": [
+        {
+          "url": "/assets/img/home/quality/contact-bg-480w-c79b038eaa209a83.webp",
+          "width": 480,
+          "height": 268,
+          "bytes": 54646,
+          "digest": "c79b038eaa209a83b48d6bbff2d4dc7b38d9c1bc14c709a895b8a92bfe800a53"
+        },
+        {
+          "url": "/assets/img/home/quality/contact-bg-960w-ccfb00e1a5653f3e.webp",
+          "width": 960,
+          "height": 537,
+          "bytes": 211242,
+          "digest": "ccfb00e1a5653f3ea59a0d4f61adca53a27ba782ce9b5e3051988ec009d1e55e"
+        },
+        {
+          "url": "/assets/img/home/quality/contact-bg-1440w-7a7ed4114241ca80.webp",
+          "width": 1440,
+          "height": 805,
+          "bytes": 462754,
+          "digest": "7a7ed4114241ca80cd1484a17151f77d14ebfec480092b08cc74b86a190e4b0c"
+        },
+        {
+          "url": "/assets/img/home/quality/contact-bg-1920w-f5a563e55fb9401e.webp",
+          "width": 1920,
+          "height": 1073,
+          "bytes": 730590,
+          "digest": "f5a563e55fb9401efe6a2143b9a1bea6e1ad6488ef43307bec3c42bc569bce8a"
+        }
+      ]
+    }
+  }
+}

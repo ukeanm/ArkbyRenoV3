@@ -13,6 +13,15 @@ function findNode(node, predicate) {
 }
 function nodeText(node) {return node?.nodeName==='#text'?node.value:(node?.childNodes||[]).map(nodeText).join('').trim();}
 function sizesFor(parents,item) {
+  if(item?.homepageLossless){
+    const ratio=item.width/item.height;
+    if(parents.some(n=>hasClass(n,'hero-slider')))return `max(100vw, ${Math.ceil(100*ratio)}vh)`;
+    if(parents.some(n=>hasClass(n,'gallery-swiper')))return `(min-width: 768px) max(50vw, ${Math.ceil(100*ratio)}vh), 50vw`;
+    if(parents.some(n=>hasClass(n,'ph-img-panel')))return '(min-width: 992px) 40vw, 80vw';
+    if(parents.some(n=>hasClass(n,'contact-us-section')))return `max(100vw, ${Math.ceil(100*ratio)}vh)`;
+    if(parents.some(n=>hasClass(n,'clients-section')))return '(min-width: 992px) 25vw, 50vw';
+    return '180px';
+  }
   if(parents.some(n=>hasClass(n,'products-grid')))
     return '(max-width: 480px) calc(100vw - 40px), calc((100vw - 60px) / 3)';
   // The hero uses object-fit:cover: portrait screens crop a much wider image.
@@ -40,6 +49,10 @@ export function transformImages(markup, manifest) {
     }
     if(node.tagName==='img'&&loc){
       const parents=ancestors(node), item=manifest.images[a.src];
+      // The homepage has an explicit quality-first recipe; generic image builds
+      // must not silently replace its lossless sources with compressed copies.
+      const homePicture=attrs(node.parentNode)['data-responsive']==='home-lossless';
+      if(homePicture&&!item?.homepageLossless)return;
       const inCollection=parents.some(n=>hasClass(n,'products-grid'));
       const collectionIndex=inCollection?collectionImage++:-1;
       const inHero=parents.some(n=>hasClass(n,'hero-slider')||hasClass(n,'product-image-swiper'));
@@ -74,13 +87,13 @@ export function transformImages(markup, manifest) {
         if(parents.some(n=>hasClass(n,'hero-slider')))a.alt='Architectural lighting by Ark by RENO';
       }
       const tag='<img '+Object.entries(a).map(([k,v])=>`${k}="${escape(v)}"`).join(' ')+'>';
-      const generatedParent=node.parentNode?.tagName==='picture'&&attrs(node.parentNode)['data-responsive']==='webp';
+      const generatedParent=node.parentNode?.tagName==='picture'&&(attrs(node.parentNode)['data-responsive']==='webp'||homePicture);
       // Dynamic image IDs/data keys can have src changed by product controls.
       const canWrap=item?.webp?.length&&!a.id&&!a['data-key']&&!small&&(!parents.some(n=>n.tagName==='picture')||generatedParent);
       let replacement=tag, target=loc;
       if(canWrap){
         const srcset=item.webp.map(v=>`${v.url} ${v.width}w`).join(', ');
-        replacement=`<picture data-responsive="webp" style="display: contents"><source type="image/webp" srcset="${escape(srcset)}" sizes="${escape(sizesFor(parents,item))}">${tag}</picture>`;
+        replacement=`<picture data-responsive="${item.homepageLossless?'home-lossless':'webp'}" style="display: contents"><source type="image/webp" srcset="${escape(srcset)}" sizes="${escape(sizesFor(parents,item))}">${tag}</picture>`;
         if(generatedParent)target=node.parentNode.sourceCodeLocation;
       }
       changes.push({start:target.startOffset,end:target.endOffset,text:replacement});

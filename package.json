@@ -6,7 +6,8 @@
     "render:content": "node scripts/render-static-content.mjs",
     "optimize:images": "node scripts/optimize-media.mjs",
     "render:images": "node scripts/apply-responsive-images.mjs",
-    "build:styles": "node scripts/build-styles.mjs"
+    "build:styles": "node scripts/build-styles.mjs",
+    "build:home-images": "node scripts/build-home-images.mjs"
   },
   "devDependencies": {
     "acorn": "8.19.0",
