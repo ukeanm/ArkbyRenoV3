@@ -13327,8 +13327,9 @@ html,
     height: 100svh;
 }
 
-/* Do not create a separate scrolling ancestor for the sticky product stage. */
-body.home-page { overflow-x: clip; }
+/* Clip horizontal overflow without trapping the sticky stage in a scroll container. */
+body.home-page,
+body.home-page .main-content-wrapper { overflow-x: clip; }
 
 /* REFACTORED TO FLAT DOM */
 /* Text Panels default to LEFT side */
